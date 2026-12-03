@@ -3,12 +3,15 @@
 Code, run configurations, and evaluation outputs for the paper *FOLoRA: Fisher-Orthogonalized
 Low-Rank Adaptation of One Shared Adapter for Continual Learning* (submitted to Neurocomputing).
 
-> **Status.** The first version was submitted on 23 October 2026; the revised manuscript was
-> submitted on 8 November 2026 and is under review (manuscript NEUCOM-D-26-24287).
-> `paper/main.pdf` is the **revised** manuscript, 95 pages. The code, the paper source and the
-> evaluation outputs in this repository are the post-revision state. The first-submission
-> version is preserved in the git history: commit `1df2bd3` is the 23 October tree, and the
-> diff `1df2bd3..HEAD` is the revision. See [What the revision changed](#what-the-revision-changed).
+> **Status.** The first version was submitted on 23 October 2026 and revised twice, on
+> 8 November 2026 (NEUCOM-D-26-24287) and on 25 November 2026 (NEUCOM-D-26-24287R2). The
+> third revision (NEUCOM-D-26-24287R3) was submitted on 3 December 2026 and is with the
+> editor. `paper/main.pdf` is the **current** manuscript, 102 pages. The code, the paper
+> source and the evaluation outputs in this repository are the state the third revision was
+> built from. The first-submission version is preserved in the git history: commit `1df2bd3`
+> is the 23 October tree, and the diff `1df2bd3..HEAD` covers all three revisions. See
+> [What the revision changed](#what-the-revision-changed) and
+> `paper/revision-evidence-log.md`.
 
 FOLoRA adapts a **shared** LoRA adapter across a task sequence while limiting catastrophic
 forgetting. After each task it estimates a second-order Fisher kernel of the adapter
@@ -24,7 +27,7 @@ protected; the remaining capacity stays available for new ones.
 | `src/peft_cl/` | Method and training code: adapters, Fisher estimation, continual-learning methods, evaluation |
 | `scripts/` | Training, NCM evaluation, aggregation, significance testing, table generation |
 | `tests/` | Unit tests (CPU only, no GPU required) |
-| `paper/` | LaTeX source of the manuscript and the compiled `main.pdf` (the revised 95-page version) |
+| `paper/` | LaTeX source of the manuscript and the compiled `main.pdf` (the current 102-page version) |
 | `paper/tables/` | Generated tables; produced by `scripts/make_paper_tables.py`, do not edit by hand |
 | `reports/` | Frozen-feature NCM evaluation outputs, summaries, and significance reports — the data source of every number in the paper |
 | `reports/ncm/` | Per-seed frozen-feature NCM evaluation, one JSON per run and seed — the raw input of Tables 1–3, 6 and 8 |
@@ -67,6 +70,21 @@ The unfavourable results are in the repository as well, and are stated in the pa
 than omitted: the isotropic (uniformly weighted) penalty ties the Fisher-weighted one;
 random-subspace protection is not significantly worse; at $T{=}50$ the two methods do not
 separate; and the strict sequential protocol costs FOLoRA 8.5 points. Sec. 5.6 collects them.
+
+**Third revision (NEUCOM-D-26-24287R3, submitted 3 December 2026).** Three summaries — the
+abstract, contribution 4 of Sec. 1 and the conclusion — now attribute the stability claim to
+the *shared* adapter rather than to the Fisher weighting, and the conclusion states the scope
+of the bound in time; the second highlight is worded as the finding rather than as a
+preference for the weighted penalty. The reduced O-LoRA margins (+5.60 on CIFAR-100, +5.74 on
+ImageNet-R at $p_{\mathrm{Holm}}{=}0.052$) are stated consistently in the abstract, the
+contribution list, Secs. 5.2 and 5.6 and the conclusion. The validation-based selection study
+was re-run at the adapter rank of the main table ($r{=}16$) for both methods: the held-out
+criterion selects $\lambda{=}10$ for FOLoRA and $\lambda{=}3000$ for EWC-LoRA, neither of
+which is the main-table configuration, and the differences are within the seed-to-seed
+spread. Sec. 5.1 and Table A.11 report that outcome as what it is; the earlier runs at the
+script's default rank (64) are kept unchanged under `reports/superseded/`. No number in the
+main table or in any benchmark comparison changed. `paper/revision-evidence-log.md` records
+what each new number was computed from.
 
 The response to the reviewers is not part of this repository.
 
@@ -175,8 +193,8 @@ included under `experiments/`.
 
 Jiang Tao. *FOLoRA: Fisher-Orthogonalized Low-Rank Adaptation of One Shared Adapter for
 Continual Learning.*
-Manuscript NEUCOM-D-26-24287, under review at Neurocomputing, 2026. The LaTeX source and the
-compiled manuscript are in `paper/`.
+Manuscript NEUCOM-D-26-24287R3, under review at Neurocomputing, 2026. The LaTeX source and
+the compiled manuscript are in `paper/`.
 
 ## License
 
