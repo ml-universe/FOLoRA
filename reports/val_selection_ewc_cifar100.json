@@ -1,0 +1,139 @@
+{
+  "benchmark": "cifar100",
+  "method": "ewc",
+  "val_frac": 0.1,
+  "runs": [
+    {
+      "lambda": 100.0,
+      "seed": 0,
+      "val_acc": 0.7639999955892562,
+      "test_acc": 0.7543999999761581,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l100\\seed0"
+    },
+    {
+      "lambda": 100.0,
+      "seed": 1,
+      "val_acc": 0.7562000036239624,
+      "test_acc": 0.7616999924182892,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l100\\seed1"
+    },
+    {
+      "lambda": 100.0,
+      "seed": 2,
+      "val_acc": 0.7620000004768371,
+      "test_acc": 0.7668000012636185,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l100\\seed2"
+    },
+    {
+      "lambda": 300.0,
+      "seed": 0,
+      "val_acc": 0.7682000011205673,
+      "test_acc": 0.7631000012159348,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l300\\seed0"
+    },
+    {
+      "lambda": 300.0,
+      "seed": 1,
+      "val_acc": 0.7719999998807907,
+      "test_acc": 0.7761999994516373,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l300\\seed1"
+    },
+    {
+      "lambda": 300.0,
+      "seed": 2,
+      "val_acc": 0.774399995803833,
+      "test_acc": 0.7739999979734421,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l300\\seed2"
+    },
+    {
+      "lambda": 1000.0,
+      "seed": 0,
+      "val_acc": 0.7718000084161758,
+      "test_acc": 0.7685999989509582,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l1000\\seed0"
+    },
+    {
+      "lambda": 1000.0,
+      "seed": 1,
+      "val_acc": 0.7754000037908554,
+      "test_acc": 0.7818999975919724,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l1000\\seed1"
+    },
+    {
+      "lambda": 1000.0,
+      "seed": 2,
+      "val_acc": 0.7757999956607818,
+      "test_acc": 0.7789999932050705,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l1000\\seed2"
+    },
+    {
+      "lambda": 3000.0,
+      "seed": 0,
+      "val_acc": 0.7791999995708465,
+      "test_acc": 0.7733000010251999,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l3000\\seed0"
+    },
+    {
+      "lambda": 3000.0,
+      "seed": 1,
+      "val_acc": 0.7722000002861023,
+      "test_acc": 0.7759999960660935,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l3000\\seed1"
+    },
+    {
+      "lambda": 3000.0,
+      "seed": 2,
+      "val_acc": 0.777600011229515,
+      "test_acc": 0.7876999914646149,
+      "val_frac": 0.1,
+      "run_dir": "experiments\\cifar100\\ewc\\valsel_ewc_r16_l3000\\seed2"
+    }
+  ],
+  "by_lambda": {
+    "100": {
+      "n": 3,
+      "val_mean": 0.7607333332300187,
+      "val_std": 0.0040513334965519765,
+      "test_mean": 0.7609666645526886,
+      "test_std": 0.006232442161873964
+    },
+    "300": {
+      "n": 3,
+      "val_mean": 0.771533332268397,
+      "val_std": 0.0031262305598713756,
+      "test_mean": 0.7710999995470047,
+      "test_std": 0.007014982651358208
+    },
+    "1000": {
+      "n": 3,
+      "val_mean": 0.7743333359559377,
+      "val_std": 0.002203022853215278,
+      "test_mean": 0.776499996582667,
+      "test_std": 0.006993566922305548
+    },
+    "3000": {
+      "n": 3,
+      "val_mean": 0.7763333370288213,
+      "val_std": 0.003667880197693549,
+      "test_mean": 0.7789999961853028,
+      "test_std": 0.007654406031838945
+    }
+  },
+  "selected_lambda": "3000",
+  "per_seed_pick": {
+    "0": "3000",
+    "1": "1000",
+    "2": "3000"
+  }
+}

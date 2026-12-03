@@ -67,11 +67,15 @@ orthogonalization --- the geometry underlying O-LoRA-style subspace methods --- 
 special case in which all protected directions carry equal weight.
 \item On Split CIFAR-100 and Split ImageNet-R, FOLoRA matches the strongest regularized
 baseline in average accuracy with no replay during training and no growth in parameters,
-while improving significantly over the parameter-efficient prompt and subspace baselines.
-The margin over those baselines is a property of regularizing a \emph{shared} adapter rather
-than of the Fisher weighting: a tuned isotropic displacement penalty of matched RMS reaches
-the same accuracy on both benchmarks and a gap that differs by at most a quarter point, and
-we report that as a finding, not as a footnote. Its
+while improving significantly over L2P, CODA-Prompt and InfLoRA on both benchmarks and over
+O-LoRA on CIFAR-100 ($+5.60$ points); on ImageNet-R the O-LoRA accuracy margin is $+5.74$
+points at corrected $p_{\mathrm{Holm}}=0.052$, just outside the conventional threshold, and
+we report it as such.
+The margin over the parameter-efficient family is a property of regularizing a \emph{shared}
+adapter rather than of the Fisher weighting: a tuned isotropic displacement penalty of
+matched RMS reaches the same accuracy on both benchmarks and a gap that differs by at most a
+quarter point, and we make no claim that Fisher-aware optimization is preferable to simpler
+alternatives. Its
 main configuration is selected once and carried across both benchmarks unchanged, whereas
 EWC-LoRA's own default strength is not the best point of its grid on either
 benchmark: at $\lambda{=}100$ it sits $0.8$ points below its tuned optimum on CIFAR-100 ---

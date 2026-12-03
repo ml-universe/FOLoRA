@@ -1,4 +1,10 @@
-"""在一个基准上做**基于验证集**的超参重选（回应 R8-6）。
+"""在一个基准上做**基于验证集**的超参重选（回应 R8-6，2026-12-02 扩展到 R1-3）。
+
+R1 第三轮要求把验证集重选同时用到 FOLoRA 与 EWC-LoRA、并尽量覆盖两个基准：
+`--method ewc` 用 EWC-LoRA 自己的 λ 网格（CIFAR-100 为 100/300/1000/3000，
+ImageNet-R 为 100/300/1000），其余流程与 FOLoRA 完全一致（同样的留出索引、
+同样的 NCM 口径、先按验证集均值选、再看测试集）。两种方法各写自己的 `--out`，
+避免 ImageNet-R 的调用覆盖 CIFAR-100 的结果。
 
 审稿人的质疑
 ------------
@@ -75,13 +81,19 @@ def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description="基于留出验证集的超参重选")
     p.add_argument("--benchmark", default="cifar100",
                    choices=["cifar10", "cifar100", "imagenetr"])
+    p.add_argument("--method", default="folora_v2", choices=["folora_v2", "ewc"],
+                   help="folora_v2 = FOLoRA（λ 为 folora_lambda）；ewc = EWC-LoRA（λ 为 ewc_lambda）")
     p.add_argument("--num_tasks", type=int, default=20)
     p.add_argument("--lambdas", type=float, nargs="+", default=[1.0, 3.0, 10.0],
-                   help="候选正则强度（默认 1/3/10，即主文的 λ 网格）")
+                   help="候选正则强度（FOLoRA 默认 1/3/10；EWC-LoRA 用自己的 λ 网格）")
     p.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2])
     p.add_argument("--val_frac", type=float, default=0.1,
                    help="逐类留出的训练样本比例（默认 0.1）")
-    p.add_argument("--lora_rank", type=int, default=64)
+    # 必须与主表协议一致：主实验的 adapter 秩是 r=16（run_lambda_grid.RANK），
+    # ``k=64`` 指的是 Fisher 子空间 top-k，不是 adapter 秩。2026-12-02 前的
+    # ``valsel_l*_k64`` 目录把两者混为一谈（r=64），不能与新结果混用；
+    # tag 里带 ``_r{rank}`` 就是为了避免 resume 到那批错误协议的 checkpoint。
+    p.add_argument("--lora_rank", type=int, default=16)
     p.add_argument("--folora_topk", type=int, default=64)
     p.add_argument("--epochs", type=int, default=5)
     p.add_argument("--data_root", default="data")
@@ -91,7 +103,17 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def _cfg(args, lam: float, seed: int) -> CLConfig:
-    tag = f"valsel_l{lam:g}_k{args.folora_topk}"
+    if args.method == "ewc":
+        tag = f"valsel_ewc_r{args.lora_rank}_l{lam:g}"
+        return CLConfig(
+            benchmark=args.benchmark, num_tasks=args.num_tasks,
+            method="ewc", seed=seed, epochs=args.epochs,
+            lora_rank=args.lora_rank, lora_alpha=args.lora_rank,
+            ewc_lambda=lam,
+            val_frac=args.val_frac,
+            tag=tag, data_root=args.data_root, out_dir=args.out_dir,
+        )
+    tag = f"valsel_r{args.lora_rank}_l{lam:g}_k{args.folora_topk}"
     return CLConfig(
         benchmark=args.benchmark, num_tasks=args.num_tasks,
         method="folora_v2", seed=seed, epochs=args.epochs,
@@ -100,6 +122,32 @@ def _cfg(args, lam: float, seed: int) -> CLConfig:
         val_frac=args.val_frac,
         tag=tag, data_root=args.data_root, out_dir=args.out_dir,
     )
+
+
+def _record_matches(args, r: dict) -> bool:
+    """ JSON 里的旧记录是否与**本次协议**一致（防止跨协议续跑）。
+
+    2026-12-02 的教训：旧记录只按 (λ, seed) 判「已算过」，而旧 run 的
+    adapter 秩是 r=64、本次是 r=16，结果整步被静默跳过（rc=0，一条 [run] 都没有）。
+    这里读回该 record 指向的 config.json，逐项核对协议；核对不上就不算 done。
+    """
+    cfg_p = Path(r.get("run_dir", "")) / "config.json"
+    if not cfg_p.exists():
+        return False
+    try:
+        c = json.loads(cfg_p.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    if int(c.get("lora_rank", -1)) != int(args.lora_rank):
+        return False
+    if c.get("benchmark") != args.benchmark or c.get("method") != args.method:
+        return False
+    if float(c.get("val_frac", -1)) != float(args.val_frac):
+        return False
+    if args.method == "ewc":
+        return float(c.get("ewc_lambda", -1)) == float(r["lambda"])
+    return (float(c.get("folora_lambda", -1)) == float(r["lambda"])
+            and int(c.get("folora_topk", -1)) == int(args.folora_topk))
 
 
 def main() -> None:
@@ -114,6 +162,10 @@ def main() -> None:
     if out_path.exists():                      # 断点续跑：已算过的 (λ, seed) 不重跑
         with open(out_path, encoding="utf-8") as f:
             records = json.load(f).get("runs", [])
+        kept = [r for r in records if _record_matches(args, r)]
+        if len(kept) != len(records):
+            print(f"[resume] 丢弃 {len(records) - len(kept)} 条协议不一致的旧记录")
+            records = kept
     done = {(float(r["lambda"]), int(r["seed"])) for r in records}
 
     for lam in args.lambdas:
@@ -173,7 +225,8 @@ def main() -> None:
         if cand:
             per_seed_pick[str(seed)] = f"{max(cand, key=lambda r: r['val_acc'])['lambda']:g}"
 
-    result = {"benchmark": args.benchmark, "val_frac": args.val_frac,
+    result = {"benchmark": args.benchmark, "method": args.method,
+              "val_frac": args.val_frac,
               "runs": records, "by_lambda": summary,
               "selected_lambda": selected,
               "per_seed_pick": per_seed_pick}

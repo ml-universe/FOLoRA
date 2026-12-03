@@ -1,107 +1,108 @@
 {
   "benchmark": "cifar100",
+  "method": "folora_v2",
   "val_frac": 0.1,
   "runs": [
     {
       "lambda": 1.0,
       "seed": 0,
-      "val_acc": 0.7374000072479248,
-      "test_acc": 0.7374999970197678,
+      "val_acc": 0.7573999971151352,
+      "test_acc": 0.7562000036239624,
       "val_frac": 0.1,
-      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_l1_k64\\seed0"
+      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_r16_l1_k64\\seed0"
     },
     {
       "lambda": 1.0,
       "seed": 1,
-      "val_acc": 0.7528000026941299,
-      "test_acc": 0.7611000031232834,
+      "val_acc": 0.7755999982357025,
+      "test_acc": 0.7781000047922134,
       "val_frac": 0.1,
-      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_l1_k64\\seed1"
+      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_r16_l1_k64\\seed1"
     },
     {
       "lambda": 1.0,
       "seed": 2,
-      "val_acc": 0.7515999943017959,
-      "test_acc": 0.7618000000715256,
+      "val_acc": 0.7662000030279159,
+      "test_acc": 0.7729999899864197,
       "val_frac": 0.1,
-      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_l1_k64\\seed2"
+      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_r16_l1_k64\\seed2"
     },
     {
       "lambda": 3.0,
       "seed": 0,
-      "val_acc": 0.7715999960899353,
-      "test_acc": 0.7707000017166138,
+      "val_acc": 0.7813999980688096,
+      "test_acc": 0.7727000057697296,
       "val_frac": 0.1,
-      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_l3_k64\\seed0"
+      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_r16_l3_k64\\seed0"
     },
     {
       "lambda": 3.0,
       "seed": 1,
-      "val_acc": 0.7645999968051911,
-      "test_acc": 0.7670999974012375,
+      "val_acc": 0.7327999949455262,
+      "test_acc": 0.7312999993562699,
       "val_frac": 0.1,
-      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_l3_k64\\seed1"
+      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_r16_l3_k64\\seed1"
     },
     {
       "lambda": 3.0,
       "seed": 2,
-      "val_acc": 0.7648000031709671,
-      "test_acc": 0.7733000040054321,
+      "val_acc": 0.754600003361702,
+      "test_acc": 0.7617000013589859,
       "val_frac": 0.1,
-      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_l3_k64\\seed2"
+      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_r16_l3_k64\\seed2"
     },
     {
       "lambda": 10.0,
       "seed": 0,
-      "val_acc": 0.7406000018119812,
-      "test_acc": 0.7359000086784363,
+      "val_acc": 0.785599997639656,
+      "test_acc": 0.7810000091791153,
       "val_frac": 0.1,
-      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_l10_k64\\seed0"
+      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_r16_l10_k64\\seed0"
     },
     {
       "lambda": 10.0,
       "seed": 1,
-      "val_acc": 0.7101999998092652,
-      "test_acc": 0.7151999980211258,
+      "val_acc": 0.7700000047683716,
+      "test_acc": 0.7791999995708465,
       "val_frac": 0.1,
-      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_l10_k64\\seed1"
+      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_r16_l10_k64\\seed1"
     },
     {
       "lambda": 10.0,
       "seed": 2,
-      "val_acc": 0.7452000081539154,
-      "test_acc": 0.7532000005245209,
+      "val_acc": 0.7563999921083451,
+      "test_acc": 0.7659999996423721,
       "val_frac": 0.1,
-      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_l10_k64\\seed2"
+      "run_dir": "experiments\\cifar100\\folora_v2\\valsel_r16_l10_k64\\seed2"
     }
   ],
   "by_lambda": {
     "1": {
       "n": 3,
-      "val_mean": 0.7472666680812835,
-      "val_std": 0.008565818818759835,
-      "test_mean": 0.7534666667381922,
-      "test_std": 0.01383197040753151
+      "val_mean": 0.7663999994595846,
+      "val_std": 0.009101648703760921,
+      "test_mean": 0.7690999994675319,
+      "test_std": 0.011459055690933258
     },
     "3": {
       "n": 3,
-      "val_mean": 0.7669999986886978,
-      "val_std": 0.003984969599022258,
-      "test_mean": 0.7703666677077612,
-      "test_std": 0.0031134151898048502
+      "val_mean": 0.7562666654586793,
+      "val_std": 0.024342830521632323,
+      "test_mean": 0.7552333354949953,
+      "test_std": 0.021444194046547994
     },
     "10": {
       "n": 3,
-      "val_mean": 0.7320000032583872,
-      "val_std": 0.019018941278966063,
-      "test_mean": 0.7347666690746943,
-      "test_std": 0.019025335517608242
+      "val_mean": 0.7706666648387909,
+      "val_std": 0.014611413603558911,
+      "test_mean": 0.7754000027974447,
+      "test_std": 0.008190241335516019
     }
   },
-  "selected_lambda": "3",
+  "selected_lambda": "10",
   "per_seed_pick": {
-    "0": "3",
-    "1": "3",
-    "2": "3"
+    "0": "10",
+    "1": "1",
+    "2": "1"
   }
 }

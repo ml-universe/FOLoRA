@@ -8,9 +8,10 @@ second-order importance kernel for each adapted layer, forms an importance-weigh
 protected subspace from its top eigendirections, and penalizes alignment of the adapter's
 displacement with those directions in proportion to their importance. We derive a
 forgetting upper bound that decomposes into Fisher-weighted subspace overlaps and showed
-that FOLoRA's regularizer minimizes its dominant term, thereby providing a principled
-stability--plasticity trade-off and containing equal-weight orthogonalization as a special
-case. We also measure the slack of that bound instead of assuming it away: at the
+that FOLoRA's regularizer minimizes its dominant term at each task boundary, giving a design
+principle for what to penalize; we do not claim that minimizing this per-boundary quantity
+minimizes the forgetting accumulated over the full training trajectory. The regularizer
+contains equal-weight orthogonalization as a special case. We also measure the slack of that bound instead of assuming it away: at the
 operating point we probe the remainder and the stationarity residual are the same order as
 the quadratic term, so the bound is presented as a design principle for what to penalize
 rather than as a tight or numerically predictive characterization of forgetting. The
@@ -30,8 +31,10 @@ report the run-to-run reproducibility floor we measured (a single-run standard d
 $0.63$ points, i.e.\ $0.89$ points for the difference of two runs at a fixed seed and a
 fixed configuration, from eleven repeated runs), and we state the resulting conclusions at the strength the data
 supports: parity with the strongest regularized baseline, rather than an improvement over
-it, and a significant advantage over the prompt and subspace baselines, with the O-LoRA
-comparison significant on CIFAR-100 and significant on the gap metric on both benchmarks.
+it; a significant advantage over L2P, CODA-Prompt and InfLoRA on both benchmarks; and,
+against O-LoRA, an accuracy margin of $+5.60$ points on CIFAR-100 that survives correction
+and $+5.74$ points on ImageNet-R at corrected $p_{\mathrm{Holm}}=0.052$, just outside the
+conventional threshold, while the gap difference survives correction on both benchmarks.
 
 The Fisher weighting itself is not what produces the margin. A tuned isotropic displacement
 penalty of matched RMS, which protects no direction in particular, reaches the same accuracy

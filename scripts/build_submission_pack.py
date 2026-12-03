@@ -168,6 +168,14 @@ def zip_reports(out: Path) -> dict[str, int]:
         entries.append((p, f"reports/{p.name}"))
     if dropped_md:
         print(f"  reports.zip: {dropped_md} Chinese Markdown note(s) left out (JSON counterpart ships)")
+    # Superseded runs: kept as the audit trail behind a corrected protocol. The
+    # third revision re-ran the validation selection at the main adapter rank
+    # (r=16); the earlier r=64 record is shipped so the claim in the response
+    # letter ("retained under reports/superseded/") is checkable in the pack.
+    sup = REPORTS / "superseded"
+    if sup.is_dir():
+        for p in sorted(sup.glob("*.json")):
+            entries.append((p, f"reports/superseded/{p.name}"))
     for sub, prefix in (("ncm", "reports/ncm"), ("ncm_matrix", "reports/ncm_matrix")):
         d = REPORTS / sub
         if d.is_dir():
@@ -223,15 +231,21 @@ def main() -> None:
     ap.add_argument("--date", default=dt.date.today().isoformat())
     # 第二轮（R2）的回复信与首轮并存，不能互相覆盖：首轮那封已经上传过，
     # 是历史凭证。默认取第二轮，`--round 1` 仍可重建首轮的包。
-    ap.add_argument("--round", type=int, choices=(1, 2), default=2)
+    ap.add_argument("--round", type=int, choices=(1, 2, 3), default=3)
     args = ap.parse_args()
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
 
-    suffix = "" if args.round == 1 else "-r2"
-    letter = PAPER / f"response-letter{suffix}" / "main.pdf"
-    cover = PAPER / f"cover-letter-revision{suffix}" / "main.pdf"
+    if args.round == 1:
+        letter = PAPER / "response-letter" / "main.pdf"
+        cover = PAPER / "cover-letter-revision" / "main.pdf"
+    elif args.round == 2:
+        letter = PAPER / "response-letter-r2" / "main.pdf"
+        cover = PAPER / "cover-letter-revision-r2" / "main.pdf"
+    else:
+        letter = PAPER / "response-letter-r3" / "main.pdf"
+        cover = PAPER / "cover-letter-r3" / "main.pdf"
     manuscript = PAPER / "main.pdf"
     marked_up = PAPER / "main-marked-up.pdf"
     for f in (letter, cover, manuscript, marked_up,
@@ -242,12 +256,13 @@ def main() -> None:
             raise SystemExit(f"missing prerequisite: {f}")
 
     # Item order in the pack follows the file table (Sec. "Files submitted with this
-    # revision"): cover letter, response, marked-up, unmarked, then the generated items.
+    # revision"): cover letter, response, marked-up, then the generated items. The
+    # unmarked manuscript is supplied as the editable source (item 4): the system takes
+    # source, not a PDF, for that item at revision stage, so no clean PDF is packed.
     pairs = [
         (cover, "cover-letter.pdf"),
         (letter, "response-to-reviewers.pdf"),
         (marked_up, "main-marked-up.pdf"),
-        (manuscript, "main.pdf"),
     ]
     pairs.append((PAPER / "revision-evidence-log.md", "revision-evidence-log.md"))
 
@@ -272,12 +287,14 @@ def main() -> None:
     # 同样是手打漂移点：稿子改一句就可能多一页。正文/参考文献/附录的分界会随内容
     # 移动，所以这里只报总页数，不猜分界。
     ms_pages = pdf_pages(manuscript)
-    compare_txt = ("the first submission was 72 pages" if args.round == 1 else
-                   "the version reviewed in round 1 was 96 pages")
-    ms_pages_txt = (f"`main.pdf` is {ms_pages} pages (title page unnumbered, body numbered from 1, "
-                    f"appendix after the references); {compare_txt}."
+    compare_txt = {1: "the first submission was 72 pages",
+                   2: "the version reviewed in round 1 was 96 pages",
+                   3: "the version reviewed in round 2 was 101 pages"}[args.round]
+    ms_pages_txt = (f"`latex-source.zip` compiles to the {ms_pages}-page manuscript (title page "
+                    f"unnumbered, body numbered from 1, appendix after the references); "
+                    f"{compare_txt}."
                     if ms_pages else
-                    f"`main.pdf` is the revised manuscript; {compare_txt}.")
+                    f"`latex-source.zip` compiles to the revised manuscript; {compare_txt}.")
 
     zip_latex(out / "latex-source.zip")
     # Fig. 1 lives in TikZ inside the manuscript, so it has no file of its own;
@@ -291,13 +308,61 @@ def main() -> None:
     # quotes this checklist's hash --- hashing it here would be circular.
     files = sorted(p for p in out.iterdir()
                    if p.is_file() and p.name not in ("submission-checklist.md", "文件说明.txt"))
-    rows = "\n".join(
-        f"| {p.name} | {p.stat().st_size:,} | `{sha256(p)[:16]}` |" for p in files
-    )
-    round_label = "major revision" if args.round == 1 else "second revision"
-    checklist = f"""# Files uploaded with this {round_label} ({args.date})
+    # In the second revision the biography, the photograph and the declaration are already
+    # in the system from round 1; the checklist has to say which rows to upload and which
+    # to leave ticked, or the author re-uploads a photograph that the profile already has.
+    carried = ({"author-biography.docx", "author-photo.jpg",
+                "Declaration of competing interests.docx"} if args.round >= 2 else set())
+    if carried:
+        table_head = ("| File | Action | Bytes | SHA-256 (first 16 hex digits) |\n"
+                      "|---|---|---:|---|")
+        rows = "\n".join(
+            f"| {p.name} | "
+            f"{'carried over --- leave ticked, do not upload' if p.name in carried else 'upload'} "
+            f"| {p.stat().st_size:,} | `{sha256(p)[:16]}` |" for p in files
+        )
+    else:
+        table_head = "| File | Bytes | SHA-256 (first 16 hex digits) |\n|---|---:|---|"
+        rows = "\n".join(
+            f"| {p.name} | {p.stat().st_size:,} | `{sha256(p)[:16]}` |" for p in files
+        )
+    round_label = {1: "major revision", 2: "second revision", 3: "third revision"}[args.round]
+    ms_number = {1: "", 2: "R1", 3: "R2"}[args.round]
+    comparison_label = {1: "first submission", 2: "version reviewed in round 1",
+                        3: "version reviewed in round 2"}[args.round]
+    if args.round == 3:
+        changed_block = f"""- Updated: `cover-letter.pdf` (1 page, written for the third round),
+  `response-to-reviewers.pdf` ({letter_pages_txt}) and `revision-evidence-log.md` (extended
+  with this round's provenance, including the recomputed validation-selection batch and the
+  superseded r=64 record).
+- Updated: `highlights.docx` (the second item is reworded to state the finding rather than a
+  preference for the weighted form, R1-1) and `abstract.docx` (the stability claim is
+  attributed to the shared adapter, R1-1; the reduced O-LoRA margins and the corrected
+  ImageNet-R $p$-value are stated, R8-3). Both match `main.tex` word for word.
+- {ms_pages_txt} No number in the main table or in any benchmark comparison changed; the
+  validation-selection paragraph of Section 5.1 and its table in Appendix A were recomputed
+  at the main adapter rank ($r{{=}}16$), and the table now covers both methods.
+- `figures.zip` is unchanged from the second revision; it is packed because the file table
+  lists it.
+- `reports.zip` adds the two validation-selection JSONs (FOLoRA and EWC-LoRA, Split
+  CIFAR-100) and the superseded r=64 record under `reports/superseded/`."""
+    else:
+        changed_block = """- New: `cover-letter.pdf` (1 page, written for this round --- the first-submission cover
+  letter states the earlier claim and is not reusable), `response-to-reviewers.pdf`
+  ({letter_pages_txt}) and `revision-evidence-log.md` (a short log: where each new number comes from, the
+  run batch behind it, and the provenance of every result that does not favour the method).
+- New: `figures.zip` (one vector PDF per figure, with the TikZ source for Fig. 1), answering
+  the decision letter's "as well as separate figure files".
+- {ms_pages_txt}
+- `highlights.docx` and `abstract.docx` are rewritten to the narrowed claim (the "~18x fewer
+  trainable parameters" statement is withdrawn and replaced by the constant footprint), and
+  match the abstract and highlights in `main.tex` word for word.
+- `abstract.docx` and `highlights.docx` carry the author's name and this revision's date in
+  their document properties.""".replace("{letter_pages_txt}", letter_pages_txt).replace(
+            "{ms_pages_txt}", ms_pages_txt)
+    checklist = f"""# Files of this {round_label} ({args.date})
 
-Manuscript NEUCOM-D-26-24287{"R1" if args.round == 2 else ""}, *Neurocomputing*. {round_label.capitalize()}.
+Manuscript NEUCOM-D-26-24287{ms_number}, *Neurocomputing*. {round_label.capitalize()}.
 
 ## Items
 
@@ -305,9 +370,11 @@ The files below are the numbered items of the file table in Section {files_secti
 response letter, in the same order, plus this checklist. The checklist cannot carry its own hash ---
 that value would describe the previous copy --- so it is not listed below.
 
-| File | Bytes | SHA-256 (first 16 hex digits) |
-|---|---:|---|
+{table_head}
 {rows}
+
+No clean PDF of the manuscript is uploaded: the file table's "unmarked" item takes the editable
+source, which is `latex-source.zip`, and the system composes the review PDF itself.
 
 ## How the pack is produced
 
@@ -328,7 +395,7 @@ The author photograph is the file extracted from page 133 of the composed R1 sub
 `latex-source.zip` holds the compile-relevant sources (including `elsarticle.cls`) flattened
 into one directory, with the `sections/`, `tables/` and `figures/` prefixes stripped from
 `\input` and `\includegraphics`, because the system rejects an archive containing folders; it
-compiles to the manuscript of item 4 without the pre-built PDF.
+compiles to the {ms_pages}-page unmarked manuscript without the pre-built PDF.
 `figures.zip` is produced by `scripts/make_figures_zip.py`: Fig. 1 is TikZ inside the
 manuscript, so the script compiles it on its own and trims it to a vector PDF, and packs it
 with the two Appendix D figures, which answers the decision letter's request for separate
@@ -346,20 +413,9 @@ fields are translated, with local absolute paths rewritten as relative ones.
 File names match Section {files_section} of the response letter verbatim, so the editorial office can check
 the two against each other.
 
-## What changed relative to the {"first submission" if args.round == 1 else "version reviewed in round 1"}
+## What changed relative to the {comparison_label}
 
-- New: `cover-letter.pdf` (1 page, written for this round --- the first-submission cover
-  letter states the earlier claim and is not reusable), `response-to-reviewers.pdf`
-  ({letter_pages_txt}) and `revision-evidence-log.md` (a short log: where each new number comes from, the
-  run batch behind it, and the provenance of every result that does not favour the method).
-- New: `figures.zip` (one vector PDF per figure, with the TikZ source for Fig. 1), answering
-  the decision letter's "as well as separate figure files".
-- {ms_pages_txt}
-- `highlights.docx` and `abstract.docx` are rewritten to the narrowed claim (the "~18x fewer
-  trainable parameters" statement is withdrawn and replaced by the constant footprint), and
-  match the abstract and highlights in `main.tex` word for word.
-- `abstract.docx` and `highlights.docx` carry the author's name and this revision's date in
-  their document properties.
+{changed_block}
 
 ## Still to be completed by the author
 

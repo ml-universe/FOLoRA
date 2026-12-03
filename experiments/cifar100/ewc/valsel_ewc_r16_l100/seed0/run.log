@@ -1,0 +1,2173 @@
+10:49:12 | INFO | === task 0/19 ===
+19:15:43 | INFO | === task 0/19 ===
+19:15:56 | INFO | task 0 epoch 0: ce=0.2174 reg=0.0000
+19:16:10 | INFO | task 0 epoch 1: ce=0.0373 reg=0.0000
+19:16:23 | INFO | task 0 epoch 2: ce=0.0219 reg=0.0000
+19:16:36 | INFO | task 0 epoch 3: ce=0.0160 reg=0.0000
+19:16:49 | INFO | task 0 epoch 4: ce=0.0063 reg=0.0000
+19:16:49 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.60 GB
+19:16:55 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9820
+19:17:00 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+19:17:00 | INFO | === task 1/19 ===
+19:17:13 | INFO | task 1 epoch 0: ce=0.3257 reg=0.0002
+19:17:26 | INFO | task 1 epoch 1: ce=0.0290 reg=0.0004
+19:17:38 | INFO | task 1 epoch 2: ce=0.0181 reg=0.0005
+19:17:51 | INFO | task 1 epoch 3: ce=0.0057 reg=0.0005
+19:18:04 | INFO | task 1 epoch 4: ce=0.0119 reg=0.0005
+19:18:04 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.62 GB
+19:18:16 | INFO | task 1 done: avg_acc_so_far(CIL)=0.7270
+19:18:21 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+19:18:21 | INFO | === task 2/19 ===
+19:18:36 | INFO | task 2 epoch 0: ce=0.3476 reg=0.0003
+19:18:49 | INFO | task 2 epoch 1: ce=0.0254 reg=0.0006
+19:19:02 | INFO | task 2 epoch 2: ce=0.0104 reg=0.0007
+19:19:15 | INFO | task 2 epoch 3: ce=0.0016 reg=0.0007
+19:19:28 | INFO | task 2 epoch 4: ce=0.0006 reg=0.0006
+19:19:28 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:19:47 | INFO | task 2 done: avg_acc_so_far(CIL)=0.5160
+19:19:51 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+19:19:52 | INFO | === task 3/19 ===
+19:20:07 | INFO | task 3 epoch 0: ce=0.4333 reg=0.0003
+19:20:20 | INFO | task 3 epoch 1: ce=0.0229 reg=0.0005
+19:20:33 | INFO | task 3 epoch 2: ce=0.0056 reg=0.0005
+19:20:46 | INFO | task 3 epoch 3: ce=0.0029 reg=0.0006
+19:20:59 | INFO | task 3 epoch 4: ce=0.0076 reg=0.0006
+19:20:59 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:21:25 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3355
+19:21:30 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+19:21:30 | INFO | === task 4/19 ===
+19:21:45 | INFO | task 4 epoch 0: ce=0.4298 reg=0.0004
+19:22:00 | INFO | task 4 epoch 1: ce=0.0220 reg=0.0005
+19:22:13 | INFO | task 4 epoch 2: ce=0.0148 reg=0.0007
+19:22:25 | INFO | task 4 epoch 3: ce=0.0055 reg=0.0008
+19:22:38 | INFO | task 4 epoch 4: ce=0.0014 reg=0.0008
+19:22:38 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:23:11 | INFO | task 4 done: avg_acc_so_far(CIL)=0.2756
+19:23:15 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+19:23:16 | INFO | === task 5/19 ===
+19:23:30 | INFO | task 5 epoch 0: ce=0.4003 reg=0.0004
+19:23:44 | INFO | task 5 epoch 1: ce=0.0139 reg=0.0006
+19:23:57 | INFO | task 5 epoch 2: ce=0.0023 reg=0.0006
+19:24:10 | INFO | task 5 epoch 3: ce=0.0011 reg=0.0006
+19:24:23 | INFO | task 5 epoch 4: ce=0.0007 reg=0.0005
+19:24:23 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:25:02 | INFO | task 5 done: avg_acc_so_far(CIL)=0.2340
+19:25:07 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+19:25:07 | INFO | === task 6/19 ===
+19:25:23 | INFO | task 6 epoch 0: ce=0.3823 reg=0.0004
+19:25:36 | INFO | task 6 epoch 1: ce=0.0191 reg=0.0006
+19:25:49 | INFO | task 6 epoch 2: ce=0.0159 reg=0.0009
+19:26:01 | INFO | task 6 epoch 3: ce=0.0015 reg=0.0009
+19:26:14 | INFO | task 6 epoch 4: ce=0.0008 reg=0.0008
+19:26:14 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:27:00 | INFO | task 6 done: avg_acc_so_far(CIL)=0.1894
+19:27:05 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+19:27:05 | INFO | === task 7/19 ===
+19:27:20 | INFO | task 7 epoch 0: ce=0.4496 reg=0.0004
+19:27:34 | INFO | task 7 epoch 1: ce=0.0406 reg=0.0007
+19:27:46 | INFO | task 7 epoch 2: ce=0.0112 reg=0.0008
+19:27:59 | INFO | task 7 epoch 3: ce=0.0109 reg=0.0009
+19:28:12 | INFO | task 7 epoch 4: ce=0.0027 reg=0.0009
+19:28:12 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:29:04 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2002
+19:29:09 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+19:29:09 | INFO | === task 8/19 ===
+19:29:24 | INFO | task 8 epoch 0: ce=0.4547 reg=0.0007
+19:29:38 | INFO | task 8 epoch 1: ce=0.0288 reg=0.0012
+19:29:51 | INFO | task 8 epoch 2: ce=0.0085 reg=0.0015
+19:30:04 | INFO | task 8 epoch 3: ce=0.0195 reg=0.0019
+19:30:17 | INFO | task 8 epoch 4: ce=0.0071 reg=0.0022
+19:30:17 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:31:16 | INFO | task 8 done: avg_acc_so_far(CIL)=0.1553
+19:31:20 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+19:31:20 | INFO | === task 9/19 ===
+19:31:36 | INFO | task 9 epoch 0: ce=0.3595 reg=0.0010
+19:31:49 | INFO | task 9 epoch 1: ce=0.0201 reg=0.0016
+19:32:02 | INFO | task 9 epoch 2: ce=0.0160 reg=0.0021
+19:32:15 | INFO | task 9 epoch 3: ce=0.0022 reg=0.0024
+19:32:28 | INFO | task 9 epoch 4: ce=0.0027 reg=0.0024
+19:32:28 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:33:34 | INFO | task 9 done: avg_acc_so_far(CIL)=0.1738
+19:33:39 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.10 GB
+19:33:39 | INFO | === task 10/19 ===
+19:33:55 | INFO | task 10 epoch 0: ce=0.5020 reg=0.0029
+19:34:08 | INFO | task 10 epoch 1: ce=0.0345 reg=0.0047
+19:34:20 | INFO | task 10 epoch 2: ce=0.0078 reg=0.0056
+19:34:33 | INFO | task 10 epoch 3: ce=0.0026 reg=0.0054
+19:34:46 | INFO | task 10 epoch 4: ce=0.0013 reg=0.0050
+19:34:46 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.59 GB
+19:35:59 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1389
+19:36:04 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.16 GB
+19:36:04 | INFO | === task 11/19 ===
+19:36:19 | INFO | task 11 epoch 0: ce=0.6032 reg=0.0031
+19:36:33 | INFO | task 11 epoch 1: ce=0.0970 reg=0.0050
+19:36:46 | INFO | task 11 epoch 2: ce=0.0479 reg=0.0063
+19:36:59 | INFO | task 11 epoch 3: ce=0.0408 reg=0.0073
+19:37:11 | INFO | task 11 epoch 4: ce=0.0170 reg=0.0086
+19:37:11 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:38:30 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1223
+19:38:35 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+19:38:35 | INFO | === task 12/19 ===
+19:38:51 | INFO | task 12 epoch 0: ce=0.4360 reg=0.0357
+19:39:04 | INFO | task 12 epoch 1: ce=0.0144 reg=0.0282
+19:39:17 | INFO | task 12 epoch 2: ce=0.0136 reg=0.0305
+19:39:30 | INFO | task 12 epoch 3: ce=0.0027 reg=0.0198
+19:39:43 | INFO | task 12 epoch 4: ce=0.0019 reg=0.0129
+19:39:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:41:08 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1185
+19:41:14 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+19:41:14 | INFO | === task 13/19 ===
+19:41:29 | INFO | task 13 epoch 0: ce=0.4245 reg=0.0375
+19:41:43 | INFO | task 13 epoch 1: ce=0.0337 reg=0.0393
+19:41:56 | INFO | task 13 epoch 2: ce=0.0128 reg=0.0323
+19:42:09 | INFO | task 13 epoch 3: ce=0.0180 reg=0.0315
+19:42:22 | INFO | task 13 epoch 4: ce=0.0291 reg=0.0597
+19:42:22 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:43:53 | INFO | task 13 done: avg_acc_so_far(CIL)=0.0970
+19:43:58 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.16 GB
+19:43:58 | INFO | === task 14/19 ===
+19:44:14 | INFO | task 14 epoch 0: ce=0.4282 reg=0.0825
+19:44:27 | INFO | task 14 epoch 1: ce=0.0665 reg=0.0478
+19:44:40 | INFO | task 14 epoch 2: ce=0.0508 reg=0.0393
+19:44:53 | INFO | task 14 epoch 3: ce=0.0475 reg=0.0455
+19:45:06 | INFO | task 14 epoch 4: ce=0.0381 reg=0.0461
+19:45:06 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:46:45 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1285
+19:46:49 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+19:46:49 | INFO | === task 15/19 ===
+19:47:05 | INFO | task 15 epoch 0: ce=0.3609 reg=0.0948
+19:47:21 | INFO | task 15 epoch 1: ce=0.0488 reg=0.0826
+19:47:34 | INFO | task 15 epoch 2: ce=0.0236 reg=0.0694
+19:47:49 | INFO | task 15 epoch 3: ce=0.0134 reg=0.0450
+19:48:03 | INFO | task 15 epoch 4: ce=0.0114 reg=0.0450
+19:48:03 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:49:56 | INFO | task 15 done: avg_acc_so_far(CIL)=0.1175
+19:50:00 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.16 GB
+19:50:01 | INFO | === task 16/19 ===
+19:50:16 | INFO | task 16 epoch 0: ce=0.3593 reg=0.1288
+19:50:29 | INFO | task 16 epoch 1: ce=0.0419 reg=0.0786
+19:50:42 | INFO | task 16 epoch 2: ce=0.0292 reg=0.0786
+19:50:55 | INFO | task 16 epoch 3: ce=0.0130 reg=0.0510
+19:51:08 | INFO | task 16 epoch 4: ce=0.0239 reg=0.0893
+19:51:08 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+19:53:03 | INFO | task 16 done: avg_acc_so_far(CIL)=0.1119
+19:53:10 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.16 GB
+19:53:10 | INFO | === task 17/19 ===
+19:53:25 | INFO | task 17 epoch 0: ce=0.4776 reg=0.1362
+19:53:41 | INFO | task 17 epoch 1: ce=0.1271 reg=0.1044
+19:53:56 | INFO | task 17 epoch 2: ce=0.0784 reg=0.1059
+19:54:10 | INFO | task 17 epoch 3: ce=0.0577 reg=0.0994
+19:54:24 | INFO | task 17 epoch 4: ce=0.0623 reg=0.1349
+19:54:24 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.64 GB
+19:56:32 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0960
+19:56:37 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+19:56:38 | INFO | === task 18/19 ===
+19:56:53 | INFO | task 18 epoch 0: ce=0.3805 reg=0.1398
+19:57:09 | INFO | task 18 epoch 1: ce=0.0677 reg=0.0989
+19:57:24 | INFO | task 18 epoch 2: ce=0.0345 reg=0.0861
+19:57:38 | INFO | task 18 epoch 3: ce=0.0456 reg=0.0774
+19:57:51 | INFO | task 18 epoch 4: ce=0.0471 reg=0.1372
+19:57:51 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+20:00:07 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0935
+20:00:12 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+20:00:12 | INFO | === task 19/19 ===
+20:00:27 | INFO | task 19 epoch 0: ce=0.3208 reg=0.1369
+20:00:43 | INFO | task 19 epoch 1: ce=0.0498 reg=0.0563
+20:00:58 | INFO | task 19 epoch 2: ce=0.0386 reg=0.0563
+20:01:12 | INFO | task 19 epoch 3: ce=0.0368 reg=0.0505
+20:01:25 | INFO | task 19 epoch 4: ce=0.0387 reg=0.0580
+20:01:25 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.63 GB
+20:03:46 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0821
+20:03:51 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+20:03:51 | INFO | finished. final_acc_cil=0.0821 forgetting_cil=0.8984 final_acc_til=0.8895
+20:08:19 | INFO | === task 0/19 ===
+20:08:34 | INFO | task 0 epoch 0: ce=0.2688 reg=0.0000
+20:08:47 | INFO | task 0 epoch 1: ce=0.0318 reg=0.0000
+20:08:59 | INFO | task 0 epoch 2: ce=0.0198 reg=0.0000
+20:09:12 | INFO | task 0 epoch 3: ce=0.0029 reg=0.0000
+20:09:25 | INFO | task 0 epoch 4: ce=0.0009 reg=0.0000
+20:09:25 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+20:09:31 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9840
+20:09:36 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+20:09:36 | INFO | === task 1/19 ===
+20:09:51 | INFO | task 1 epoch 0: ce=0.3684 reg=0.0020
+20:10:04 | INFO | task 1 epoch 1: ce=0.0139 reg=0.0026
+20:10:17 | INFO | task 1 epoch 2: ce=0.0092 reg=0.0028
+20:10:30 | INFO | task 1 epoch 3: ce=0.0051 reg=0.0029
+20:10:42 | INFO | task 1 epoch 4: ce=0.0009 reg=0.0026
+20:10:42 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+20:10:56 | INFO | task 1 done: avg_acc_so_far(CIL)=0.5670
+20:11:01 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+20:11:01 | INFO | === task 2/19 ===
+20:11:16 | INFO | task 2 epoch 0: ce=0.5258 reg=0.0020
+20:11:30 | INFO | task 2 epoch 1: ce=0.0940 reg=0.0031
+20:11:43 | INFO | task 2 epoch 2: ce=0.0518 reg=0.0037
+20:11:56 | INFO | task 2 epoch 3: ce=0.0370 reg=0.0045
+20:12:09 | INFO | task 2 epoch 4: ce=0.0139 reg=0.0048
+20:12:09 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:12:29 | INFO | task 2 done: avg_acc_so_far(CIL)=0.4600
+20:12:34 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+20:12:34 | INFO | === task 3/19 ===
+20:12:50 | INFO | task 3 epoch 0: ce=0.5755 reg=0.0024
+20:13:03 | INFO | task 3 epoch 1: ce=0.0529 reg=0.0039
+20:13:16 | INFO | task 3 epoch 2: ce=0.0294 reg=0.0048
+20:13:29 | INFO | task 3 epoch 3: ce=0.0188 reg=0.0052
+20:13:42 | INFO | task 3 epoch 4: ce=0.0067 reg=0.0056
+20:13:42 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:14:08 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3025
+20:14:14 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+20:14:14 | INFO | === task 4/19 ===
+20:14:29 | INFO | task 4 epoch 0: ce=0.4347 reg=0.0025
+20:14:45 | INFO | task 4 epoch 1: ce=0.0224 reg=0.0038
+20:14:57 | INFO | task 4 epoch 2: ce=0.0083 reg=0.0041
+20:15:10 | INFO | task 4 epoch 3: ce=0.0128 reg=0.0049
+20:15:23 | INFO | task 4 epoch 4: ce=0.0017 reg=0.0048
+20:15:23 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:15:56 | INFO | task 4 done: avg_acc_so_far(CIL)=0.2728
+20:16:01 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+20:16:01 | INFO | === task 5/19 ===
+20:16:16 | INFO | task 5 epoch 0: ce=0.3495 reg=0.0024
+20:16:31 | INFO | task 5 epoch 1: ce=0.0141 reg=0.0036
+20:16:44 | INFO | task 5 epoch 2: ce=0.0073 reg=0.0042
+20:16:57 | INFO | task 5 epoch 3: ce=0.0223 reg=0.0056
+20:17:10 | INFO | task 5 epoch 4: ce=0.0061 reg=0.0059
+20:17:10 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:17:49 | INFO | task 5 done: avg_acc_so_far(CIL)=0.2307
+20:17:54 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+20:17:54 | INFO | === task 6/19 ===
+20:18:10 | INFO | task 6 epoch 0: ce=0.5783 reg=0.0033
+20:18:24 | INFO | task 6 epoch 1: ce=0.1303 reg=0.0055
+20:18:36 | INFO | task 6 epoch 2: ce=0.0730 reg=0.0071
+20:18:49 | INFO | task 6 epoch 3: ce=0.0331 reg=0.0078
+20:19:02 | INFO | task 6 epoch 4: ce=0.0172 reg=0.0083
+20:19:02 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:19:47 | INFO | task 6 done: avg_acc_so_far(CIL)=0.2149
+20:19:54 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+20:19:54 | INFO | === task 7/19 ===
+20:20:09 | INFO | task 7 epoch 0: ce=0.4072 reg=0.0092
+20:20:24 | INFO | task 7 epoch 1: ce=0.0282 reg=0.0135
+20:20:37 | INFO | task 7 epoch 2: ce=0.0083 reg=0.0125
+20:20:50 | INFO | task 7 epoch 3: ce=0.0233 reg=0.0157
+20:21:03 | INFO | task 7 epoch 4: ce=0.0023 reg=0.0150
+20:21:03 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:21:54 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2057
+20:21:59 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+20:21:59 | INFO | === task 8/19 ===
+20:22:16 | INFO | task 8 epoch 0: ce=0.3700 reg=0.0091
+20:22:29 | INFO | task 8 epoch 1: ce=0.0081 reg=0.0103
+20:22:42 | INFO | task 8 epoch 2: ce=0.0020 reg=0.0079
+20:22:55 | INFO | task 8 epoch 3: ce=0.0009 reg=0.0059
+20:23:08 | INFO | task 8 epoch 4: ce=0.0007 reg=0.0046
+20:23:08 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:24:06 | INFO | task 8 done: avg_acc_so_far(CIL)=0.1822
+20:24:12 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+20:24:12 | INFO | === task 9/19 ===
+20:24:27 | INFO | task 9 epoch 0: ce=0.5161 reg=0.0089
+20:24:41 | INFO | task 9 epoch 1: ce=0.1362 reg=0.0144
+20:24:54 | INFO | task 9 epoch 2: ce=0.0817 reg=0.0187
+20:25:07 | INFO | task 9 epoch 3: ce=0.0429 reg=0.0207
+20:25:20 | INFO | task 9 epoch 4: ce=0.0318 reg=0.0235
+20:25:20 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:26:25 | INFO | task 9 done: avg_acc_so_far(CIL)=0.1810
+20:26:30 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+20:26:31 | INFO | === task 10/19 ===
+20:26:46 | INFO | task 10 epoch 0: ce=0.3873 reg=0.0266
+20:26:59 | INFO | task 10 epoch 1: ce=0.0225 reg=0.0296
+20:27:12 | INFO | task 10 epoch 2: ce=0.0107 reg=0.0247
+20:27:25 | INFO | task 10 epoch 3: ce=0.0058 reg=0.0228
+20:27:38 | INFO | task 10 epoch 4: ce=0.0027 reg=0.0160
+20:27:38 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:28:50 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1536
+20:28:56 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+20:28:56 | INFO | === task 11/19 ===
+20:29:11 | INFO | task 11 epoch 0: ce=0.3840 reg=0.0265
+20:29:25 | INFO | task 11 epoch 1: ce=0.0238 reg=0.0309
+20:29:38 | INFO | task 11 epoch 2: ce=0.0132 reg=0.0295
+20:29:51 | INFO | task 11 epoch 3: ce=0.0061 reg=0.0201
+20:30:04 | INFO | task 11 epoch 4: ce=0.0182 reg=0.0367
+20:30:04 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:31:22 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1142
+20:31:28 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+20:31:28 | INFO | === task 12/19 ===
+20:31:44 | INFO | task 12 epoch 0: ce=0.4526 reg=0.0762
+20:31:58 | INFO | task 12 epoch 1: ce=0.0211 reg=0.0486
+20:32:11 | INFO | task 12 epoch 2: ce=0.0077 reg=0.0342
+20:32:23 | INFO | task 12 epoch 3: ce=0.0056 reg=0.0275
+20:32:36 | INFO | task 12 epoch 4: ce=0.0061 reg=0.0318
+20:32:36 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:34:03 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1160
+20:34:08 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+20:34:08 | INFO | === task 13/19 ===
+20:34:24 | INFO | task 13 epoch 0: ce=0.3623 reg=0.0674
+20:34:38 | INFO | task 13 epoch 1: ce=0.0066 reg=0.0356
+20:34:51 | INFO | task 13 epoch 2: ce=0.0233 reg=0.0515
+20:35:04 | INFO | task 13 epoch 3: ce=0.0106 reg=0.0477
+20:35:17 | INFO | task 13 epoch 4: ce=0.0022 reg=0.0232
+20:35:17 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:36:51 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1033
+20:36:56 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+20:36:56 | INFO | === task 14/19 ===
+20:37:11 | INFO | task 14 epoch 0: ce=0.3995 reg=0.0811
+20:37:26 | INFO | task 14 epoch 1: ce=0.0246 reg=0.0535
+20:37:39 | INFO | task 14 epoch 2: ce=0.0090 reg=0.0327
+20:37:52 | INFO | task 14 epoch 3: ce=0.0126 reg=0.0322
+20:38:05 | INFO | task 14 epoch 4: ce=0.0032 reg=0.0260
+20:38:05 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:39:45 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1103
+20:39:50 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+20:39:51 | INFO | === task 15/19 ===
+20:40:06 | INFO | task 15 epoch 0: ce=0.3427 reg=0.0770
+20:40:20 | INFO | task 15 epoch 1: ce=0.0260 reg=0.0606
+20:40:33 | INFO | task 15 epoch 2: ce=0.0252 reg=0.0497
+20:40:46 | INFO | task 15 epoch 3: ce=0.0068 reg=0.0385
+20:40:59 | INFO | task 15 epoch 4: ce=0.0040 reg=0.0236
+20:40:59 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:42:44 | INFO | task 15 done: avg_acc_so_far(CIL)=0.1116
+20:42:49 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+20:42:50 | INFO | === task 16/19 ===
+20:43:04 | INFO | task 16 epoch 0: ce=0.3512 reg=0.0751
+20:43:19 | INFO | task 16 epoch 1: ce=0.0252 reg=0.0539
+20:43:32 | INFO | task 16 epoch 2: ce=0.0191 reg=0.0507
+20:43:45 | INFO | task 16 epoch 3: ce=0.0105 reg=0.0395
+20:43:58 | INFO | task 16 epoch 4: ce=0.0077 reg=0.0415
+20:43:58 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:45:50 | INFO | task 16 done: avg_acc_so_far(CIL)=0.1325
+20:45:55 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+20:45:55 | INFO | === task 17/19 ===
+20:46:11 | INFO | task 17 epoch 0: ce=0.3609 reg=0.0800
+20:46:24 | INFO | task 17 epoch 1: ce=0.0178 reg=0.0584
+20:46:36 | INFO | task 17 epoch 2: ce=0.0106 reg=0.0322
+20:46:49 | INFO | task 17 epoch 3: ce=0.0111 reg=0.0407
+20:47:02 | INFO | task 17 epoch 4: ce=0.0054 reg=0.0269
+20:47:02 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:49:01 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0943
+20:49:07 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+20:49:07 | INFO | === task 18/19 ===
+20:49:22 | INFO | task 18 epoch 0: ce=0.4042 reg=0.0849
+20:49:36 | INFO | task 18 epoch 1: ce=0.0435 reg=0.0549
+20:49:49 | INFO | task 18 epoch 2: ce=0.0297 reg=0.0438
+20:50:02 | INFO | task 18 epoch 3: ce=0.0336 reg=0.0542
+20:50:15 | INFO | task 18 epoch 4: ce=0.0174 reg=0.0502
+20:50:15 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+20:52:19 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0860
+20:52:25 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+20:52:25 | INFO | === task 19/19 ===
+20:52:39 | INFO | task 19 epoch 0: ce=0.3750 reg=0.1358
+20:52:53 | INFO | task 19 epoch 1: ce=0.0607 reg=0.1134
+20:53:06 | INFO | task 19 epoch 2: ce=0.0310 reg=0.0683
+20:53:19 | INFO | task 19 epoch 3: ce=0.0472 reg=0.1164
+20:53:32 | INFO | task 19 epoch 4: ce=0.0203 reg=0.0636
+20:53:32 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+20:55:42 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0895
+20:55:48 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+20:55:48 | INFO | finished. final_acc_cil=0.0895 forgetting_cil=0.8932 final_acc_til=0.9212
+21:00:22 | INFO | === task 0/19 ===
+21:00:35 | INFO | task 0 epoch 0: ce=0.1686 reg=0.0000
+21:00:48 | INFO | task 0 epoch 1: ce=0.0241 reg=0.0000
+21:01:01 | INFO | task 0 epoch 2: ce=0.0056 reg=0.0000
+21:01:14 | INFO | task 0 epoch 3: ce=0.0003 reg=0.0000
+21:01:28 | INFO | task 0 epoch 4: ce=0.0002 reg=0.0000
+21:01:28 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+21:01:34 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9940
+21:01:40 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+21:01:40 | INFO | === task 1/19 ===
+21:01:54 | INFO | task 1 epoch 0: ce=0.2862 reg=0.0000
+21:02:09 | INFO | task 1 epoch 1: ce=0.0188 reg=0.0000
+21:02:22 | INFO | task 1 epoch 2: ce=0.0038 reg=0.0000
+21:02:36 | INFO | task 1 epoch 3: ce=0.0011 reg=0.0000
+21:02:50 | INFO | task 1 epoch 4: ce=0.0004 reg=0.0000
+21:02:50 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+21:03:02 | INFO | task 1 done: avg_acc_so_far(CIL)=0.6100
+21:03:07 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+21:03:08 | INFO | === task 2/19 ===
+21:03:22 | INFO | task 2 epoch 0: ce=0.3689 reg=0.0000
+21:03:35 | INFO | task 2 epoch 1: ce=0.0148 reg=0.0000
+21:03:49 | INFO | task 2 epoch 2: ce=0.0061 reg=0.0000
+21:04:02 | INFO | task 2 epoch 3: ce=0.0055 reg=0.0000
+21:04:16 | INFO | task 2 epoch 4: ce=0.0010 reg=0.0000
+21:04:16 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:04:34 | INFO | task 2 done: avg_acc_so_far(CIL)=0.5193
+21:04:39 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+21:04:39 | INFO | === task 3/19 ===
+21:04:55 | INFO | task 3 epoch 0: ce=0.3138 reg=0.0000
+21:05:09 | INFO | task 3 epoch 1: ce=0.0138 reg=0.0000
+21:05:23 | INFO | task 3 epoch 2: ce=0.0052 reg=0.0000
+21:05:37 | INFO | task 3 epoch 3: ce=0.0011 reg=0.0000
+21:05:51 | INFO | task 3 epoch 4: ce=0.0006 reg=0.0000
+21:05:51 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:06:17 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3760
+21:06:22 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+21:06:22 | INFO | === task 4/19 ===
+21:06:38 | INFO | task 4 epoch 0: ce=0.4466 reg=0.0000
+21:06:52 | INFO | task 4 epoch 1: ce=0.0342 reg=0.0000
+21:07:05 | INFO | task 4 epoch 2: ce=0.0186 reg=0.0000
+21:07:19 | INFO | task 4 epoch 3: ce=0.0029 reg=0.0001
+21:07:32 | INFO | task 4 epoch 4: ce=0.0010 reg=0.0001
+21:07:32 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:08:06 | INFO | task 4 done: avg_acc_so_far(CIL)=0.3244
+21:08:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+21:08:12 | INFO | === task 5/19 ===
+21:08:27 | INFO | task 5 epoch 0: ce=0.4669 reg=0.0000
+21:08:40 | INFO | task 5 epoch 1: ce=0.0434 reg=0.0001
+21:08:53 | INFO | task 5 epoch 2: ce=0.0345 reg=0.0001
+21:09:07 | INFO | task 5 epoch 3: ce=0.0170 reg=0.0001
+21:09:20 | INFO | task 5 epoch 4: ce=0.0174 reg=0.0001
+21:09:20 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:09:59 | INFO | task 5 done: avg_acc_so_far(CIL)=0.2757
+21:10:05 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+21:10:05 | INFO | === task 6/19 ===
+21:10:20 | INFO | task 6 epoch 0: ce=0.4086 reg=0.0211
+21:10:33 | INFO | task 6 epoch 1: ce=0.0181 reg=0.0192
+21:10:46 | INFO | task 6 epoch 2: ce=0.0094 reg=0.0184
+21:10:59 | INFO | task 6 epoch 3: ce=0.0094 reg=0.0172
+21:11:13 | INFO | task 6 epoch 4: ce=0.0110 reg=0.0207
+21:11:13 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:11:59 | INFO | task 6 done: avg_acc_so_far(CIL)=0.2051
+21:12:05 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+21:12:05 | INFO | === task 7/19 ===
+21:12:20 | INFO | task 7 epoch 0: ce=0.3815 reg=0.0201
+21:12:34 | INFO | task 7 epoch 1: ce=0.0229 reg=0.0205
+21:12:46 | INFO | task 7 epoch 2: ce=0.0075 reg=0.0154
+21:12:59 | INFO | task 7 epoch 3: ce=0.0051 reg=0.0140
+21:13:12 | INFO | task 7 epoch 4: ce=0.0231 reg=0.0196
+21:13:12 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:14:06 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2243
+21:14:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+21:14:11 | INFO | === task 8/19 ===
+21:14:27 | INFO | task 8 epoch 0: ce=0.3857 reg=0.0384
+21:14:41 | INFO | task 8 epoch 1: ce=0.0341 reg=0.0459
+21:14:53 | INFO | task 8 epoch 2: ce=0.0128 reg=0.0365
+21:15:06 | INFO | task 8 epoch 3: ce=0.0162 reg=0.0389
+21:15:19 | INFO | task 8 epoch 4: ce=0.0094 reg=0.0346
+21:15:19 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:16:22 | INFO | task 8 done: avg_acc_so_far(CIL)=0.2018
+21:16:27 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+21:16:27 | INFO | === task 9/19 ===
+21:16:44 | INFO | task 9 epoch 0: ce=0.4386 reg=0.0627
+21:17:00 | INFO | task 9 epoch 1: ce=0.0875 reg=0.0675
+21:17:13 | INFO | task 9 epoch 2: ce=0.0328 reg=0.0644
+21:17:27 | INFO | task 9 epoch 3: ce=0.0189 reg=0.0446
+21:17:43 | INFO | task 9 epoch 4: ce=0.0093 reg=0.0437
+21:17:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:18:54 | INFO | task 9 done: avg_acc_so_far(CIL)=0.1716
+21:19:01 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+21:19:01 | INFO | === task 10/19 ===
+21:19:16 | INFO | task 10 epoch 0: ce=0.3318 reg=0.0546
+21:19:31 | INFO | task 10 epoch 1: ce=0.0277 reg=0.0425
+21:19:46 | INFO | task 10 epoch 2: ce=0.0088 reg=0.0323
+21:20:01 | INFO | task 10 epoch 3: ce=0.0033 reg=0.0147
+21:20:15 | INFO | task 10 epoch 4: ce=0.0019 reg=0.0094
+21:20:15 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:21:33 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1953
+21:21:38 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+21:21:39 | INFO | === task 11/19 ===
+21:21:54 | INFO | task 11 epoch 0: ce=0.3064 reg=0.0528
+21:22:10 | INFO | task 11 epoch 1: ce=0.0122 reg=0.0354
+21:22:24 | INFO | task 11 epoch 2: ce=0.0084 reg=0.0222
+21:22:40 | INFO | task 11 epoch 3: ce=0.0152 reg=0.0354
+21:22:54 | INFO | task 11 epoch 4: ce=0.0023 reg=0.0168
+21:22:54 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:24:21 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1880
+21:24:27 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+21:24:27 | INFO | === task 12/19 ===
+21:24:43 | INFO | task 12 epoch 0: ce=0.3730 reg=0.0571
+21:24:58 | INFO | task 12 epoch 1: ce=0.0292 reg=0.0404
+21:25:13 | INFO | task 12 epoch 2: ce=0.0156 reg=0.0408
+21:25:28 | INFO | task 12 epoch 3: ce=0.0074 reg=0.0246
+21:25:42 | INFO | task 12 epoch 4: ce=0.0072 reg=0.0377
+21:25:42 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:27:15 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1469
+21:27:20 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+21:27:20 | INFO | === task 13/19 ===
+21:27:36 | INFO | task 13 epoch 0: ce=0.6077 reg=0.0657
+21:27:51 | INFO | task 13 epoch 1: ce=0.1539 reg=0.0613
+21:28:07 | INFO | task 13 epoch 2: ce=0.1126 reg=0.0677
+21:28:21 | INFO | task 13 epoch 3: ce=0.0591 reg=0.0628
+21:28:35 | INFO | task 13 epoch 4: ce=0.0567 reg=0.0839
+21:28:35 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:30:15 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1210
+21:30:21 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+21:30:21 | INFO | === task 14/19 ===
+21:30:38 | INFO | task 14 epoch 0: ce=0.4841 reg=0.0900
+21:30:54 | INFO | task 14 epoch 1: ce=0.1436 reg=0.0759
+21:31:10 | INFO | task 14 epoch 2: ce=0.1077 reg=0.0702
+21:31:26 | INFO | task 14 epoch 3: ce=0.0894 reg=0.1054
+21:31:41 | INFO | task 14 epoch 4: ce=0.0732 reg=0.0685
+21:31:41 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:33:28 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1296
+21:33:34 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+21:33:34 | INFO | === task 15/19 ===
+21:33:51 | INFO | task 15 epoch 0: ce=0.3567 reg=0.1093
+21:34:08 | INFO | task 15 epoch 1: ce=0.0306 reg=0.0604
+21:34:25 | INFO | task 15 epoch 2: ce=0.0220 reg=0.0494
+21:34:41 | INFO | task 15 epoch 3: ce=0.0217 reg=0.0644
+21:34:56 | INFO | task 15 epoch 4: ce=0.0075 reg=0.0306
+21:34:56 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:36:56 | INFO | task 15 done: avg_acc_so_far(CIL)=0.1140
+21:37:01 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+21:37:01 | INFO | === task 16/19 ===
+21:37:18 | INFO | task 16 epoch 0: ce=0.5714 reg=0.1433
+21:37:33 | INFO | task 16 epoch 1: ce=0.0965 reg=0.1038
+21:37:49 | INFO | task 16 epoch 2: ce=0.0640 reg=0.1009
+21:38:05 | INFO | task 16 epoch 3: ce=0.0475 reg=0.0999
+21:38:21 | INFO | task 16 epoch 4: ce=0.0423 reg=0.1037
+21:38:21 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:40:26 | INFO | task 16 done: avg_acc_so_far(CIL)=0.1035
+21:40:32 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+21:40:32 | INFO | === task 17/19 ===
+21:40:48 | INFO | task 17 epoch 0: ce=0.5960 reg=0.1419
+21:41:04 | INFO | task 17 epoch 1: ce=0.1296 reg=0.1074
+21:41:20 | INFO | task 17 epoch 2: ce=0.0730 reg=0.1013
+21:41:35 | INFO | task 17 epoch 3: ce=0.0628 reg=0.1065
+21:41:51 | INFO | task 17 epoch 4: ce=0.0418 reg=0.0926
+21:41:51 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:43:59 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0720
+21:44:05 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+21:44:06 | INFO | === task 18/19 ===
+21:44:21 | INFO | task 18 epoch 0: ce=0.3661 reg=0.1285
+21:44:37 | INFO | task 18 epoch 1: ce=0.0501 reg=0.0791
+21:44:53 | INFO | task 18 epoch 2: ce=0.0241 reg=0.0563
+21:45:10 | INFO | task 18 epoch 3: ce=0.0254 reg=0.0589
+21:45:26 | INFO | task 18 epoch 4: ce=0.0174 reg=0.0365
+21:45:26 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+21:47:44 | INFO | task 18 done: avg_acc_so_far(CIL)=0.1078
+21:47:49 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+21:47:49 | INFO | === task 19/19 ===
+21:48:05 | INFO | task 19 epoch 0: ce=0.4391 reg=0.1239
+21:48:21 | INFO | task 19 epoch 1: ce=0.1668 reg=0.0867
+21:48:37 | INFO | task 19 epoch 2: ce=0.1317 reg=0.0857
+21:48:52 | INFO | task 19 epoch 3: ce=0.1283 reg=0.0929
+21:49:08 | INFO | task 19 epoch 4: ce=0.0994 reg=0.0840
+21:49:08 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+21:51:39 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0943
+21:51:45 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+21:51:45 | INFO | finished. final_acc_cil=0.0943 forgetting_cil=0.8807 final_acc_til=0.9092
+21:56:49 | INFO | === task 0/19 ===
+21:57:04 | INFO | task 0 epoch 0: ce=0.2174 reg=0.0000
+21:57:20 | INFO | task 0 epoch 1: ce=0.0373 reg=0.0000
+21:57:33 | INFO | task 0 epoch 2: ce=0.0203 reg=0.0000
+21:57:47 | INFO | task 0 epoch 3: ce=0.0195 reg=0.0000
+21:58:02 | INFO | task 0 epoch 4: ce=0.0067 reg=0.0000
+21:58:02 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+21:58:08 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9780
+21:58:13 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+21:58:13 | INFO | === task 1/19 ===
+21:58:29 | INFO | task 1 epoch 0: ce=0.3443 reg=0.0003
+21:58:45 | INFO | task 1 epoch 1: ce=0.0298 reg=0.0006
+21:59:03 | INFO | task 1 epoch 2: ce=0.0186 reg=0.0007
+21:59:20 | INFO | task 1 epoch 3: ce=0.0032 reg=0.0007
+21:59:38 | INFO | task 1 epoch 4: ce=0.0016 reg=0.0007
+21:59:38 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+21:59:55 | INFO | task 1 done: avg_acc_so_far(CIL)=0.7190
+22:00:10 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+22:00:10 | INFO | === task 2/19 ===
+22:00:28 | INFO | task 2 epoch 0: ce=0.3576 reg=0.0004
+22:00:45 | INFO | task 2 epoch 1: ce=0.0332 reg=0.0007
+22:01:04 | INFO | task 2 epoch 2: ce=0.0039 reg=0.0007
+22:01:21 | INFO | task 2 epoch 3: ce=0.0013 reg=0.0006
+22:01:39 | INFO | task 2 epoch 4: ce=0.0006 reg=0.0005
+22:01:39 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:02:06 | INFO | task 2 done: avg_acc_so_far(CIL)=0.4733
+22:02:22 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+22:02:23 | INFO | === task 3/19 ===
+22:02:42 | INFO | task 3 epoch 0: ce=0.4542 reg=0.0004
+22:03:01 | INFO | task 3 epoch 1: ce=0.0220 reg=0.0006
+22:03:20 | INFO | task 3 epoch 2: ce=0.0039 reg=0.0007
+22:03:39 | INFO | task 3 epoch 3: ce=0.0014 reg=0.0006
+22:03:58 | INFO | task 3 epoch 4: ce=0.0007 reg=0.0006
+22:03:58 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:04:39 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3400
+22:04:44 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+22:04:45 | INFO | === task 4/19 ===
+22:05:04 | INFO | task 4 epoch 0: ce=0.4527 reg=0.0004
+22:05:23 | INFO | task 4 epoch 1: ce=0.0256 reg=0.0007
+22:05:42 | INFO | task 4 epoch 2: ce=0.0140 reg=0.0009
+22:06:01 | INFO | task 4 epoch 3: ce=0.0111 reg=0.0010
+22:06:20 | INFO | task 4 epoch 4: ce=0.0076 reg=0.0011
+22:06:20 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:07:11 | INFO | task 4 done: avg_acc_so_far(CIL)=0.2980
+22:07:17 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+22:07:17 | INFO | === task 5/19 ===
+22:07:36 | INFO | task 5 epoch 0: ce=0.3859 reg=0.0004
+22:07:56 | INFO | task 5 epoch 1: ce=0.0163 reg=0.0007
+22:08:15 | INFO | task 5 epoch 2: ce=0.0098 reg=0.0009
+22:08:34 | INFO | task 5 epoch 3: ce=0.0016 reg=0.0008
+22:08:53 | INFO | task 5 epoch 4: ce=0.0015 reg=0.0008
+22:08:53 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:09:54 | INFO | task 5 done: avg_acc_so_far(CIL)=0.2443
+22:10:00 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+22:10:00 | INFO | === task 6/19 ===
+22:10:19 | INFO | task 6 epoch 0: ce=0.3569 reg=0.0004
+22:10:38 | INFO | task 6 epoch 1: ce=0.0124 reg=0.0007
+22:10:58 | INFO | task 6 epoch 2: ce=0.0024 reg=0.0006
+22:11:17 | INFO | task 6 epoch 3: ce=0.0010 reg=0.0006
+22:11:36 | INFO | task 6 epoch 4: ce=0.0006 reg=0.0005
+22:11:36 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:12:46 | INFO | task 6 done: avg_acc_so_far(CIL)=0.1934
+22:12:52 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+22:12:52 | INFO | === task 7/19 ===
+22:13:11 | INFO | task 7 epoch 0: ce=0.4556 reg=0.0004
+22:13:30 | INFO | task 7 epoch 1: ce=0.0386 reg=0.0008
+22:13:49 | INFO | task 7 epoch 2: ce=0.0249 reg=0.0010
+22:14:08 | INFO | task 7 epoch 3: ce=0.0066 reg=0.0011
+22:14:27 | INFO | task 7 epoch 4: ce=0.0026 reg=0.0010
+22:14:27 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:15:49 | INFO | task 7 done: avg_acc_so_far(CIL)=0.1990
+22:15:55 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+22:15:55 | INFO | === task 8/19 ===
+22:16:14 | INFO | task 8 epoch 0: ce=0.4457 reg=0.0005
+22:16:33 | INFO | task 8 epoch 1: ce=0.0328 reg=0.0009
+22:16:52 | INFO | task 8 epoch 2: ce=0.0218 reg=0.0012
+22:17:11 | INFO | task 8 epoch 3: ce=0.0308 reg=0.0017
+22:17:31 | INFO | task 8 epoch 4: ce=0.0161 reg=0.0021
+22:17:31 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:19:02 | INFO | task 8 done: avg_acc_so_far(CIL)=0.1762
+22:19:08 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+22:19:08 | INFO | === task 9/19 ===
+22:19:27 | INFO | task 9 epoch 0: ce=0.3533 reg=0.0177
+22:19:46 | INFO | task 9 epoch 1: ce=0.0308 reg=0.0188
+22:20:05 | INFO | task 9 epoch 2: ce=0.0131 reg=0.0174
+22:20:24 | INFO | task 9 epoch 3: ce=0.0063 reg=0.0156
+22:20:43 | INFO | task 9 epoch 4: ce=0.0079 reg=0.0150
+22:20:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:22:25 | INFO | task 9 done: avg_acc_so_far(CIL)=0.2020
+22:22:31 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+22:22:31 | INFO | === task 10/19 ===
+22:22:50 | INFO | task 10 epoch 0: ce=0.4247 reg=0.0179
+22:23:09 | INFO | task 10 epoch 1: ce=0.0360 reg=0.0229
+22:23:28 | INFO | task 10 epoch 2: ce=0.0157 reg=0.0230
+22:23:47 | INFO | task 10 epoch 3: ce=0.0092 reg=0.0206
+22:24:07 | INFO | task 10 epoch 4: ce=0.0014 reg=0.0148
+22:24:07 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:25:58 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1438
+22:26:04 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+22:26:04 | INFO | === task 11/19 ===
+22:26:23 | INFO | task 11 epoch 0: ce=0.6157 reg=0.0187
+22:26:42 | INFO | task 11 epoch 1: ce=0.0951 reg=0.0226
+22:27:01 | INFO | task 11 epoch 2: ce=0.0435 reg=0.0227
+22:27:21 | INFO | task 11 epoch 3: ce=0.0124 reg=0.0201
+22:27:40 | INFO | task 11 epoch 4: ce=0.0204 reg=0.0196
+22:27:40 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:29:42 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1278
+22:29:47 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+22:29:47 | INFO | === task 12/19 ===
+22:30:07 | INFO | task 12 epoch 0: ce=0.4374 reg=0.0280
+22:30:26 | INFO | task 12 epoch 1: ce=0.0202 reg=0.0278
+22:30:45 | INFO | task 12 epoch 2: ce=0.0054 reg=0.0238
+22:31:04 | INFO | task 12 epoch 3: ce=0.0016 reg=0.0154
+22:31:23 | INFO | task 12 epoch 4: ce=0.0011 reg=0.0101
+22:31:23 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:33:36 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1162
+22:33:42 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+22:33:42 | INFO | === task 13/19 ===
+22:34:02 | INFO | task 13 epoch 0: ce=0.4168 reg=0.0280
+22:34:21 | INFO | task 13 epoch 1: ce=0.0366 reg=0.0335
+22:34:40 | INFO | task 13 epoch 2: ce=0.0224 reg=0.0339
+22:34:59 | INFO | task 13 epoch 3: ce=0.0069 reg=0.0334
+22:35:18 | INFO | task 13 epoch 4: ce=0.0185 reg=0.0364
+22:35:18 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:37:40 | INFO | task 13 done: avg_acc_so_far(CIL)=0.0960
+22:37:46 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+22:37:46 | INFO | === task 14/19 ===
+22:38:05 | INFO | task 14 epoch 0: ce=0.4209 reg=0.1487
+22:38:24 | INFO | task 14 epoch 1: ce=0.0652 reg=0.0646
+22:38:44 | INFO | task 14 epoch 2: ce=0.0645 reg=0.0578
+22:39:03 | INFO | task 14 epoch 3: ce=0.0473 reg=0.0798
+22:39:22 | INFO | task 14 epoch 4: ce=0.0425 reg=0.0771
+22:39:22 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:41:55 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1196
+22:42:01 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+22:42:01 | INFO | === task 15/19 ===
+22:42:20 | INFO | task 15 epoch 0: ce=0.3663 reg=0.1481
+22:42:39 | INFO | task 15 epoch 1: ce=0.0363 reg=0.0941
+22:42:59 | INFO | task 15 epoch 2: ce=0.0257 reg=0.0516
+22:43:18 | INFO | task 15 epoch 3: ce=0.0217 reg=0.0574
+22:43:37 | INFO | task 15 epoch 4: ce=0.0111 reg=0.0402
+22:43:37 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:46:19 | INFO | task 15 done: avg_acc_so_far(CIL)=0.0998
+22:46:25 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+22:46:25 | INFO | === task 16/19 ===
+22:46:45 | INFO | task 16 epoch 0: ce=0.3744 reg=0.1761
+22:47:04 | INFO | task 16 epoch 1: ce=0.0491 reg=0.0870
+22:47:23 | INFO | task 16 epoch 2: ce=0.0459 reg=0.0992
+22:47:42 | INFO | task 16 epoch 3: ce=0.0324 reg=0.0754
+22:48:01 | INFO | task 16 epoch 4: ce=0.0312 reg=0.0928
+22:48:01 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:50:55 | INFO | task 16 done: avg_acc_so_far(CIL)=0.1140
+22:51:01 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+22:51:02 | INFO | === task 17/19 ===
+22:51:21 | INFO | task 17 epoch 0: ce=0.4626 reg=0.1791
+22:51:40 | INFO | task 17 epoch 1: ce=0.1324 reg=0.1197
+22:51:59 | INFO | task 17 epoch 2: ce=0.1069 reg=0.1213
+22:52:18 | INFO | task 17 epoch 3: ce=0.0942 reg=0.1258
+22:52:37 | INFO | task 17 epoch 4: ce=0.0809 reg=0.1172
+22:52:37 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+22:55:41 | INFO | task 17 done: avg_acc_so_far(CIL)=0.1044
+22:55:47 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+22:55:47 | INFO | === task 18/19 ===
+22:56:06 | INFO | task 18 epoch 0: ce=0.3743 reg=0.1938
+22:56:25 | INFO | task 18 epoch 1: ce=0.0984 reg=0.1064
+22:56:44 | INFO | task 18 epoch 2: ce=0.0640 reg=0.0932
+22:57:04 | INFO | task 18 epoch 3: ce=0.0618 reg=0.0846
+22:57:23 | INFO | task 18 epoch 4: ce=0.0579 reg=0.0954
+22:57:23 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+23:00:36 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0967
+23:00:42 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+23:00:42 | INFO | === task 19/19 ===
+23:01:01 | INFO | task 19 epoch 0: ce=0.2944 reg=0.1818
+23:01:20 | INFO | task 19 epoch 1: ce=0.0626 reg=0.0689
+23:01:39 | INFO | task 19 epoch 2: ce=0.0408 reg=0.0542
+23:01:58 | INFO | task 19 epoch 3: ce=0.0396 reg=0.0476
+23:02:18 | INFO | task 19 epoch 4: ce=0.0391 reg=0.0440
+23:02:18 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:05:43 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0737
+23:05:49 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+23:05:49 | INFO | finished. final_acc_cil=0.0737 forgetting_cil=0.9076 final_acc_til=0.9019
+23:12:18 | INFO | === task 0/19 ===
+23:12:37 | INFO | task 0 epoch 0: ce=0.2689 reg=0.0000
+23:12:56 | INFO | task 0 epoch 1: ce=0.0324 reg=0.0000
+23:13:15 | INFO | task 0 epoch 2: ce=0.0211 reg=0.0000
+23:13:33 | INFO | task 0 epoch 3: ce=0.0038 reg=0.0000
+23:13:52 | INFO | task 0 epoch 4: ce=0.0007 reg=0.0000
+23:13:52 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+23:14:03 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9880
+23:14:08 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+23:14:09 | INFO | === task 1/19 ===
+23:14:28 | INFO | task 1 epoch 0: ce=0.3495 reg=0.0082
+23:14:47 | INFO | task 1 epoch 1: ce=0.0144 reg=0.0091
+23:15:06 | INFO | task 1 epoch 2: ce=0.0120 reg=0.0091
+23:15:25 | INFO | task 1 epoch 3: ce=0.0207 reg=0.0127
+23:15:44 | INFO | task 1 epoch 4: ce=0.0112 reg=0.0131
+23:15:44 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+23:16:05 | INFO | task 1 done: avg_acc_so_far(CIL)=0.6010
+23:16:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+23:16:11 | INFO | === task 2/19 ===
+23:16:30 | INFO | task 2 epoch 0: ce=0.4898 reg=0.0124
+23:16:49 | INFO | task 2 epoch 1: ce=0.0820 reg=0.0164
+23:17:09 | INFO | task 2 epoch 2: ce=0.0426 reg=0.0192
+23:17:28 | INFO | task 2 epoch 3: ce=0.0289 reg=0.0217
+23:17:47 | INFO | task 2 epoch 4: ce=0.0093 reg=0.0193
+23:17:47 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:18:18 | INFO | task 2 done: avg_acc_so_far(CIL)=0.4353
+23:18:24 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+23:18:24 | INFO | === task 3/19 ===
+23:18:43 | INFO | task 3 epoch 0: ce=0.5800 reg=0.2127
+23:19:02 | INFO | task 3 epoch 1: ce=0.0911 reg=0.0873
+23:19:21 | INFO | task 3 epoch 2: ce=0.0625 reg=0.0841
+23:19:40 | INFO | task 3 epoch 3: ce=0.0515 reg=0.0836
+23:19:59 | INFO | task 3 epoch 4: ce=0.0423 reg=0.0781
+23:19:59 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:20:40 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3300
+23:20:46 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+23:20:46 | INFO | === task 4/19 ===
+23:21:06 | INFO | task 4 epoch 0: ce=0.3939 reg=0.1661
+23:21:25 | INFO | task 4 epoch 1: ce=0.0420 reg=0.0602
+23:21:44 | INFO | task 4 epoch 2: ce=0.0326 reg=0.0600
+23:22:03 | INFO | task 4 epoch 3: ce=0.0225 reg=0.0396
+23:22:22 | INFO | task 4 epoch 4: ce=0.0250 reg=0.0806
+23:22:22 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:23:13 | INFO | task 4 done: avg_acc_so_far(CIL)=0.3576
+23:23:18 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+23:23:19 | INFO | === task 5/19 ===
+23:23:38 | INFO | task 5 epoch 0: ce=0.2995 reg=0.1489
+23:23:57 | INFO | task 5 epoch 1: ce=0.0260 reg=0.0610
+23:24:16 | INFO | task 5 epoch 2: ce=0.0262 reg=0.0566
+23:24:35 | INFO | task 5 epoch 3: ce=0.0154 reg=0.0479
+23:24:54 | INFO | task 5 epoch 4: ce=0.0215 reg=0.0615
+23:24:54 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:25:56 | INFO | task 5 done: avg_acc_so_far(CIL)=0.3300
+23:26:02 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+23:26:02 | INFO | === task 6/19 ===
+23:26:21 | INFO | task 6 epoch 0: ce=0.4896 reg=0.1706
+23:26:41 | INFO | task 6 epoch 1: ce=0.1494 reg=0.0809
+23:27:00 | INFO | task 6 epoch 2: ce=0.1324 reg=0.0838
+23:27:19 | INFO | task 6 epoch 3: ce=0.1059 reg=0.0834
+23:27:38 | INFO | task 6 epoch 4: ce=0.0897 reg=0.0664
+23:27:38 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:28:50 | INFO | task 6 done: avg_acc_so_far(CIL)=0.2851
+23:28:56 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+23:28:56 | INFO | === task 7/19 ===
+23:29:15 | INFO | task 7 epoch 0: ce=0.3406 reg=0.1700
+23:29:34 | INFO | task 7 epoch 1: ce=0.0550 reg=0.0768
+23:29:53 | INFO | task 7 epoch 2: ce=0.0503 reg=0.0693
+23:30:12 | INFO | task 7 epoch 3: ce=0.0343 reg=0.0470
+23:30:32 | INFO | task 7 epoch 4: ce=0.0307 reg=0.0494
+23:30:32 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:31:54 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2387
+23:32:00 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+23:32:00 | INFO | === task 8/19 ===
+23:32:19 | INFO | task 8 epoch 0: ce=0.3007 reg=0.1463
+23:32:38 | INFO | task 8 epoch 1: ce=0.0240 reg=0.0324
+23:32:58 | INFO | task 8 epoch 2: ce=0.0174 reg=0.0259
+23:33:17 | INFO | task 8 epoch 3: ce=0.0143 reg=0.0209
+23:33:36 | INFO | task 8 epoch 4: ce=0.0105 reg=0.0207
+23:33:36 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:35:09 | INFO | task 8 done: avg_acc_so_far(CIL)=0.2193
+23:35:15 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+23:35:15 | INFO | === task 9/19 ===
+23:35:34 | INFO | task 9 epoch 0: ce=0.4489 reg=0.1514
+23:35:53 | INFO | task 9 epoch 1: ce=0.1872 reg=0.0963
+23:36:12 | INFO | task 9 epoch 2: ce=0.1548 reg=0.0862
+23:36:31 | INFO | task 9 epoch 3: ce=0.1350 reg=0.0758
+23:36:51 | INFO | task 9 epoch 4: ce=0.1093 reg=0.0750
+23:36:51 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:38:32 | INFO | task 9 done: avg_acc_so_far(CIL)=0.1770
+23:38:38 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+23:38:38 | INFO | === task 10/19 ===
+23:38:57 | INFO | task 10 epoch 0: ce=0.3362 reg=0.1730
+23:39:16 | INFO | task 10 epoch 1: ce=0.0476 reg=0.0601
+23:39:35 | INFO | task 10 epoch 2: ce=0.0336 reg=0.0421
+23:39:55 | INFO | task 10 epoch 3: ce=0.0249 reg=0.0339
+23:40:14 | INFO | task 10 epoch 4: ce=0.0208 reg=0.0312
+23:40:14 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:42:06 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1736
+23:42:12 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+23:42:12 | INFO | === task 11/19 ===
+23:42:31 | INFO | task 11 epoch 0: ce=0.3176 reg=0.1697
+23:42:50 | INFO | task 11 epoch 1: ce=0.0332 reg=0.0504
+23:43:09 | INFO | task 11 epoch 2: ce=0.0279 reg=0.0473
+23:43:28 | INFO | task 11 epoch 3: ce=0.0188 reg=0.0313
+23:43:48 | INFO | task 11 epoch 4: ce=0.0266 reg=0.0705
+23:43:48 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:45:50 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1592
+23:45:55 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+23:45:56 | INFO | === task 12/19 ===
+23:46:15 | INFO | task 12 epoch 0: ce=0.4137 reg=0.1968
+23:46:34 | INFO | task 12 epoch 1: ce=0.0450 reg=0.0689
+23:46:53 | INFO | task 12 epoch 2: ce=0.0291 reg=0.0472
+23:47:12 | INFO | task 12 epoch 3: ce=0.0230 reg=0.0414
+23:47:32 | INFO | task 12 epoch 4: ce=0.0171 reg=0.0285
+23:47:32 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:49:44 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1263
+23:49:49 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+23:49:50 | INFO | === task 13/19 ===
+23:50:09 | INFO | task 13 epoch 0: ce=0.3424 reg=0.1794
+23:50:28 | INFO | task 13 epoch 1: ce=0.0282 reg=0.0415
+23:50:47 | INFO | task 13 epoch 2: ce=0.0238 reg=0.0392
+23:51:06 | INFO | task 13 epoch 3: ce=0.0194 reg=0.0381
+23:51:25 | INFO | task 13 epoch 4: ce=0.0123 reg=0.0216
+23:51:25 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:53:48 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1120
+23:53:54 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+23:53:54 | INFO | === task 14/19 ===
+23:54:13 | INFO | task 14 epoch 0: ce=0.3755 reg=0.1862
+23:54:32 | INFO | task 14 epoch 1: ce=0.0477 reg=0.0579
+23:54:51 | INFO | task 14 epoch 2: ce=0.0416 reg=0.0528
+23:55:11 | INFO | task 14 epoch 3: ce=0.0314 reg=0.0386
+23:55:30 | INFO | task 14 epoch 4: ce=0.0246 reg=0.0361
+23:55:30 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+23:58:02 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1208
+23:58:08 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+23:58:08 | INFO | === task 15/19 ===
+23:58:27 | INFO | task 15 epoch 0: ce=0.2975 reg=0.1636
+23:58:46 | INFO | task 15 epoch 1: ce=0.0555 reg=0.0797
+23:59:06 | INFO | task 15 epoch 2: ce=0.0380 reg=0.0513
+23:59:25 | INFO | task 15 epoch 3: ce=0.0288 reg=0.0404
+23:59:44 | INFO | task 15 epoch 4: ce=0.0218 reg=0.0347
+23:59:44 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:02:29 | INFO | task 15 done: avg_acc_so_far(CIL)=0.1128
+00:02:34 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+00:02:35 | INFO | === task 16/19 ===
+00:02:54 | INFO | task 16 epoch 0: ce=0.3469 reg=0.1636
+00:03:13 | INFO | task 16 epoch 1: ce=0.0506 reg=0.0586
+00:03:32 | INFO | task 16 epoch 2: ce=0.0381 reg=0.0542
+00:03:51 | INFO | task 16 epoch 3: ce=0.0314 reg=0.0411
+00:04:10 | INFO | task 16 epoch 4: ce=0.0243 reg=0.0380
+00:04:10 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:07:04 | INFO | task 16 done: avg_acc_so_far(CIL)=0.1352
+00:07:10 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+00:07:11 | INFO | === task 17/19 ===
+00:07:30 | INFO | task 17 epoch 0: ce=0.3368 reg=0.1898
+00:07:49 | INFO | task 17 epoch 1: ce=0.0434 reg=0.0625
+00:08:08 | INFO | task 17 epoch 2: ce=0.0342 reg=0.0522
+00:08:27 | INFO | task 17 epoch 3: ce=0.0229 reg=0.0407
+00:08:47 | INFO | task 17 epoch 4: ce=0.0173 reg=0.0292
+00:08:47 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:11:49 | INFO | task 17 done: avg_acc_so_far(CIL)=0.1000
+00:11:54 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+00:11:54 | INFO | === task 18/19 ===
+00:12:14 | INFO | task 18 epoch 0: ce=0.3668 reg=0.1805
+00:12:33 | INFO | task 18 epoch 1: ce=0.0784 reg=0.0691
+00:12:52 | INFO | task 18 epoch 2: ce=0.0670 reg=0.0551
+00:13:11 | INFO | task 18 epoch 3: ce=0.0529 reg=0.0549
+00:13:30 | INFO | task 18 epoch 4: ce=0.0422 reg=0.0392
+00:13:30 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+00:16:45 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0838
+00:16:51 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+00:16:51 | INFO | === task 19/19 ===
+00:17:10 | INFO | task 19 epoch 0: ce=0.3645 reg=0.1788
+00:17:29 | INFO | task 19 epoch 1: ce=0.0776 reg=0.0918
+00:17:49 | INFO | task 19 epoch 2: ce=0.0591 reg=0.0643
+00:18:08 | INFO | task 19 epoch 3: ce=0.0442 reg=0.0551
+00:18:27 | INFO | task 19 epoch 4: ce=0.0402 reg=0.0453
+00:18:27 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:21:51 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0819
+00:21:57 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+00:21:57 | INFO | finished. final_acc_cil=0.0819 forgetting_cil=0.8967 final_acc_til=0.9255
+00:28:27 | INFO | === task 0/19 ===
+00:28:45 | INFO | task 0 epoch 0: ce=0.1687 reg=0.0000
+00:29:04 | INFO | task 0 epoch 1: ce=0.0241 reg=0.0000
+00:29:23 | INFO | task 0 epoch 2: ce=0.0049 reg=0.0000
+00:29:42 | INFO | task 0 epoch 3: ce=0.0003 reg=0.0000
+00:30:01 | INFO | task 0 epoch 4: ce=0.0002 reg=0.0000
+00:30:01 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+00:30:11 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9920
+00:30:17 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+00:30:17 | INFO | === task 1/19 ===
+00:30:37 | INFO | task 1 epoch 0: ce=0.2939 reg=0.0000
+00:30:56 | INFO | task 1 epoch 1: ce=0.0161 reg=0.0000
+00:31:15 | INFO | task 1 epoch 2: ce=0.0025 reg=0.0000
+00:31:34 | INFO | task 1 epoch 3: ce=0.0015 reg=0.0000
+00:31:53 | INFO | task 1 epoch 4: ce=0.0009 reg=0.0000
+00:31:53 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+00:32:14 | INFO | task 1 done: avg_acc_so_far(CIL)=0.6060
+00:32:20 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+00:32:20 | INFO | === task 2/19 ===
+00:32:39 | INFO | task 2 epoch 0: ce=0.3829 reg=0.0000
+00:32:58 | INFO | task 2 epoch 1: ce=0.0145 reg=0.0000
+00:33:18 | INFO | task 2 epoch 2: ce=0.0041 reg=0.0000
+00:33:37 | INFO | task 2 epoch 3: ce=0.0016 reg=0.0000
+00:33:56 | INFO | task 2 epoch 4: ce=0.0005 reg=0.0000
+00:33:56 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:34:27 | INFO | task 2 done: avg_acc_so_far(CIL)=0.4927
+00:34:33 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+00:34:33 | INFO | === task 3/19 ===
+00:34:52 | INFO | task 3 epoch 0: ce=0.3248 reg=0.0000
+00:35:11 | INFO | task 3 epoch 1: ce=0.0157 reg=0.0000
+00:35:30 | INFO | task 3 epoch 2: ce=0.0086 reg=0.0000
+00:35:49 | INFO | task 3 epoch 3: ce=0.0057 reg=0.0000
+00:36:09 | INFO | task 3 epoch 4: ce=0.0007 reg=0.0001
+00:36:09 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:36:50 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3655
+00:36:56 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+00:36:56 | INFO | === task 4/19 ===
+00:37:15 | INFO | task 4 epoch 0: ce=0.4918 reg=0.0002
+00:37:34 | INFO | task 4 epoch 1: ce=0.0316 reg=0.0003
+00:37:53 | INFO | task 4 epoch 2: ce=0.0144 reg=0.0004
+00:38:12 | INFO | task 4 epoch 3: ce=0.0023 reg=0.0004
+00:38:32 | INFO | task 4 epoch 4: ce=0.0010 reg=0.0004
+00:38:32 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:39:22 | INFO | task 4 done: avg_acc_so_far(CIL)=0.3192
+00:39:28 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+00:39:28 | INFO | === task 5/19 ===
+00:39:47 | INFO | task 5 epoch 0: ce=0.4953 reg=0.0008
+00:40:06 | INFO | task 5 epoch 1: ce=0.0528 reg=0.0013
+00:40:26 | INFO | task 5 epoch 2: ce=0.0249 reg=0.0017
+00:40:45 | INFO | task 5 epoch 3: ce=0.0076 reg=0.0019
+00:41:04 | INFO | task 5 epoch 4: ce=0.0038 reg=0.0020
+00:41:04 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:42:06 | INFO | task 5 done: avg_acc_so_far(CIL)=0.2477
+00:42:12 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+00:42:12 | INFO | === task 6/19 ===
+00:42:31 | INFO | task 6 epoch 0: ce=0.4025 reg=0.0010
+00:42:50 | INFO | task 6 epoch 1: ce=0.0180 reg=0.0016
+00:43:09 | INFO | task 6 epoch 2: ce=0.0179 reg=0.0021
+00:43:29 | INFO | task 6 epoch 3: ce=0.0081 reg=0.0025
+00:43:48 | INFO | task 6 epoch 4: ce=0.0168 reg=0.0032
+00:43:48 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:44:59 | INFO | task 6 done: avg_acc_so_far(CIL)=0.2017
+00:45:05 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+00:45:05 | INFO | === task 7/19 ===
+00:45:25 | INFO | task 7 epoch 0: ce=0.3928 reg=0.0469
+00:45:44 | INFO | task 7 epoch 1: ce=0.0221 reg=0.0299
+00:46:03 | INFO | task 7 epoch 2: ce=0.0109 reg=0.0224
+00:46:22 | INFO | task 7 epoch 3: ce=0.0079 reg=0.0239
+00:46:41 | INFO | task 7 epoch 4: ce=0.0062 reg=0.0215
+00:46:41 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:48:03 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2273
+00:48:09 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+00:48:09 | INFO | === task 8/19 ===
+00:48:28 | INFO | task 8 epoch 0: ce=0.4141 reg=0.0664
+00:48:47 | INFO | task 8 epoch 1: ce=0.0347 reg=0.0550
+00:49:07 | INFO | task 8 epoch 2: ce=0.0150 reg=0.0454
+00:49:26 | INFO | task 8 epoch 3: ce=0.0122 reg=0.0353
+00:49:45 | INFO | task 8 epoch 4: ce=0.0258 reg=0.0579
+00:49:45 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:51:18 | INFO | task 8 done: avg_acc_so_far(CIL)=0.2176
+00:51:24 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+00:51:24 | INFO | === task 9/19 ===
+00:51:43 | INFO | task 9 epoch 0: ce=0.4307 reg=0.1581
+00:52:02 | INFO | task 9 epoch 1: ce=0.0997 reg=0.1051
+00:52:21 | INFO | task 9 epoch 2: ce=0.0686 reg=0.0978
+00:52:41 | INFO | task 9 epoch 3: ce=0.0596 reg=0.0984
+00:53:00 | INFO | task 9 epoch 4: ce=0.0408 reg=0.0830
+00:53:00 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:54:42 | INFO | task 9 done: avg_acc_so_far(CIL)=0.2012
+00:54:47 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+00:54:48 | INFO | === task 10/19 ===
+00:55:07 | INFO | task 10 epoch 0: ce=0.3015 reg=0.1415
+00:55:26 | INFO | task 10 epoch 1: ce=0.0331 reg=0.0526
+00:55:45 | INFO | task 10 epoch 2: ce=0.0168 reg=0.0364
+00:56:04 | INFO | task 10 epoch 3: ce=0.0217 reg=0.0416
+00:56:23 | INFO | task 10 epoch 4: ce=0.0129 reg=0.0355
+00:56:23 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+00:58:16 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1869
+00:58:22 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+00:58:22 | INFO | === task 11/19 ===
+00:58:41 | INFO | task 11 epoch 0: ce=0.2875 reg=0.1317
+00:59:00 | INFO | task 11 epoch 1: ce=0.0193 reg=0.0391
+00:59:20 | INFO | task 11 epoch 2: ce=0.0170 reg=0.0332
+00:59:39 | INFO | task 11 epoch 3: ce=0.0127 reg=0.0336
+00:59:58 | INFO | task 11 epoch 4: ce=0.0127 reg=0.0337
+00:59:58 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:02:00 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1538
+01:02:06 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+01:02:06 | INFO | === task 12/19 ===
+01:02:25 | INFO | task 12 epoch 0: ce=0.3906 reg=0.1505
+01:02:44 | INFO | task 12 epoch 1: ce=0.0503 reg=0.0641
+01:03:03 | INFO | task 12 epoch 2: ce=0.0391 reg=0.0683
+01:03:23 | INFO | task 12 epoch 3: ce=0.0283 reg=0.0511
+01:03:42 | INFO | task 12 epoch 4: ce=0.0280 reg=0.0654
+01:03:42 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:05:55 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1337
+01:06:01 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+01:06:01 | INFO | === task 13/19 ===
+01:06:20 | INFO | task 13 epoch 0: ce=0.5946 reg=0.1713
+01:06:39 | INFO | task 13 epoch 1: ce=0.1911 reg=0.0908
+01:06:59 | INFO | task 13 epoch 2: ce=0.1613 reg=0.0986
+01:07:18 | INFO | task 13 epoch 3: ce=0.1280 reg=0.0856
+01:07:37 | INFO | task 13 epoch 4: ce=0.1168 reg=0.0890
+01:07:37 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:10:00 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1277
+01:10:06 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+01:10:06 | INFO | === task 14/19 ===
+01:10:25 | INFO | task 14 epoch 0: ce=0.4653 reg=0.1451
+01:10:44 | INFO | task 14 epoch 1: ce=0.1738 reg=0.0919
+01:11:03 | INFO | task 14 epoch 2: ce=0.1443 reg=0.0890
+01:11:23 | INFO | task 14 epoch 3: ce=0.1142 reg=0.0767
+01:11:42 | INFO | task 14 epoch 4: ce=0.1152 reg=0.0736
+01:11:42 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:14:16 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1201
+01:14:22 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+01:14:22 | INFO | === task 15/19 ===
+01:14:41 | INFO | task 15 epoch 0: ce=0.3340 reg=0.1544
+01:15:00 | INFO | task 15 epoch 1: ce=0.0430 reg=0.0557
+01:15:19 | INFO | task 15 epoch 2: ce=0.0294 reg=0.0439
+01:15:39 | INFO | task 15 epoch 3: ce=0.0233 reg=0.0425
+01:15:58 | INFO | task 15 epoch 4: ce=0.0165 reg=0.0271
+01:15:58 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:18:43 | INFO | task 15 done: avg_acc_so_far(CIL)=0.1011
+01:18:49 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+01:18:49 | INFO | === task 16/19 ===
+01:19:08 | INFO | task 16 epoch 0: ce=0.5731 reg=0.2213
+01:19:27 | INFO | task 16 epoch 1: ce=0.1135 reg=0.1091
+01:19:47 | INFO | task 16 epoch 2: ce=0.0910 reg=0.1059
+01:20:06 | INFO | task 16 epoch 3: ce=0.0774 reg=0.0951
+01:20:25 | INFO | task 16 epoch 4: ce=0.0665 reg=0.0893
+01:20:25 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:23:18 | INFO | task 16 done: avg_acc_so_far(CIL)=0.0927
+01:23:24 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+01:23:24 | INFO | === task 17/19 ===
+01:23:43 | INFO | task 17 epoch 0: ce=0.5781 reg=0.2172
+01:24:02 | INFO | task 17 epoch 1: ce=0.1500 reg=0.1053
+01:24:21 | INFO | task 17 epoch 2: ce=0.1202 reg=0.1051
+01:24:41 | INFO | task 17 epoch 3: ce=0.1087 reg=0.1024
+01:25:00 | INFO | task 17 epoch 4: ce=0.0940 reg=0.0860
+01:25:00 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:28:04 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0756
+01:28:10 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+01:28:10 | INFO | === task 18/19 ===
+01:28:29 | INFO | task 18 epoch 0: ce=0.3353 reg=0.1787
+01:28:48 | INFO | task 18 epoch 1: ce=0.0505 reg=0.0719
+01:29:08 | INFO | task 18 epoch 2: ce=0.0321 reg=0.0475
+01:29:27 | INFO | task 18 epoch 3: ce=0.0357 reg=0.0462
+01:29:46 | INFO | task 18 epoch 4: ce=0.0219 reg=0.0496
+01:29:46 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+01:33:01 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0946
+01:33:07 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+01:33:07 | INFO | === task 19/19 ===
+01:33:26 | INFO | task 19 epoch 0: ce=0.4503 reg=0.1668
+01:33:45 | INFO | task 19 epoch 1: ce=0.1935 reg=0.0830
+01:34:04 | INFO | task 19 epoch 2: ce=0.1709 reg=0.0859
+01:34:23 | INFO | task 19 epoch 3: ce=0.1525 reg=0.0698
+01:34:42 | INFO | task 19 epoch 4: ce=0.1357 reg=0.0704
+01:34:42 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:38:06 | INFO | task 19 done: avg_acc_so_far(CIL)=0.1055
+01:38:12 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+01:38:12 | INFO | finished. final_acc_cil=0.1055 forgetting_cil=0.8703 final_acc_til=0.9255
+01:44:40 | INFO | === task 0/19 ===
+01:44:59 | INFO | task 0 epoch 0: ce=0.2174 reg=0.0000
+01:45:18 | INFO | task 0 epoch 1: ce=0.0372 reg=0.0000
+01:45:37 | INFO | task 0 epoch 2: ce=0.0228 reg=0.0000
+01:45:56 | INFO | task 0 epoch 3: ce=0.0166 reg=0.0000
+01:46:15 | INFO | task 0 epoch 4: ce=0.0012 reg=0.0000
+01:46:15 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+01:46:25 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9800
+01:46:31 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+01:46:31 | INFO | === task 1/19 ===
+01:46:50 | INFO | task 1 epoch 0: ce=0.3436 reg=0.0002
+01:47:09 | INFO | task 1 epoch 1: ce=0.0301 reg=0.0003
+01:47:28 | INFO | task 1 epoch 2: ce=0.0204 reg=0.0004
+01:47:47 | INFO | task 1 epoch 3: ce=0.0053 reg=0.0005
+01:48:06 | INFO | task 1 epoch 4: ce=0.0123 reg=0.0005
+01:48:06 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+01:48:27 | INFO | task 1 done: avg_acc_so_far(CIL)=0.7730
+01:48:33 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+01:48:33 | INFO | === task 2/19 ===
+01:48:52 | INFO | task 2 epoch 0: ce=0.3488 reg=0.0976
+01:49:11 | INFO | task 2 epoch 1: ce=0.0422 reg=0.0564
+01:49:30 | INFO | task 2 epoch 2: ce=0.0192 reg=0.0416
+01:49:49 | INFO | task 2 epoch 3: ce=0.0114 reg=0.0332
+01:50:08 | INFO | task 2 epoch 4: ce=0.0110 reg=0.0357
+01:50:08 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:50:39 | INFO | task 2 done: avg_acc_so_far(CIL)=0.6487
+01:50:45 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+01:50:45 | INFO | === task 3/19 ===
+01:51:04 | INFO | task 3 epoch 0: ce=0.4057 reg=0.1376
+01:51:23 | INFO | task 3 epoch 1: ce=0.0357 reg=0.0757
+01:51:42 | INFO | task 3 epoch 2: ce=0.0140 reg=0.0362
+01:52:01 | INFO | task 3 epoch 3: ce=0.0129 reg=0.0364
+01:52:20 | INFO | task 3 epoch 4: ce=0.0108 reg=0.0368
+01:52:20 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:53:01 | INFO | task 3 done: avg_acc_so_far(CIL)=0.4305
+01:53:07 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+01:53:07 | INFO | === task 4/19 ===
+01:53:26 | INFO | task 4 epoch 0: ce=0.3896 reg=0.1303
+01:53:45 | INFO | task 4 epoch 1: ce=0.0329 reg=0.0560
+01:54:05 | INFO | task 4 epoch 2: ce=0.0169 reg=0.0446
+01:54:24 | INFO | task 4 epoch 3: ce=0.0138 reg=0.0334
+01:54:43 | INFO | task 4 epoch 4: ce=0.0173 reg=0.0535
+01:54:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:55:34 | INFO | task 4 done: avg_acc_so_far(CIL)=0.3836
+01:55:40 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+01:55:40 | INFO | === task 5/19 ===
+01:55:59 | INFO | task 5 epoch 0: ce=0.3262 reg=0.1143
+01:56:18 | INFO | task 5 epoch 1: ce=0.0236 reg=0.0475
+01:56:37 | INFO | task 5 epoch 2: ce=0.0143 reg=0.0326
+01:56:56 | INFO | task 5 epoch 3: ce=0.0121 reg=0.0366
+01:57:16 | INFO | task 5 epoch 4: ce=0.0076 reg=0.0234
+01:57:16 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+01:58:16 | INFO | task 5 done: avg_acc_so_far(CIL)=0.2927
+01:58:22 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+01:58:22 | INFO | === task 6/19 ===
+01:58:41 | INFO | task 6 epoch 0: ce=0.2908 reg=0.1211
+01:59:00 | INFO | task 6 epoch 1: ce=0.0291 reg=0.0567
+01:59:19 | INFO | task 6 epoch 2: ce=0.0186 reg=0.0499
+01:59:38 | INFO | task 6 epoch 3: ce=0.0138 reg=0.0291
+01:59:57 | INFO | task 6 epoch 4: ce=0.0093 reg=0.0294
+01:59:57 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:01:09 | INFO | task 6 done: avg_acc_so_far(CIL)=0.2774
+02:01:15 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+02:01:15 | INFO | === task 7/19 ===
+02:01:34 | INFO | task 7 epoch 0: ce=0.3787 reg=0.1295
+02:01:53 | INFO | task 7 epoch 1: ce=0.0572 reg=0.0788
+02:02:12 | INFO | task 7 epoch 2: ce=0.0501 reg=0.0966
+02:02:32 | INFO | task 7 epoch 3: ce=0.0284 reg=0.0676
+02:02:51 | INFO | task 7 epoch 4: ce=0.0187 reg=0.0436
+02:02:51 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:04:13 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2590
+02:04:19 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+02:04:19 | INFO | === task 8/19 ===
+02:04:38 | INFO | task 8 epoch 0: ce=0.3824 reg=0.1484
+02:04:57 | INFO | task 8 epoch 1: ce=0.0575 reg=0.0812
+02:05:16 | INFO | task 8 epoch 2: ce=0.0394 reg=0.0627
+02:05:35 | INFO | task 8 epoch 3: ce=0.0351 reg=0.0599
+02:05:54 | INFO | task 8 epoch 4: ce=0.0387 reg=0.0677
+02:05:54 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:07:26 | INFO | task 8 done: avg_acc_so_far(CIL)=0.2369
+02:07:32 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+02:07:32 | INFO | === task 9/19 ===
+02:07:51 | INFO | task 9 epoch 0: ce=0.2758 reg=0.1386
+02:08:10 | INFO | task 9 epoch 1: ce=0.0363 reg=0.0632
+02:08:29 | INFO | task 9 epoch 2: ce=0.0283 reg=0.0456
+02:08:49 | INFO | task 9 epoch 3: ce=0.0283 reg=0.0526
+02:09:08 | INFO | task 9 epoch 4: ce=0.0183 reg=0.0461
+02:09:08 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:10:50 | INFO | task 9 done: avg_acc_so_far(CIL)=0.2060
+02:10:56 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+02:10:56 | INFO | === task 10/19 ===
+02:11:15 | INFO | task 10 epoch 0: ce=0.3463 reg=0.1756
+02:11:34 | INFO | task 10 epoch 1: ce=0.0491 reg=0.0693
+02:11:53 | INFO | task 10 epoch 2: ce=0.0340 reg=0.0597
+02:12:12 | INFO | task 10 epoch 3: ce=0.0297 reg=0.0601
+02:12:31 | INFO | task 10 epoch 4: ce=0.0257 reg=0.0420
+02:12:31 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:14:23 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1460
+02:14:29 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+02:14:29 | INFO | === task 11/19 ===
+02:14:48 | INFO | task 11 epoch 0: ce=0.5472 reg=0.2281
+02:15:07 | INFO | task 11 epoch 1: ce=0.1316 reg=0.0749
+02:15:26 | INFO | task 11 epoch 2: ce=0.1132 reg=0.0710
+02:15:45 | INFO | task 11 epoch 3: ce=0.1054 reg=0.0801
+02:16:04 | INFO | task 11 epoch 4: ce=0.0976 reg=0.0640
+02:16:04 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:18:08 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1163
+02:18:14 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+02:18:14 | INFO | === task 12/19 ===
+02:18:33 | INFO | task 12 epoch 0: ce=0.3710 reg=0.2009
+02:18:52 | INFO | task 12 epoch 1: ce=0.0308 reg=0.0389
+02:19:11 | INFO | task 12 epoch 2: ce=0.0205 reg=0.0300
+02:19:30 | INFO | task 12 epoch 3: ce=0.0141 reg=0.0236
+02:19:49 | INFO | task 12 epoch 4: ce=0.0139 reg=0.0233
+02:19:49 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:22:03 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1169
+02:22:08 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+02:22:09 | INFO | === task 13/19 ===
+02:22:28 | INFO | task 13 epoch 0: ce=0.4055 reg=0.2195
+02:22:47 | INFO | task 13 epoch 1: ce=0.0855 reg=0.0874
+02:23:06 | INFO | task 13 epoch 2: ce=0.0661 reg=0.0657
+02:23:25 | INFO | task 13 epoch 3: ce=0.0494 reg=0.0635
+02:23:44 | INFO | task 13 epoch 4: ce=0.0450 reg=0.0539
+02:23:44 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:26:06 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1251
+02:26:12 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+02:26:13 | INFO | === task 14/19 ===
+02:26:32 | INFO | task 14 epoch 0: ce=0.3842 reg=0.1858
+02:26:51 | INFO | task 14 epoch 1: ce=0.0957 reg=0.0606
+02:27:10 | INFO | task 14 epoch 2: ce=0.0856 reg=0.0483
+02:27:29 | INFO | task 14 epoch 3: ce=0.0706 reg=0.0443
+02:27:48 | INFO | task 14 epoch 4: ce=0.0677 reg=0.0463
+02:27:48 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:30:21 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1425
+02:30:27 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+02:30:27 | INFO | === task 15/19 ===
+02:30:46 | INFO | task 15 epoch 0: ce=0.3477 reg=0.1904
+02:31:05 | INFO | task 15 epoch 1: ce=0.0596 reg=0.0626
+02:31:24 | INFO | task 15 epoch 2: ce=0.0424 reg=0.0457
+02:31:43 | INFO | task 15 epoch 3: ce=0.0366 reg=0.0444
+02:32:03 | INFO | task 15 epoch 4: ce=0.0277 reg=0.0385
+02:32:03 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:34:46 | INFO | task 15 done: avg_acc_so_far(CIL)=0.1129
+02:34:52 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+02:34:52 | INFO | === task 16/19 ===
+02:35:11 | INFO | task 16 epoch 0: ce=0.3489 reg=0.1988
+02:35:31 | INFO | task 16 epoch 1: ce=0.0680 reg=0.0767
+02:35:50 | INFO | task 16 epoch 2: ce=0.0436 reg=0.0498
+02:36:09 | INFO | task 16 epoch 3: ce=0.0309 reg=0.0359
+02:36:28 | INFO | task 16 epoch 4: ce=0.0252 reg=0.0368
+02:36:28 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:39:20 | INFO | task 16 done: avg_acc_so_far(CIL)=0.0953
+02:39:25 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+02:39:26 | INFO | === task 17/19 ===
+02:39:45 | INFO | task 17 epoch 0: ce=0.4958 reg=0.2162
+02:40:04 | INFO | task 17 epoch 1: ce=0.1611 reg=0.0923
+02:40:23 | INFO | task 17 epoch 2: ce=0.1309 reg=0.0853
+02:40:42 | INFO | task 17 epoch 3: ce=0.1129 reg=0.0782
+02:41:01 | INFO | task 17 epoch 4: ce=0.0952 reg=0.0700
+02:41:01 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:44:04 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0956
+02:44:10 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+02:44:10 | INFO | === task 18/19 ===
+02:44:30 | INFO | task 18 epoch 0: ce=0.3910 reg=0.2166
+02:44:49 | INFO | task 18 epoch 1: ce=0.0984 reg=0.0766
+02:45:08 | INFO | task 18 epoch 2: ce=0.0690 reg=0.0657
+02:45:27 | INFO | task 18 epoch 3: ce=0.0550 reg=0.0524
+02:45:46 | INFO | task 18 epoch 4: ce=0.0459 reg=0.0535
+02:45:46 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+02:49:00 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0981
+02:49:06 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+02:49:06 | INFO | === task 19/19 ===
+02:49:25 | INFO | task 19 epoch 0: ce=0.3239 reg=0.1853
+02:49:44 | INFO | task 19 epoch 1: ce=0.0658 reg=0.0388
+02:50:03 | INFO | task 19 epoch 2: ce=0.0458 reg=0.0352
+02:50:23 | INFO | task 19 epoch 3: ce=0.0368 reg=0.0337
+02:50:42 | INFO | task 19 epoch 4: ce=0.0376 reg=0.0353
+02:50:42 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+02:54:05 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0735
+02:54:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+02:54:11 | INFO | finished. final_acc_cil=0.0735 forgetting_cil=0.9068 final_acc_til=0.9076
+03:00:40 | INFO | === task 0/19 ===
+03:00:59 | INFO | task 0 epoch 0: ce=0.2691 reg=0.0000
+03:01:18 | INFO | task 0 epoch 1: ce=0.0320 reg=0.0000
+03:01:37 | INFO | task 0 epoch 2: ce=0.0194 reg=0.0000
+03:01:55 | INFO | task 0 epoch 3: ce=0.0031 reg=0.0000
+03:02:15 | INFO | task 0 epoch 4: ce=0.0006 reg=0.0000
+03:02:15 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+03:02:25 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9880
+03:02:31 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+03:02:31 | INFO | === task 1/19 ===
+03:02:50 | INFO | task 1 epoch 0: ce=0.3511 reg=0.0002
+03:03:09 | INFO | task 1 epoch 1: ce=0.0148 reg=0.0003
+03:03:28 | INFO | task 1 epoch 2: ce=0.0071 reg=0.0003
+03:03:47 | INFO | task 1 epoch 3: ce=0.0114 reg=0.0004
+03:04:07 | INFO | task 1 epoch 4: ce=0.0045 reg=0.0005
+03:04:07 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+03:04:27 | INFO | task 1 done: avg_acc_so_far(CIL)=0.5520
+03:04:33 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+03:04:33 | INFO | === task 2/19 ===
+03:04:52 | INFO | task 2 epoch 0: ce=0.5260 reg=0.0002
+03:05:11 | INFO | task 2 epoch 1: ce=0.0864 reg=0.0003
+03:05:30 | INFO | task 2 epoch 2: ce=0.0491 reg=0.0004
+03:05:50 | INFO | task 2 epoch 3: ce=0.0316 reg=0.0006
+03:06:09 | INFO | task 2 epoch 4: ce=0.0085 reg=0.0007
+03:06:09 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:06:40 | INFO | task 2 done: avg_acc_so_far(CIL)=0.4333
+03:06:46 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+03:06:46 | INFO | === task 3/19 ===
+03:07:05 | INFO | task 3 epoch 0: ce=0.6007 reg=0.0340
+03:07:24 | INFO | task 3 epoch 1: ce=0.0576 reg=0.0323
+03:07:43 | INFO | task 3 epoch 2: ce=0.0310 reg=0.0287
+03:08:02 | INFO | task 3 epoch 3: ce=0.0136 reg=0.0256
+03:08:21 | INFO | task 3 epoch 4: ce=0.0153 reg=0.0258
+03:08:21 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:09:02 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3235
+03:09:08 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+03:09:08 | INFO | === task 4/19 ===
+03:09:27 | INFO | task 4 epoch 0: ce=0.4169 reg=0.1158
+03:09:46 | INFO | task 4 epoch 1: ce=0.0275 reg=0.0573
+03:10:05 | INFO | task 4 epoch 2: ce=0.0184 reg=0.0403
+03:10:25 | INFO | task 4 epoch 3: ce=0.0164 reg=0.0515
+03:10:44 | INFO | task 4 epoch 4: ce=0.0124 reg=0.0458
+03:10:44 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:11:35 | INFO | task 4 done: avg_acc_so_far(CIL)=0.3704
+03:11:41 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+03:11:41 | INFO | === task 5/19 ===
+03:12:00 | INFO | task 5 epoch 0: ce=0.2988 reg=0.0973
+03:12:19 | INFO | task 5 epoch 1: ce=0.0200 reg=0.0480
+03:12:38 | INFO | task 5 epoch 2: ce=0.0178 reg=0.0654
+03:12:57 | INFO | task 5 epoch 3: ce=0.0289 reg=0.0670
+03:13:16 | INFO | task 5 epoch 4: ce=0.0053 reg=0.0276
+03:13:16 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:14:18 | INFO | task 5 done: avg_acc_so_far(CIL)=0.3330
+03:14:24 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+03:14:24 | INFO | === task 6/19 ===
+03:14:43 | INFO | task 6 epoch 0: ce=0.5284 reg=0.1837
+03:15:02 | INFO | task 6 epoch 1: ce=0.1318 reg=0.0897
+03:15:21 | INFO | task 6 epoch 2: ce=0.1239 reg=0.1117
+03:15:40 | INFO | task 6 epoch 3: ce=0.0824 reg=0.0822
+03:15:59 | INFO | task 6 epoch 4: ce=0.0707 reg=0.0948
+03:15:59 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:17:11 | INFO | task 6 done: avg_acc_so_far(CIL)=0.2543
+03:17:17 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+03:17:17 | INFO | === task 7/19 ===
+03:17:36 | INFO | task 7 epoch 0: ce=0.3568 reg=0.1787
+03:17:55 | INFO | task 7 epoch 1: ce=0.0542 reg=0.0760
+03:18:14 | INFO | task 7 epoch 2: ce=0.0483 reg=0.0749
+03:18:33 | INFO | task 7 epoch 3: ce=0.0382 reg=0.0569
+03:18:52 | INFO | task 7 epoch 4: ce=0.0359 reg=0.0760
+03:18:52 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:20:14 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2447
+03:20:19 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+03:20:20 | INFO | === task 8/19 ===
+03:20:39 | INFO | task 8 epoch 0: ce=0.2948 reg=0.1518
+03:20:58 | INFO | task 8 epoch 1: ce=0.0259 reg=0.0353
+03:21:17 | INFO | task 8 epoch 2: ce=0.0194 reg=0.0303
+03:21:36 | INFO | task 8 epoch 3: ce=0.0141 reg=0.0236
+03:21:55 | INFO | task 8 epoch 4: ce=0.0124 reg=0.0283
+03:21:55 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:23:27 | INFO | task 8 done: avg_acc_so_far(CIL)=0.2258
+03:23:33 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+03:23:33 | INFO | === task 9/19 ===
+03:23:52 | INFO | task 9 epoch 0: ce=0.4472 reg=0.1626
+03:24:11 | INFO | task 9 epoch 1: ce=0.1747 reg=0.1000
+03:24:30 | INFO | task 9 epoch 2: ce=0.1615 reg=0.0986
+03:24:49 | INFO | task 9 epoch 3: ce=0.1379 reg=0.0768
+03:25:08 | INFO | task 9 epoch 4: ce=0.1130 reg=0.0766
+03:25:08 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:26:50 | INFO | task 9 done: avg_acc_so_far(CIL)=0.1940
+03:26:56 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+03:26:56 | INFO | === task 10/19 ===
+03:27:16 | INFO | task 10 epoch 0: ce=0.3376 reg=0.1884
+03:27:35 | INFO | task 10 epoch 1: ce=0.0489 reg=0.0635
+03:27:54 | INFO | task 10 epoch 2: ce=0.0352 reg=0.0471
+03:28:13 | INFO | task 10 epoch 3: ce=0.0274 reg=0.0339
+03:28:32 | INFO | task 10 epoch 4: ce=0.0218 reg=0.0325
+03:28:32 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:30:25 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1655
+03:30:31 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+03:30:31 | INFO | === task 11/19 ===
+03:30:50 | INFO | task 11 epoch 0: ce=0.3110 reg=0.1745
+03:31:09 | INFO | task 11 epoch 1: ce=0.0413 reg=0.0598
+03:31:28 | INFO | task 11 epoch 2: ce=0.0278 reg=0.0414
+03:31:47 | INFO | task 11 epoch 3: ce=0.0220 reg=0.0386
+03:32:06 | INFO | task 11 epoch 4: ce=0.0190 reg=0.0659
+03:32:06 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:34:08 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1603
+03:34:14 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+03:34:14 | INFO | === task 12/19 ===
+03:34:33 | INFO | task 12 epoch 0: ce=0.3874 reg=0.2068
+03:34:52 | INFO | task 12 epoch 1: ce=0.0519 reg=0.0766
+03:35:11 | INFO | task 12 epoch 2: ce=0.0319 reg=0.0519
+03:35:31 | INFO | task 12 epoch 3: ce=0.0226 reg=0.0361
+03:35:50 | INFO | task 12 epoch 4: ce=0.0215 reg=0.0305
+03:35:50 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:38:01 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1214
+03:38:07 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+03:38:07 | INFO | === task 13/19 ===
+03:38:26 | INFO | task 13 epoch 0: ce=0.3611 reg=0.1991
+03:38:45 | INFO | task 13 epoch 1: ce=0.0340 reg=0.0432
+03:39:04 | INFO | task 13 epoch 2: ce=0.0238 reg=0.0341
+03:39:24 | INFO | task 13 epoch 3: ce=0.0165 reg=0.0206
+03:39:43 | INFO | task 13 epoch 4: ce=0.0116 reg=0.0170
+03:39:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:42:06 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1110
+03:42:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+03:42:12 | INFO | === task 14/19 ===
+03:42:31 | INFO | task 14 epoch 0: ce=0.3699 reg=0.2052
+03:42:50 | INFO | task 14 epoch 1: ce=0.0520 reg=0.0540
+03:43:09 | INFO | task 14 epoch 2: ce=0.0391 reg=0.0503
+03:43:28 | INFO | task 14 epoch 3: ce=0.0321 reg=0.0423
+03:43:47 | INFO | task 14 epoch 4: ce=0.0224 reg=0.0341
+03:43:47 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:46:21 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1243
+03:46:27 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+03:46:27 | INFO | === task 15/19 ===
+03:46:46 | INFO | task 15 epoch 0: ce=0.3204 reg=0.1880
+03:47:05 | INFO | task 15 epoch 1: ce=0.0590 reg=0.0774
+03:47:24 | INFO | task 15 epoch 2: ce=0.0418 reg=0.0534
+03:47:43 | INFO | task 15 epoch 3: ce=0.0347 reg=0.0435
+03:48:02 | INFO | task 15 epoch 4: ce=0.0251 reg=0.0422
+03:48:02 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:50:46 | INFO | task 15 done: avg_acc_so_far(CIL)=0.1092
+03:50:52 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+03:50:53 | INFO | === task 16/19 ===
+03:51:12 | INFO | task 16 epoch 0: ce=0.3458 reg=0.1796
+03:51:31 | INFO | task 16 epoch 1: ce=0.0528 reg=0.0646
+03:51:50 | INFO | task 16 epoch 2: ce=0.0397 reg=0.0565
+03:52:09 | INFO | task 16 epoch 3: ce=0.0320 reg=0.0401
+03:52:28 | INFO | task 16 epoch 4: ce=0.0255 reg=0.0369
+03:52:28 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+03:55:21 | INFO | task 16 done: avg_acc_so_far(CIL)=0.1292
+03:55:26 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+03:55:26 | INFO | === task 17/19 ===
+03:55:45 | INFO | task 17 epoch 0: ce=0.3674 reg=0.2063
+03:56:05 | INFO | task 17 epoch 1: ce=0.0460 reg=0.0603
+03:56:24 | INFO | task 17 epoch 2: ce=0.0324 reg=0.0475
+03:56:43 | INFO | task 17 epoch 3: ce=0.0235 reg=0.0389
+03:57:02 | INFO | task 17 epoch 4: ce=0.0196 reg=0.0379
+03:57:02 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:00:05 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0940
+04:00:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+04:00:12 | INFO | === task 18/19 ===
+04:00:31 | INFO | task 18 epoch 0: ce=0.3877 reg=0.2116
+04:00:50 | INFO | task 18 epoch 1: ce=0.0857 reg=0.0654
+04:01:09 | INFO | task 18 epoch 2: ce=0.0752 reg=0.0629
+04:01:28 | INFO | task 18 epoch 3: ce=0.0567 reg=0.0566
+04:01:47 | INFO | task 18 epoch 4: ce=0.0464 reg=0.0412
+04:01:47 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+04:05:02 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0912
+04:05:07 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+04:05:08 | INFO | === task 19/19 ===
+04:05:27 | INFO | task 19 epoch 0: ce=0.3933 reg=0.2016
+04:05:46 | INFO | task 19 epoch 1: ce=0.0854 reg=0.0868
+04:06:05 | INFO | task 19 epoch 2: ce=0.0687 reg=0.0631
+04:06:24 | INFO | task 19 epoch 3: ce=0.0499 reg=0.0624
+04:06:43 | INFO | task 19 epoch 4: ce=0.0405 reg=0.0428
+04:06:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:10:07 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0863
+04:10:13 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+04:10:13 | INFO | finished. final_acc_cil=0.0863 forgetting_cil=0.8943 final_acc_til=0.9292
+04:16:41 | INFO | === task 0/19 ===
+04:17:00 | INFO | task 0 epoch 0: ce=0.1685 reg=0.0000
+04:17:19 | INFO | task 0 epoch 1: ce=0.0238 reg=0.0000
+04:17:38 | INFO | task 0 epoch 2: ce=0.0053 reg=0.0000
+04:17:57 | INFO | task 0 epoch 3: ce=0.0003 reg=0.0000
+04:18:16 | INFO | task 0 epoch 4: ce=0.0002 reg=0.0000
+04:18:16 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+04:18:26 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9940
+04:18:32 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+04:18:32 | INFO | === task 1/19 ===
+04:18:51 | INFO | task 1 epoch 0: ce=0.2871 reg=0.0000
+04:19:10 | INFO | task 1 epoch 1: ce=0.0162 reg=0.0000
+04:19:29 | INFO | task 1 epoch 2: ce=0.0065 reg=0.0000
+04:19:49 | INFO | task 1 epoch 3: ce=0.0012 reg=0.0000
+04:20:08 | INFO | task 1 epoch 4: ce=0.0004 reg=0.0000
+04:20:08 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+04:20:28 | INFO | task 1 done: avg_acc_so_far(CIL)=0.6090
+04:20:34 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+04:20:34 | INFO | === task 2/19 ===
+04:20:53 | INFO | task 2 epoch 0: ce=0.3808 reg=0.0000
+04:21:13 | INFO | task 2 epoch 1: ce=0.0157 reg=0.0000
+04:21:32 | INFO | task 2 epoch 2: ce=0.0050 reg=0.0000
+04:21:51 | INFO | task 2 epoch 3: ce=0.0014 reg=0.0000
+04:22:10 | INFO | task 2 epoch 4: ce=0.0005 reg=0.0000
+04:22:10 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:22:40 | INFO | task 2 done: avg_acc_so_far(CIL)=0.4820
+04:22:46 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+04:22:46 | INFO | === task 3/19 ===
+04:23:05 | INFO | task 3 epoch 0: ce=0.3222 reg=0.0000
+04:23:24 | INFO | task 3 epoch 1: ce=0.0244 reg=0.0001
+04:23:44 | INFO | task 3 epoch 2: ce=0.0126 reg=0.0001
+04:24:03 | INFO | task 3 epoch 3: ce=0.0018 reg=0.0001
+04:24:22 | INFO | task 3 epoch 4: ce=0.0006 reg=0.0001
+04:24:22 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:25:03 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3630
+04:25:09 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+04:25:09 | INFO | === task 4/19 ===
+04:25:28 | INFO | task 4 epoch 0: ce=0.4518 reg=0.0001
+04:25:47 | INFO | task 4 epoch 1: ce=0.0414 reg=0.0002
+04:26:06 | INFO | task 4 epoch 2: ce=0.0145 reg=0.0002
+04:26:25 | INFO | task 4 epoch 3: ce=0.0034 reg=0.0003
+04:26:44 | INFO | task 4 epoch 4: ce=0.0009 reg=0.0003
+04:26:44 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:27:35 | INFO | task 4 done: avg_acc_so_far(CIL)=0.3144
+04:27:41 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+04:27:41 | INFO | === task 5/19 ===
+04:28:00 | INFO | task 5 epoch 0: ce=0.4875 reg=0.0006
+04:28:19 | INFO | task 5 epoch 1: ce=0.0498 reg=0.0010
+04:28:39 | INFO | task 5 epoch 2: ce=0.0193 reg=0.0013
+04:28:58 | INFO | task 5 epoch 3: ce=0.0098 reg=0.0015
+04:29:17 | INFO | task 5 epoch 4: ce=0.0083 reg=0.0016
+04:29:17 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:30:18 | INFO | task 5 done: avg_acc_so_far(CIL)=0.2097
+04:30:24 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+04:30:24 | INFO | === task 6/19 ===
+04:30:43 | INFO | task 6 epoch 0: ce=0.4304 reg=0.0078
+04:31:02 | INFO | task 6 epoch 1: ce=0.0285 reg=0.0110
+04:31:21 | INFO | task 6 epoch 2: ce=0.0078 reg=0.0114
+04:31:41 | INFO | task 6 epoch 3: ce=0.0070 reg=0.0100
+04:32:00 | INFO | task 6 epoch 4: ce=0.0058 reg=0.0105
+04:32:00 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:33:12 | INFO | task 6 done: avg_acc_so_far(CIL)=0.1854
+04:33:18 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+04:33:18 | INFO | === task 7/19 ===
+04:33:37 | INFO | task 7 epoch 0: ce=0.4392 reg=0.0079
+04:33:56 | INFO | task 7 epoch 1: ce=0.0205 reg=0.0102
+04:34:15 | INFO | task 7 epoch 2: ce=0.0069 reg=0.0096
+04:34:34 | INFO | task 7 epoch 3: ce=0.0018 reg=0.0081
+04:34:53 | INFO | task 7 epoch 4: ce=0.0008 reg=0.0063
+04:34:53 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:36:15 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2145
+04:36:21 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+04:36:21 | INFO | === task 8/19 ===
+04:36:40 | INFO | task 8 epoch 0: ce=0.4358 reg=0.0085
+04:36:59 | INFO | task 8 epoch 1: ce=0.0259 reg=0.0128
+04:37:19 | INFO | task 8 epoch 2: ce=0.0047 reg=0.0115
+04:37:38 | INFO | task 8 epoch 3: ce=0.0028 reg=0.0098
+04:37:57 | INFO | task 8 epoch 4: ce=0.0011 reg=0.0081
+04:37:57 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:39:28 | INFO | task 8 done: avg_acc_so_far(CIL)=0.1880
+04:39:34 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+04:39:34 | INFO | === task 9/19 ===
+04:39:53 | INFO | task 9 epoch 0: ce=0.4626 reg=0.0086
+04:40:12 | INFO | task 9 epoch 1: ce=0.0639 reg=0.0129
+04:40:31 | INFO | task 9 epoch 2: ce=0.0203 reg=0.0137
+04:40:50 | INFO | task 9 epoch 3: ce=0.0212 reg=0.0141
+04:41:09 | INFO | task 9 epoch 4: ce=0.0189 reg=0.0168
+04:41:09 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:42:52 | INFO | task 9 done: avg_acc_so_far(CIL)=0.1538
+04:42:57 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+04:42:58 | INFO | === task 10/19 ===
+04:43:17 | INFO | task 10 epoch 0: ce=0.3776 reg=0.0925
+04:43:36 | INFO | task 10 epoch 1: ce=0.0210 reg=0.0339
+04:43:55 | INFO | task 10 epoch 2: ce=0.0080 reg=0.0223
+04:44:14 | INFO | task 10 epoch 3: ce=0.0264 reg=0.0414
+04:44:33 | INFO | task 10 epoch 4: ce=0.0159 reg=0.0515
+04:44:33 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:46:26 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1713
+04:46:32 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+04:46:32 | INFO | === task 11/19 ===
+04:46:51 | INFO | task 11 epoch 0: ce=0.3153 reg=0.1271
+04:47:10 | INFO | task 11 epoch 1: ce=0.0219 reg=0.0468
+04:47:29 | INFO | task 11 epoch 2: ce=0.0125 reg=0.0320
+04:47:48 | INFO | task 11 epoch 3: ce=0.0080 reg=0.0313
+04:48:08 | INFO | task 11 epoch 4: ce=0.0160 reg=0.0526
+04:48:08 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:50:10 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1565
+04:50:16 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+04:50:16 | INFO | === task 12/19 ===
+04:50:35 | INFO | task 12 epoch 0: ce=0.3646 reg=0.1491
+04:50:54 | INFO | task 12 epoch 1: ce=0.0434 reg=0.0654
+04:51:13 | INFO | task 12 epoch 2: ce=0.0293 reg=0.0570
+04:51:33 | INFO | task 12 epoch 3: ce=0.0212 reg=0.0460
+04:51:52 | INFO | task 12 epoch 4: ce=0.0182 reg=0.0358
+04:51:52 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:54:05 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1425
+04:54:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+04:54:11 | INFO | === task 13/19 ===
+04:54:30 | INFO | task 13 epoch 0: ce=0.5885 reg=0.1750
+04:54:49 | INFO | task 13 epoch 1: ce=0.2021 reg=0.0945
+04:55:08 | INFO | task 13 epoch 2: ce=0.1701 reg=0.0999
+04:55:27 | INFO | task 13 epoch 3: ce=0.1384 reg=0.0851
+04:55:47 | INFO | task 13 epoch 4: ce=0.1241 reg=0.0846
+04:55:47 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+04:58:08 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1223
+04:58:14 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+04:58:14 | INFO | === task 14/19 ===
+04:58:33 | INFO | task 14 epoch 0: ce=0.4652 reg=0.1505
+04:58:52 | INFO | task 14 epoch 1: ce=0.1726 reg=0.0745
+04:59:11 | INFO | task 14 epoch 2: ce=0.1520 reg=0.0702
+04:59:31 | INFO | task 14 epoch 3: ce=0.1198 reg=0.0626
+04:59:50 | INFO | task 14 epoch 4: ce=0.1158 reg=0.0562
+04:59:50 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:02:22 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1077
+05:02:28 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+05:02:28 | INFO | === task 15/19 ===
+05:02:47 | INFO | task 15 epoch 0: ce=0.3213 reg=0.1742
+05:03:06 | INFO | task 15 epoch 1: ce=0.0499 reg=0.0663
+05:03:25 | INFO | task 15 epoch 2: ce=0.0310 reg=0.0443
+05:03:44 | INFO | task 15 epoch 3: ce=0.0222 reg=0.0341
+05:04:03 | INFO | task 15 epoch 4: ce=0.0161 reg=0.0236
+05:04:03 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:06:46 | INFO | task 15 done: avg_acc_so_far(CIL)=0.0936
+05:06:52 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+05:06:52 | INFO | === task 16/19 ===
+05:07:11 | INFO | task 16 epoch 0: ce=0.5477 reg=0.2454
+05:07:30 | INFO | task 16 epoch 1: ce=0.1235 reg=0.1091
+05:07:50 | INFO | task 16 epoch 2: ce=0.0952 reg=0.0942
+05:08:09 | INFO | task 16 epoch 3: ce=0.0820 reg=0.0756
+05:08:28 | INFO | task 16 epoch 4: ce=0.0702 reg=0.0778
+05:08:28 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:11:20 | INFO | task 16 done: avg_acc_so_far(CIL)=0.0959
+05:11:27 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+05:11:27 | INFO | === task 17/19 ===
+05:11:46 | INFO | task 17 epoch 0: ce=0.6089 reg=0.2566
+05:12:05 | INFO | task 17 epoch 1: ce=0.1563 reg=0.0947
+05:12:24 | INFO | task 17 epoch 2: ce=0.1317 reg=0.0923
+05:12:43 | INFO | task 17 epoch 3: ce=0.1104 reg=0.0842
+05:13:02 | INFO | task 17 epoch 4: ce=0.1020 reg=0.0810
+05:13:02 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:16:05 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0728
+05:16:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+05:16:11 | INFO | === task 18/19 ===
+05:16:30 | INFO | task 18 epoch 0: ce=0.3611 reg=0.2036
+05:16:49 | INFO | task 18 epoch 1: ce=0.0616 reg=0.0723
+05:17:08 | INFO | task 18 epoch 2: ce=0.0371 reg=0.0524
+05:17:27 | INFO | task 18 epoch 3: ce=0.0336 reg=0.0433
+05:17:47 | INFO | task 18 epoch 4: ce=0.0245 reg=0.0334
+05:17:47 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+05:21:00 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0876
+05:21:06 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+05:21:06 | INFO | === task 19/19 ===
+05:21:25 | INFO | task 19 epoch 0: ce=0.4486 reg=0.1806
+05:21:44 | INFO | task 19 epoch 1: ce=0.1950 reg=0.0842
+05:22:03 | INFO | task 19 epoch 2: ce=0.1624 reg=0.0746
+05:22:23 | INFO | task 19 epoch 3: ce=0.1524 reg=0.0669
+05:22:42 | INFO | task 19 epoch 4: ce=0.1332 reg=0.0622
+05:22:42 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:26:06 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0939
+05:26:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+05:26:12 | INFO | finished. final_acc_cil=0.0939 forgetting_cil=0.8852 final_acc_til=0.9218
+05:32:40 | INFO | === task 0/19 ===
+05:32:59 | INFO | task 0 epoch 0: ce=0.2174 reg=0.0000
+05:33:17 | INFO | task 0 epoch 1: ce=0.0374 reg=0.0000
+05:33:36 | INFO | task 0 epoch 2: ce=0.0209 reg=0.0000
+05:33:55 | INFO | task 0 epoch 3: ce=0.0119 reg=0.0000
+05:34:14 | INFO | task 0 epoch 4: ce=0.0153 reg=0.0000
+05:34:14 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+05:34:25 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9740
+05:34:30 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+05:34:31 | INFO | === task 1/19 ===
+05:34:50 | INFO | task 1 epoch 0: ce=0.3618 reg=0.1295
+05:35:09 | INFO | task 1 epoch 1: ce=0.0563 reg=0.0563
+05:35:28 | INFO | task 1 epoch 2: ce=0.0425 reg=0.0655
+05:35:47 | INFO | task 1 epoch 3: ce=0.0287 reg=0.0479
+05:36:06 | INFO | task 1 epoch 4: ce=0.0194 reg=0.0414
+05:36:06 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+05:36:27 | INFO | task 1 done: avg_acc_so_far(CIL)=0.8590
+05:36:33 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+05:36:33 | INFO | === task 2/19 ===
+05:36:52 | INFO | task 2 epoch 0: ce=0.3006 reg=0.1394
+05:37:11 | INFO | task 2 epoch 1: ce=0.0518 reg=0.0600
+05:37:30 | INFO | task 2 epoch 2: ce=0.0410 reg=0.0488
+05:37:49 | INFO | task 2 epoch 3: ce=0.0277 reg=0.0431
+05:38:08 | INFO | task 2 epoch 4: ce=0.0238 reg=0.0362
+05:38:08 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:38:39 | INFO | task 2 done: avg_acc_so_far(CIL)=0.6367
+05:38:45 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+05:38:45 | INFO | === task 3/19 ===
+05:39:04 | INFO | task 3 epoch 0: ce=0.3653 reg=0.1764
+05:39:23 | INFO | task 3 epoch 1: ce=0.0483 reg=0.0606
+05:39:42 | INFO | task 3 epoch 2: ce=0.0298 reg=0.0366
+05:40:01 | INFO | task 3 epoch 3: ce=0.0278 reg=0.0429
+05:40:21 | INFO | task 3 epoch 4: ce=0.0241 reg=0.0327
+05:40:21 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:41:01 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3935
+05:41:07 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+05:41:07 | INFO | === task 4/19 ===
+05:41:26 | INFO | task 4 epoch 0: ce=0.3978 reg=0.2070
+05:41:46 | INFO | task 4 epoch 1: ce=0.0646 reg=0.0693
+05:42:05 | INFO | task 4 epoch 2: ce=0.0426 reg=0.0574
+05:42:24 | INFO | task 4 epoch 3: ce=0.0391 reg=0.0429
+05:42:43 | INFO | task 4 epoch 4: ce=0.0294 reg=0.0353
+05:42:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:43:34 | INFO | task 4 done: avg_acc_so_far(CIL)=0.3428
+05:43:40 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+05:43:40 | INFO | === task 5/19 ===
+05:43:59 | INFO | task 5 epoch 0: ce=0.3477 reg=0.1710
+05:44:18 | INFO | task 5 epoch 1: ce=0.0427 reg=0.0498
+05:44:37 | INFO | task 5 epoch 2: ce=0.0278 reg=0.0317
+05:44:56 | INFO | task 5 epoch 3: ce=0.0240 reg=0.0302
+05:45:15 | INFO | task 5 epoch 4: ce=0.0186 reg=0.0226
+05:45:15 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:46:17 | INFO | task 5 done: avg_acc_so_far(CIL)=0.2887
+05:46:23 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+05:46:23 | INFO | === task 6/19 ===
+05:46:42 | INFO | task 6 epoch 0: ce=0.3133 reg=0.1777
+05:47:01 | INFO | task 6 epoch 1: ce=0.0365 reg=0.0422
+05:47:20 | INFO | task 6 epoch 2: ce=0.0244 reg=0.0260
+05:47:39 | INFO | task 6 epoch 3: ce=0.0203 reg=0.0217
+05:47:58 | INFO | task 6 epoch 4: ce=0.0130 reg=0.0147
+05:47:58 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:49:10 | INFO | task 6 done: avg_acc_so_far(CIL)=0.2434
+05:49:16 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+05:49:16 | INFO | === task 7/19 ===
+05:49:35 | INFO | task 7 epoch 0: ce=0.3956 reg=0.1943
+05:49:54 | INFO | task 7 epoch 1: ce=0.0782 reg=0.0770
+05:50:13 | INFO | task 7 epoch 2: ce=0.0670 reg=0.0707
+05:50:32 | INFO | task 7 epoch 3: ce=0.0666 reg=0.0702
+05:50:51 | INFO | task 7 epoch 4: ce=0.0405 reg=0.0385
+05:50:51 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:52:12 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2512
+05:52:18 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+05:52:18 | INFO | === task 8/19 ===
+05:52:37 | INFO | task 8 epoch 0: ce=0.4187 reg=0.2001
+05:52:56 | INFO | task 8 epoch 1: ce=0.0877 reg=0.0633
+05:53:15 | INFO | task 8 epoch 2: ce=0.0591 reg=0.0376
+05:53:34 | INFO | task 8 epoch 3: ce=0.0498 reg=0.0363
+05:53:53 | INFO | task 8 epoch 4: ce=0.0389 reg=0.0323
+05:53:53 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:55:24 | INFO | task 8 done: avg_acc_so_far(CIL)=0.2136
+05:55:30 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+05:55:30 | INFO | === task 9/19 ===
+05:55:49 | INFO | task 9 epoch 0: ce=0.2978 reg=0.1869
+05:56:09 | INFO | task 9 epoch 1: ce=0.0526 reg=0.0535
+05:56:28 | INFO | task 9 epoch 2: ce=0.0338 reg=0.0307
+05:56:47 | INFO | task 9 epoch 3: ce=0.0276 reg=0.0270
+05:57:06 | INFO | task 9 epoch 4: ce=0.0190 reg=0.0216
+05:57:06 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+05:58:48 | INFO | task 9 done: avg_acc_so_far(CIL)=0.1870
+05:58:54 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+05:58:54 | INFO | === task 10/19 ===
+05:59:13 | INFO | task 10 epoch 0: ce=0.3877 reg=0.2309
+05:59:32 | INFO | task 10 epoch 1: ce=0.0679 reg=0.0638
+05:59:51 | INFO | task 10 epoch 2: ce=0.0463 reg=0.0445
+06:00:10 | INFO | task 10 epoch 3: ce=0.0337 reg=0.0358
+06:00:29 | INFO | task 10 epoch 4: ce=0.0289 reg=0.0389
+06:00:29 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:02:21 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1535
+06:02:27 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+06:02:27 | INFO | === task 11/19 ===
+06:02:46 | INFO | task 11 epoch 0: ce=0.5296 reg=0.2623
+06:03:05 | INFO | task 11 epoch 1: ce=0.1498 reg=0.0595
+06:03:24 | INFO | task 11 epoch 2: ce=0.1219 reg=0.0580
+06:03:43 | INFO | task 11 epoch 3: ce=0.1069 reg=0.0636
+06:04:02 | INFO | task 11 epoch 4: ce=0.1040 reg=0.0609
+06:04:02 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:06:05 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1225
+06:06:11 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+06:06:11 | INFO | === task 12/19 ===
+06:06:30 | INFO | task 12 epoch 0: ce=0.4303 reg=0.2298
+06:06:49 | INFO | task 12 epoch 1: ce=0.0432 reg=0.0338
+06:07:08 | INFO | task 12 epoch 2: ce=0.0254 reg=0.0205
+06:07:27 | INFO | task 12 epoch 3: ce=0.0181 reg=0.0198
+06:07:46 | INFO | task 12 epoch 4: ce=0.0134 reg=0.0132
+06:07:46 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:09:58 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1183
+06:10:04 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+06:10:04 | INFO | === task 13/19 ===
+06:10:23 | INFO | task 13 epoch 0: ce=0.4416 reg=0.2321
+06:10:42 | INFO | task 13 epoch 1: ce=0.0987 reg=0.0643
+06:11:01 | INFO | task 13 epoch 2: ce=0.0728 reg=0.0536
+06:11:20 | INFO | task 13 epoch 3: ce=0.0566 reg=0.0517
+06:11:39 | INFO | task 13 epoch 4: ce=0.0446 reg=0.0433
+06:11:39 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:14:02 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1253
+06:14:08 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+06:14:08 | INFO | === task 14/19 ===
+06:14:27 | INFO | task 14 epoch 0: ce=0.3943 reg=0.1881
+06:14:46 | INFO | task 14 epoch 1: ce=0.0990 reg=0.0424
+06:15:05 | INFO | task 14 epoch 2: ce=0.0841 reg=0.0354
+06:15:24 | INFO | task 14 epoch 3: ce=0.0730 reg=0.0388
+06:15:43 | INFO | task 14 epoch 4: ce=0.0675 reg=0.0401
+06:15:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:18:15 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1384
+06:18:21 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+06:18:21 | INFO | === task 15/19 ===
+06:18:40 | INFO | task 15 epoch 0: ce=0.3990 reg=0.2018
+06:18:59 | INFO | task 15 epoch 1: ce=0.0697 reg=0.0437
+06:19:18 | INFO | task 15 epoch 2: ce=0.0458 reg=0.0331
+06:19:38 | INFO | task 15 epoch 3: ce=0.0346 reg=0.0323
+06:19:57 | INFO | task 15 epoch 4: ce=0.0270 reg=0.0263
+06:19:57 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:22:39 | INFO | task 15 done: avg_acc_so_far(CIL)=0.1092
+06:22:45 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+06:22:45 | INFO | === task 16/19 ===
+06:23:04 | INFO | task 16 epoch 0: ce=0.3861 reg=0.2138
+06:23:23 | INFO | task 16 epoch 1: ce=0.0708 reg=0.0570
+06:23:42 | INFO | task 16 epoch 2: ce=0.0462 reg=0.0416
+06:24:01 | INFO | task 16 epoch 3: ce=0.0347 reg=0.0346
+06:24:20 | INFO | task 16 epoch 4: ce=0.0265 reg=0.0334
+06:24:20 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:27:13 | INFO | task 16 done: avg_acc_so_far(CIL)=0.0973
+06:27:19 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+06:27:19 | INFO | === task 17/19 ===
+06:27:38 | INFO | task 17 epoch 0: ce=0.5259 reg=0.2216
+06:27:57 | INFO | task 17 epoch 1: ce=0.1595 reg=0.0671
+06:28:16 | INFO | task 17 epoch 2: ce=0.1239 reg=0.0637
+06:28:35 | INFO | task 17 epoch 3: ce=0.1061 reg=0.0576
+06:28:54 | INFO | task 17 epoch 4: ce=0.0922 reg=0.0586
+06:28:54 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:31:58 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0953
+06:32:04 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+06:32:04 | INFO | === task 18/19 ===
+06:32:23 | INFO | task 18 epoch 0: ce=0.4329 reg=0.2229
+06:32:42 | INFO | task 18 epoch 1: ce=0.0979 reg=0.0568
+06:33:01 | INFO | task 18 epoch 2: ce=0.0670 reg=0.0502
+06:33:20 | INFO | task 18 epoch 3: ce=0.0511 reg=0.0358
+06:33:39 | INFO | task 18 epoch 4: ce=0.0431 reg=0.0391
+06:33:39 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+06:36:52 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0980
+06:36:57 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+06:36:57 | INFO | === task 19/19 ===
+06:37:16 | INFO | task 19 epoch 0: ce=0.3558 reg=0.1992
+06:37:35 | INFO | task 19 epoch 1: ce=0.0652 reg=0.0266
+06:37:54 | INFO | task 19 epoch 2: ce=0.0457 reg=0.0263
+06:38:13 | INFO | task 19 epoch 3: ce=0.0364 reg=0.0276
+06:38:32 | INFO | task 19 epoch 4: ce=0.0331 reg=0.0277
+06:38:32 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:41:56 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0788
+06:42:02 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+06:42:02 | INFO | finished. final_acc_cil=0.0788 forgetting_cil=0.9020 final_acc_til=0.9424
+06:48:30 | INFO | === task 0/19 ===
+06:48:49 | INFO | task 0 epoch 0: ce=0.2692 reg=0.0000
+06:49:08 | INFO | task 0 epoch 1: ce=0.0325 reg=0.0000
+06:49:27 | INFO | task 0 epoch 2: ce=0.0203 reg=0.0000
+06:49:46 | INFO | task 0 epoch 3: ce=0.0066 reg=0.0000
+06:50:05 | INFO | task 0 epoch 4: ce=0.0075 reg=0.0000
+06:50:05 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+06:50:14 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9880
+06:50:20 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+06:50:20 | INFO | === task 1/19 ===
+06:50:39 | INFO | task 1 epoch 0: ce=0.3692 reg=0.0006
+06:50:58 | INFO | task 1 epoch 1: ce=0.0164 reg=0.0008
+06:51:17 | INFO | task 1 epoch 2: ce=0.0163 reg=0.0010
+06:51:36 | INFO | task 1 epoch 3: ce=0.0064 reg=0.0012
+06:51:56 | INFO | task 1 epoch 4: ce=0.0151 reg=0.0014
+06:51:56 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+06:52:16 | INFO | task 1 done: avg_acc_so_far(CIL)=0.6020
+06:52:22 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+06:52:22 | INFO | === task 2/19 ===
+06:52:41 | INFO | task 2 epoch 0: ce=0.5197 reg=0.0620
+06:53:00 | INFO | task 2 epoch 1: ce=0.1019 reg=0.0469
+06:53:19 | INFO | task 2 epoch 2: ce=0.0578 reg=0.0378
+06:53:38 | INFO | task 2 epoch 3: ce=0.0301 reg=0.0406
+06:53:57 | INFO | task 2 epoch 4: ce=0.0275 reg=0.0349
+06:53:57 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:54:27 | INFO | task 2 done: avg_acc_so_far(CIL)=0.5007
+06:54:33 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+06:54:33 | INFO | === task 3/19 ===
+06:54:52 | INFO | task 3 epoch 0: ce=0.5321 reg=0.1494
+06:55:11 | INFO | task 3 epoch 1: ce=0.0727 reg=0.0825
+06:55:30 | INFO | task 3 epoch 2: ce=0.0625 reg=0.0868
+06:55:49 | INFO | task 3 epoch 3: ce=0.0393 reg=0.0751
+06:56:09 | INFO | task 3 epoch 4: ce=0.0215 reg=0.0628
+06:56:09 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:56:49 | INFO | task 3 done: avg_acc_so_far(CIL)=0.3555
+06:56:55 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+06:56:55 | INFO | === task 4/19 ===
+06:57:14 | INFO | task 4 epoch 0: ce=0.3833 reg=0.1816
+06:57:33 | INFO | task 4 epoch 1: ce=0.0441 reg=0.0761
+06:57:53 | INFO | task 4 epoch 2: ce=0.0324 reg=0.0623
+06:58:12 | INFO | task 4 epoch 3: ce=0.0242 reg=0.0511
+06:58:31 | INFO | task 4 epoch 4: ce=0.0191 reg=0.0411
+06:58:31 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+06:59:22 | INFO | task 4 done: avg_acc_so_far(CIL)=0.3404
+06:59:28 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+06:59:28 | INFO | === task 5/19 ===
+06:59:47 | INFO | task 5 epoch 0: ce=0.3012 reg=0.1651
+07:00:06 | INFO | task 5 epoch 1: ce=0.0419 reg=0.0731
+07:00:25 | INFO | task 5 epoch 2: ce=0.0295 reg=0.0496
+07:00:44 | INFO | task 5 epoch 3: ce=0.0235 reg=0.0455
+07:01:03 | INFO | task 5 epoch 4: ce=0.0173 reg=0.0278
+07:01:03 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:02:04 | INFO | task 5 done: avg_acc_so_far(CIL)=0.3260
+07:02:09 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+07:02:10 | INFO | === task 6/19 ===
+07:02:29 | INFO | task 6 epoch 0: ce=0.4961 reg=0.2096
+07:02:48 | INFO | task 6 epoch 1: ce=0.1638 reg=0.0919
+07:03:07 | INFO | task 6 epoch 2: ce=0.1437 reg=0.0859
+07:03:26 | INFO | task 6 epoch 3: ce=0.1158 reg=0.0664
+07:03:45 | INFO | task 6 epoch 4: ce=0.1104 reg=0.0670
+07:03:45 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:04:56 | INFO | task 6 done: avg_acc_so_far(CIL)=0.2471
+07:05:02 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+07:05:02 | INFO | === task 7/19 ===
+07:05:21 | INFO | task 7 epoch 0: ce=0.3421 reg=0.1942
+07:05:40 | INFO | task 7 epoch 1: ce=0.0630 reg=0.0681
+07:05:59 | INFO | task 7 epoch 2: ce=0.0486 reg=0.0515
+07:06:18 | INFO | task 7 epoch 3: ce=0.0411 reg=0.0423
+07:06:37 | INFO | task 7 epoch 4: ce=0.0511 reg=0.1242
+07:06:37 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:07:59 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2233
+07:08:05 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+07:08:05 | INFO | === task 8/19 ===
+07:08:24 | INFO | task 8 epoch 0: ce=0.2977 reg=0.1535
+07:08:43 | INFO | task 8 epoch 1: ce=0.0293 reg=0.0273
+07:09:02 | INFO | task 8 epoch 2: ce=0.0211 reg=0.0264
+07:09:21 | INFO | task 8 epoch 3: ce=0.0158 reg=0.0232
+07:09:40 | INFO | task 8 epoch 4: ce=0.0113 reg=0.0167
+07:09:40 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:11:11 | INFO | task 8 done: avg_acc_so_far(CIL)=0.2096
+07:11:17 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+07:11:17 | INFO | === task 9/19 ===
+07:11:36 | INFO | task 9 epoch 0: ce=0.4714 reg=0.1793
+07:11:55 | INFO | task 9 epoch 1: ce=0.1945 reg=0.0882
+07:12:14 | INFO | task 9 epoch 2: ce=0.1708 reg=0.0722
+07:12:33 | INFO | task 9 epoch 3: ce=0.1465 reg=0.0611
+07:12:52 | INFO | task 9 epoch 4: ce=0.1257 reg=0.0516
+07:12:52 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:14:34 | INFO | task 9 done: avg_acc_so_far(CIL)=0.1864
+07:14:40 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+07:14:40 | INFO | === task 10/19 ===
+07:14:59 | INFO | task 10 epoch 0: ce=0.3363 reg=0.1961
+07:15:18 | INFO | task 10 epoch 1: ce=0.0577 reg=0.0509
+07:15:37 | INFO | task 10 epoch 2: ce=0.0385 reg=0.0376
+07:15:56 | INFO | task 10 epoch 3: ce=0.0287 reg=0.0292
+07:16:15 | INFO | task 10 epoch 4: ce=0.0217 reg=0.0285
+07:16:15 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:18:08 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1682
+07:18:14 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+07:18:15 | INFO | === task 11/19 ===
+07:18:34 | INFO | task 11 epoch 0: ce=0.3419 reg=0.1969
+07:18:53 | INFO | task 11 epoch 1: ce=0.0406 reg=0.0368
+07:19:12 | INFO | task 11 epoch 2: ce=0.0281 reg=0.0248
+07:19:31 | INFO | task 11 epoch 3: ce=0.0227 reg=0.0259
+07:19:50 | INFO | task 11 epoch 4: ce=0.0200 reg=0.0477
+07:19:50 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:21:52 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1647
+07:21:57 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+07:21:58 | INFO | === task 12/19 ===
+07:22:17 | INFO | task 12 epoch 0: ce=0.4411 reg=0.2612
+07:22:36 | INFO | task 12 epoch 1: ce=0.0604 reg=0.0742
+07:22:55 | INFO | task 12 epoch 2: ce=0.0379 reg=0.0454
+07:23:14 | INFO | task 12 epoch 3: ce=0.0303 reg=0.0277
+07:23:33 | INFO | task 12 epoch 4: ce=0.0228 reg=0.0235
+07:23:33 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:25:44 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1269
+07:25:50 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+07:25:50 | INFO | === task 13/19 ===
+07:26:09 | INFO | task 13 epoch 0: ce=0.3883 reg=0.2161
+07:26:28 | INFO | task 13 epoch 1: ce=0.0397 reg=0.0322
+07:26:47 | INFO | task 13 epoch 2: ce=0.0247 reg=0.0271
+07:27:06 | INFO | task 13 epoch 3: ce=0.0165 reg=0.0147
+07:27:25 | INFO | task 13 epoch 4: ce=0.0123 reg=0.0163
+07:27:25 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:29:47 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1136
+07:29:53 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+07:29:53 | INFO | === task 14/19 ===
+07:30:12 | INFO | task 14 epoch 0: ce=0.3907 reg=0.2370
+07:30:31 | INFO | task 14 epoch 1: ce=0.0595 reg=0.0573
+07:30:50 | INFO | task 14 epoch 2: ce=0.0435 reg=0.0421
+07:31:09 | INFO | task 14 epoch 3: ce=0.0306 reg=0.0297
+07:31:28 | INFO | task 14 epoch 4: ce=0.0229 reg=0.0265
+07:31:28 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:34:01 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1191
+07:34:07 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+07:34:07 | INFO | === task 15/19 ===
+07:34:26 | INFO | task 15 epoch 0: ce=0.3159 reg=0.1988
+07:34:45 | INFO | task 15 epoch 1: ce=0.0572 reg=0.0765
+07:35:04 | INFO | task 15 epoch 2: ce=0.0371 reg=0.0384
+07:35:23 | INFO | task 15 epoch 3: ce=0.0276 reg=0.0300
+07:35:43 | INFO | task 15 epoch 4: ce=0.0212 reg=0.0338
+07:35:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:38:23 | INFO | task 15 done: avg_acc_so_far(CIL)=0.1080
+07:38:29 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+07:38:29 | INFO | === task 16/19 ===
+07:38:48 | INFO | task 16 epoch 0: ce=0.3712 reg=0.1891
+07:39:07 | INFO | task 16 epoch 1: ce=0.0560 reg=0.0460
+07:39:26 | INFO | task 16 epoch 2: ce=0.0398 reg=0.0406
+07:39:45 | INFO | task 16 epoch 3: ce=0.0295 reg=0.0294
+07:40:04 | INFO | task 16 epoch 4: ce=0.0228 reg=0.0259
+07:40:04 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:42:58 | INFO | task 16 done: avg_acc_so_far(CIL)=0.1274
+07:43:04 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+07:43:04 | INFO | === task 17/19 ===
+07:43:23 | INFO | task 17 epoch 0: ce=0.3938 reg=0.2281
+07:43:42 | INFO | task 17 epoch 1: ce=0.0481 reg=0.0442
+07:44:01 | INFO | task 17 epoch 2: ce=0.0303 reg=0.0310
+07:44:20 | INFO | task 17 epoch 3: ce=0.0202 reg=0.0227
+07:44:39 | INFO | task 17 epoch 4: ce=0.0168 reg=0.0231
+07:44:39 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:47:42 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0989
+07:47:48 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+07:47:48 | INFO | === task 18/19 ===
+07:48:07 | INFO | task 18 epoch 0: ce=0.4017 reg=0.2152
+07:48:26 | INFO | task 18 epoch 1: ce=0.0877 reg=0.0545
+07:48:45 | INFO | task 18 epoch 2: ce=0.0700 reg=0.0453
+07:49:04 | INFO | task 18 epoch 3: ce=0.0542 reg=0.0444
+07:49:23 | INFO | task 18 epoch 4: ce=0.0453 reg=0.0408
+07:49:23 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+07:52:37 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0869
+07:52:43 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+07:52:43 | INFO | === task 19/19 ===
+07:53:02 | INFO | task 19 epoch 0: ce=0.4042 reg=0.2026
+07:53:21 | INFO | task 19 epoch 1: ce=0.0875 reg=0.0867
+07:53:40 | INFO | task 19 epoch 2: ce=0.0629 reg=0.0575
+07:53:59 | INFO | task 19 epoch 3: ce=0.0491 reg=0.0559
+07:54:18 | INFO | task 19 epoch 4: ce=0.0391 reg=0.0418
+07:54:18 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+07:57:41 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0821
+07:57:47 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+07:57:47 | INFO | finished. final_acc_cil=0.0821 forgetting_cil=0.8997 final_acc_til=0.9447
+08:04:15 | INFO | === task 0/19 ===
+08:04:34 | INFO | task 0 epoch 0: ce=0.1686 reg=0.0000
+08:04:53 | INFO | task 0 epoch 1: ce=0.0241 reg=0.0000
+08:05:12 | INFO | task 0 epoch 2: ce=0.0059 reg=0.0000
+08:05:31 | INFO | task 0 epoch 3: ce=0.0003 reg=0.0000
+08:05:50 | INFO | task 0 epoch 4: ce=0.0002 reg=0.0000
+08:05:50 | INFO | gpu mem (before eval): allocated=0.42 GB reserved=2.58 GB
+08:06:00 | INFO | task 0 done: avg_acc_so_far(CIL)=0.9940
+08:06:06 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.11 GB
+08:06:06 | INFO | === task 1/19 ===
+08:06:25 | INFO | task 1 epoch 0: ce=0.2876 reg=0.0000
+08:06:44 | INFO | task 1 epoch 1: ce=0.0223 reg=0.0000
+08:07:03 | INFO | task 1 epoch 2: ce=0.0035 reg=0.0001
+08:07:22 | INFO | task 1 epoch 3: ce=0.0008 reg=0.0001
+08:07:42 | INFO | task 1 epoch 4: ce=0.0004 reg=0.0001
+08:07:42 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+08:08:02 | INFO | task 1 done: avg_acc_so_far(CIL)=0.5950
+08:08:08 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+08:08:08 | INFO | === task 2/19 ===
+08:08:27 | INFO | task 2 epoch 0: ce=0.3736 reg=0.0001
+08:08:46 | INFO | task 2 epoch 1: ce=0.0151 reg=0.0001
+08:09:05 | INFO | task 2 epoch 2: ce=0.0053 reg=0.0001
+08:09:24 | INFO | task 2 epoch 3: ce=0.0094 reg=0.0001
+08:09:43 | INFO | task 2 epoch 4: ce=0.0041 reg=0.0001
+08:09:43 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:10:13 | INFO | task 2 done: avg_acc_so_far(CIL)=0.5220
+08:10:19 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+08:10:19 | INFO | === task 3/19 ===
+08:10:38 | INFO | task 3 epoch 0: ce=0.3191 reg=0.0326
+08:10:58 | INFO | task 3 epoch 1: ce=0.0192 reg=0.0207
+08:11:17 | INFO | task 3 epoch 2: ce=0.0046 reg=0.0137
+08:11:38 | INFO | task 3 epoch 3: ce=0.0021 reg=0.0079
+08:11:57 | INFO | task 3 epoch 4: ce=0.0013 reg=0.0060
+08:11:57 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:12:38 | INFO | task 3 done: avg_acc_so_far(CIL)=0.4535
+08:12:46 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+08:12:46 | INFO | === task 4/19 ===
+08:13:05 | INFO | task 4 epoch 0: ce=0.4346 reg=0.0342
+08:13:25 | INFO | task 4 epoch 1: ce=0.0322 reg=0.0292
+08:13:44 | INFO | task 4 epoch 2: ce=0.0181 reg=0.0278
+08:14:03 | INFO | task 4 epoch 3: ce=0.0140 reg=0.0295
+08:14:22 | INFO | task 4 epoch 4: ce=0.0030 reg=0.0193
+08:14:22 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:15:13 | INFO | task 4 done: avg_acc_so_far(CIL)=0.3800
+08:15:19 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+08:15:20 | INFO | === task 5/19 ===
+08:15:39 | INFO | task 5 epoch 0: ce=0.4381 reg=0.0409
+08:15:59 | INFO | task 5 epoch 1: ce=0.0463 reg=0.0346
+08:16:19 | INFO | task 5 epoch 2: ce=0.0174 reg=0.0335
+08:16:39 | INFO | task 5 epoch 3: ce=0.0199 reg=0.0250
+08:16:59 | INFO | task 5 epoch 4: ce=0.0155 reg=0.0326
+08:16:59 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:17:59 | INFO | task 5 done: avg_acc_so_far(CIL)=0.3407
+08:18:06 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+08:18:06 | INFO | === task 6/19 ===
+08:18:26 | INFO | task 6 epoch 0: ce=0.4085 reg=0.1556
+08:18:45 | INFO | task 6 epoch 1: ce=0.0326 reg=0.0535
+08:19:05 | INFO | task 6 epoch 2: ce=0.0251 reg=0.0444
+08:19:24 | INFO | task 6 epoch 3: ce=0.0200 reg=0.0454
+08:19:44 | INFO | task 6 epoch 4: ce=0.0170 reg=0.0420
+08:19:44 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:20:57 | INFO | task 6 done: avg_acc_so_far(CIL)=0.2166
+08:21:03 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+08:21:03 | INFO | === task 7/19 ===
+08:21:23 | INFO | task 7 epoch 0: ce=0.3562 reg=0.1779
+08:21:43 | INFO | task 7 epoch 1: ce=0.0446 reg=0.0530
+08:22:02 | INFO | task 7 epoch 2: ce=0.0340 reg=0.0455
+08:22:22 | INFO | task 7 epoch 3: ce=0.0265 reg=0.0346
+08:22:41 | INFO | task 7 epoch 4: ce=0.0293 reg=0.0405
+08:22:41 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:24:04 | INFO | task 7 done: avg_acc_so_far(CIL)=0.2365
+08:24:12 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+08:24:12 | INFO | === task 8/19 ===
+08:24:32 | INFO | task 8 epoch 0: ce=0.3690 reg=0.1934
+08:24:53 | INFO | task 8 epoch 1: ce=0.0782 reg=0.0850
+08:25:13 | INFO | task 8 epoch 2: ce=0.0526 reg=0.0571
+08:25:32 | INFO | task 8 epoch 3: ce=0.0468 reg=0.0611
+08:25:52 | INFO | task 8 epoch 4: ce=0.0379 reg=0.0626
+08:25:52 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:27:25 | INFO | task 8 done: avg_acc_so_far(CIL)=0.2104
+08:27:31 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+08:27:31 | INFO | === task 9/19 ===
+08:27:50 | INFO | task 9 epoch 0: ce=0.4078 reg=0.2032
+08:28:09 | INFO | task 9 epoch 1: ce=0.1126 reg=0.0817
+08:28:28 | INFO | task 9 epoch 2: ce=0.0882 reg=0.0701
+08:28:47 | INFO | task 9 epoch 3: ce=0.0689 reg=0.0559
+08:29:07 | INFO | task 9 epoch 4: ce=0.0582 reg=0.0601
+08:29:07 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:30:49 | INFO | task 9 done: avg_acc_so_far(CIL)=0.1776
+08:30:55 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+08:30:55 | INFO | === task 10/19 ===
+08:31:14 | INFO | task 10 epoch 0: ce=0.2876 reg=0.1831
+08:31:34 | INFO | task 10 epoch 1: ce=0.0404 reg=0.0355
+08:31:53 | INFO | task 10 epoch 2: ce=0.0268 reg=0.0287
+08:32:12 | INFO | task 10 epoch 3: ce=0.0213 reg=0.0197
+08:32:32 | INFO | task 10 epoch 4: ce=0.0147 reg=0.0197
+08:32:32 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:34:24 | INFO | task 10 done: avg_acc_so_far(CIL)=0.1813
+08:34:30 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+08:34:31 | INFO | === task 11/19 ===
+08:34:50 | INFO | task 11 epoch 0: ce=0.2857 reg=0.1854
+08:35:09 | INFO | task 11 epoch 1: ce=0.0305 reg=0.0316
+08:35:28 | INFO | task 11 epoch 2: ce=0.0213 reg=0.0218
+08:35:47 | INFO | task 11 epoch 3: ce=0.0143 reg=0.0206
+08:36:06 | INFO | task 11 epoch 4: ce=0.0103 reg=0.0123
+08:36:06 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:38:09 | INFO | task 11 done: avg_acc_so_far(CIL)=0.1752
+08:38:15 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.15 GB
+08:38:15 | INFO | === task 12/19 ===
+08:38:34 | INFO | task 12 epoch 0: ce=0.3881 reg=0.2027
+08:38:53 | INFO | task 12 epoch 1: ce=0.0613 reg=0.0415
+08:39:12 | INFO | task 12 epoch 2: ce=0.0428 reg=0.0391
+08:39:31 | INFO | task 12 epoch 3: ce=0.0316 reg=0.0303
+08:39:51 | INFO | task 12 epoch 4: ce=0.0278 reg=0.0327
+08:39:51 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:42:03 | INFO | task 12 done: avg_acc_so_far(CIL)=0.1489
+08:42:09 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.20 GB
+08:42:09 | INFO | === task 13/19 ===
+08:42:28 | INFO | task 13 epoch 0: ce=0.5716 reg=0.2379
+08:42:47 | INFO | task 13 epoch 1: ce=0.2220 reg=0.0770
+08:43:07 | INFO | task 13 epoch 2: ce=0.1851 reg=0.0706
+08:43:26 | INFO | task 13 epoch 3: ce=0.1629 reg=0.0631
+08:43:45 | INFO | task 13 epoch 4: ce=0.1545 reg=0.0630
+08:43:45 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:46:20 | INFO | task 13 done: avg_acc_so_far(CIL)=0.1273
+08:46:27 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.18 GB
+08:46:28 | INFO | === task 14/19 ===
+08:46:48 | INFO | task 14 epoch 0: ce=0.4813 reg=0.1774
+08:47:10 | INFO | task 14 epoch 1: ce=0.1979 reg=0.0628
+08:47:30 | INFO | task 14 epoch 2: ce=0.1618 reg=0.0736
+08:47:51 | INFO | task 14 epoch 3: ce=0.1313 reg=0.0568
+08:48:12 | INFO | task 14 epoch 4: ce=0.1217 reg=0.0510
+08:48:12 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:50:58 | INFO | task 14 done: avg_acc_so_far(CIL)=0.1115
+08:51:04 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.12 GB
+08:51:04 | INFO | === task 15/19 ===
+08:51:25 | INFO | task 15 epoch 0: ce=0.3865 reg=0.2175
+08:51:45 | INFO | task 15 epoch 1: ce=0.0554 reg=0.0343
+08:52:06 | INFO | task 15 epoch 2: ce=0.0346 reg=0.0246
+08:52:27 | INFO | task 15 epoch 3: ce=0.0229 reg=0.0183
+08:52:47 | INFO | task 15 epoch 4: ce=0.0173 reg=0.0151
+08:52:47 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+08:55:45 | INFO | task 15 done: avg_acc_so_far(CIL)=0.0993
+08:55:52 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.08 GB
+08:55:52 | INFO | === task 16/19 ===
+08:56:13 | INFO | task 16 epoch 0: ce=0.5445 reg=0.2646
+08:56:34 | INFO | task 16 epoch 1: ce=0.1270 reg=0.0688
+08:56:54 | INFO | task 16 epoch 2: ce=0.1003 reg=0.0653
+08:57:15 | INFO | task 16 epoch 3: ce=0.0838 reg=0.0633
+08:57:36 | INFO | task 16 epoch 4: ce=0.0664 reg=0.0524
+08:57:36 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+09:00:40 | INFO | task 16 done: avg_acc_so_far(CIL)=0.0853
+09:00:46 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.13 GB
+09:00:46 | INFO | === task 17/19 ===
+09:01:06 | INFO | task 17 epoch 0: ce=0.6330 reg=0.2936
+09:01:26 | INFO | task 17 epoch 1: ce=0.1697 reg=0.0681
+09:01:47 | INFO | task 17 epoch 2: ce=0.1347 reg=0.0627
+09:02:08 | INFO | task 17 epoch 3: ce=0.1115 reg=0.0631
+09:02:28 | INFO | task 17 epoch 4: ce=0.1022 reg=0.0606
+09:02:28 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+09:05:48 | INFO | task 17 done: avg_acc_so_far(CIL)=0.0762
+09:05:55 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.17 GB
+09:05:55 | INFO | === task 18/19 ===
+09:06:15 | INFO | task 18 epoch 0: ce=0.3957 reg=0.2038
+09:06:36 | INFO | task 18 epoch 1: ce=0.0603 reg=0.0379
+09:06:57 | INFO | task 18 epoch 2: ce=0.0389 reg=0.0321
+09:07:17 | INFO | task 18 epoch 3: ce=0.0296 reg=0.0297
+09:07:38 | INFO | task 18 epoch 4: ce=0.0214 reg=0.0268
+09:07:38 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.60 GB
+09:11:08 | INFO | task 18 done: avg_acc_so_far(CIL)=0.0834
+09:11:14 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.14 GB
+09:11:15 | INFO | === task 19/19 ===
+09:11:35 | INFO | task 19 epoch 0: ce=0.5156 reg=0.1997
+09:11:56 | INFO | task 19 epoch 1: ce=0.1990 reg=0.0661
+09:12:16 | INFO | task 19 epoch 2: ce=0.1647 reg=0.0583
+09:12:37 | INFO | task 19 epoch 3: ce=0.1505 reg=0.0557
+09:12:58 | INFO | task 19 epoch 4: ce=0.1353 reg=0.0543
+09:12:58 | INFO | gpu mem (before eval): allocated=0.43 GB reserved=2.61 GB
+09:16:39 | INFO | task 19 done: avg_acc_so_far(CIL)=0.0982
+09:16:45 | INFO | gpu mem (end of task): allocated=0.37 GB reserved=1.09 GB
+09:16:45 | INFO | finished. final_acc_cil=0.0982 forgetting_cil=0.8780 final_acc_til=0.9478

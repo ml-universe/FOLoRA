@@ -35,7 +35,7 @@
 
 \begin{highlights}
 \item FOLoRA protects the Fisher-important directions of a shared LoRA adapter.
-\item Eigenvalue weighting reaches the accuracy plateau at lower strength than uniform.
+\item Eigenvalue weighting shifts the strength where the plateau starts, not its height.
 \item FOLoRA minimizes the leading term of a second-order bound with explicit remainder.
 \item One setting transfers across benchmarks; EWC-LoRA's default strength does not.
 \item The margin comes from sharing the adapter, not Fisher weighting; isotropic ties.
@@ -52,20 +52,20 @@ suiting continual learning on resource-constrained devices, yet sequentially fin
 shared adapter still forgets catastrophically: new tasks overwrite its low-rank subspace.
 We propose \textbf{FOLoRA} (Fisher-Orthogonalized Low-Rank Adaptation), a fixed-budget,
 replay-free-during-training method protecting the directions past tasks deem important. Per
-adapted layer it accumulates a second-order importance kernel from the empirical Fisher on
-adapter parameters, forms an eigenvalue-weighted subspace from its top eigendirections, and
+adapted layer it accumulates a second-order importance kernel from the adapter's empirical
+Fisher, forms an eigenvalue-weighted subspace from its top eigendirections, and
 penalizes alignment of the adapter displacement with them. We derive a second-order
 forgetting bound with explicit remainder and show the regularizer minimizes its leading
 term, as a design principle rather than a predictor. Under a common frozen-feature
 nearest-class-mean rule, FOLoRA shows no significant difference from the strongest tuned
-EWC-LoRA on either benchmark, nor from a direction-agnostic isotropic penalty of matched RMS
-(within $0.1$ point on both). The margin is against the parameter-efficient family and
-is attributable to regularizing one \emph{shared} adapter rather than to the Fisher
-weighting: FOLoRA improves significantly over L2P, CODA-Prompt and InfLoRA on both
-benchmarks and over O-LoRA on CIFAR-100 ($+5.74$ points on ImageNet-R, just short of
-corrected significance), with no module per task, so its footprint stays constant,
-$\sim18\times$ smaller than a per-task adapter bank, costing a larger importance state. It adds no inference cost; one setting transfers across both benchmarks where
-EWC-LoRA's default does not. Limitations: one backbone and one adapter site; LoRA on
+EWC-LoRA, nor from a direction-agnostic isotropic penalty of matched RMS
+(within $0.1$ point on both); the stability comes from the \emph{shared} adapter, and we
+make no claim that the Fisher weighting is preferable to simpler weights. FOLoRA improves significantly over
+L2P, CODA-Prompt and InfLoRA on both benchmarks and over O-LoRA on CIFAR-100 ($+5.60$); on
+ImageNet-R it is $+5.74$ at corrected $p_{\mathrm{Holm}}=0.052$, just outside the threshold.
+With no module per task, its footprint is constant,
+$\sim18\times$ smaller than a per-task adapter bank, costing a larger importance state. It adds no inference cost; one setting transfers across both benchmarks,
+unlike EWC-LoRA's default. Limitations: one backbone and one adapter site; LoRA on
 attention projections untested; training optimizes a linear head rather than the NCM rule
 used to evaluate.
 \end{abstract}

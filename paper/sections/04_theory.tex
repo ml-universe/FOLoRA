@@ -444,7 +444,12 @@ should suppress --- the curvature-weighted projection of the adapter displacemen
 past tasks' protected directions --- and Eq.~\eqref{eq:eigenbound} shows FOLoRA's penalty to
 be exactly the Lagrangian form of that quantity. We make no claim that minimizing it
 produces a predictable reduction in forgetting, and Sec.~\ref{sec:experiments} does not test
-such a claim. The empirical case for FOLoRA is made by ablation instead, and it is clean:
+such a claim. The claim is also local in the training trajectory: the bound describes how one
+update at a task boundary affects the tasks seen so far, and we do not show that minimizing
+$\Omega$ at every boundary minimizes the forgetting accumulated over the full training
+trajectory, which depends as well on the sequence of later updates and on the Fisher being
+re-estimated after each task. The experiments evaluate the final model, not the optimality of
+the path that produced it. The empirical case for FOLoRA is made by ablation instead, and it is clean:
 removing $\Omega$ and changing nothing else takes Split CIFAR-100 accuracy from $78.32$ to
 $69.59$ ($n{=}5$, paired $p=0.0005$, negative in all five seeds), down to the level of
 unprotected sequential fine-tuning ($69.31$, $p=0.53$). The entire effect of the method is

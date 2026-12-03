@@ -86,22 +86,33 @@ it so that the transfer claim in the abstract is read as what it is --- one sett
 without retuning, not a setting validated on both benchmarks before the fact.
 
 Because the grid itself was scored on the test set, we also ran the selection under a
-held-out split, to check that the choice is a property of the protocol and not of the scores
-that produced it. For each task and each class, $10\%$ of that class's \emph{training}
-samples are withheld (50 of 500 per class, 5{,}000 samples in total); the withheld indices
-are derived deterministically from the seed, the task and the class, so every candidate
-sees the same holdout at a given seed and no candidate trains on it. We train
-$\lambda\in\{1,3,10\}$ with everything else at the main configuration on seeds $0,1,2$, score
-each by held-out accuracy under the same NCM rule, select the $\lambda$ with the best
-held-out mean, and report that $\lambda$'s accuracy on the official test set, which plays no
-part in the choice (Table~\ref{tab:val-select}). The held-out criterion selects
-$\lambda{=}3$ --- the main configuration --- on the mean over seeds and at each seed
-individually, so the selection does not differ from the configuration fixed before the grid's
-remaining seeds landed; the ordering of the three candidates on the holdout ($3>1>10$)
-reproduces their ordering on the test set.
-This is a re-selection carried out after the fact and we label it as such: it answers whether
-a protocol that never sees the test set lands on the same operating point, not whether we
-followed such a protocol when the main configuration was fixed.
+held-out split, for both methods, to check that the choice is a property of the protocol and
+not of the scores that produced it. For each task and each class, $10\%$ of that class's
+\emph{training} samples are withheld (50 of 500 per class, 5{,}000 samples in total); the
+withheld indices are derived deterministically from the seed, the task and the class, so
+every candidate sees the same holdout at a given seed and no candidate trains on it. We train
+FOLoRA's $\lambda\in\{1,3,10\}$ at $k{=}64$ and EWC-LoRA's
+$\lambda\in\{100,300,1000,3000\}$, everything else at the main configuration (adapter rank
+$r{=}16$, five epochs), on seeds $0,1,2$; each candidate is scored by held-out accuracy under
+the same NCM rule; the $\lambda$ with the best held-out mean over the three seeds is
+selected, and its accuracy on the official test set is reported, the test set playing no part
+in the choice (Table~\ref{tab:val-select}).
+On FOLoRA the held-out criterion selects $\lambda{=}10$ ($77.07\pm1.46$ held out, $77.54$ on
+test), not the $\lambda{=}3$ of Table~\ref{tab:main} ($75.63\pm2.43$ and $75.52$ on the
+$90\%$ training portion); the per-seed picks are $10,1,1$. On EWC-LoRA it selects
+$\lambda{=}3000$ ($77.63\pm0.37$ held out, $77.90$ on test), not the $\lambda{=}300$ of
+Table~\ref{tab:main} ($77.15\pm0.31$ and $77.11$); the per-seed picks are $3000,1000,3000$.
+Neither selection reproduces the configuration fixed for the main table, and we report that
+rather than claim otherwise. The differences are at the scale of the seed-to-seed spread:
+$\lambda{=}10$ exceeds $\lambda{=}3$ by $1.44$ held-out points, less than the $2.43$ spread
+of $\lambda{=}3$, and the gap is carried by one $\lambda{=}3$ run ($73.28$, against $77.93$
+for the same seed on the full training portion); $\lambda{=}3000$ exceeds $\lambda{=}300$ by
+$0.48$ points. In both grids the leading candidates form a plateau that three seeds cannot
+resolve, so the outcome supports the plateau reported in Table~\ref{tab:ablation}, not a
+preference among its points.
+This is a re-selection carried out after the fact and we label it as such: it reports what a
+protocol that never sees the test set would have selected, not a protocol we followed when
+the main configuration was fixed.
 
 Derivative-free
 and metaheuristic optimizers are the usual alternative when the grid is too large to

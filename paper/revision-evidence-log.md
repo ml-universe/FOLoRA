@@ -1,19 +1,33 @@
 # Revision evidence log
 
-Manuscript **NEUCOM-D-26-24287R1**, *Neurocomputing*. Second revision, 25 November 2026.
+Manuscript **NEUCOM-D-26-24287R2**, *Neurocomputing*. Third revision, 3 December 2026.
 
-This page carries over from the first revision and is extended for the second. Rows marked
-**[R2]** are new or extended in this round; unmarked rows are from the first revision and are
-included because their numbers are still quoted. No number was altered for the configuration
-that produced it; where a configuration moved between tables, the move is listed below.
+This page carries over from the first and second revisions and is extended for the third.
+Rows marked **[R3]** are new or extended in this round; unmarked rows are from earlier rounds
+and are included because their numbers are still quoted. No number in the main table was
+altered for the configuration that produced it; where a configuration moved between tables,
+the move is listed below.
 
 This page exists so that no number in the revision has to be taken on trust. For each
 experiment it gives the run tag, the seed budget, and the file
 under `reports/` from which the number can be recomputed. All per-seed files are in
 `reports.zip`; every run's resolved hyperparameters are in the matching
-`experiments/<benchmark>/<method>/<tag>/seed<k>/config.json`, which is in the same archive,
-and the per-boundary records of the bound probe are in
+`experiments/<benchmark>/<method>/<tag>/seed<k>/config.json`, which the same archive carries
+under `configs/<benchmark>/<method>/<tag>/seed<k>/config.json`; the per-boundary records of
+the bound probe are in
 `bound_terms/<benchmark>/<method>/<tag>/seed<k>/bound_terms.jsonl`.
+
+## What changed in the third revision
+
+- **No number in the main table or in any benchmark comparison changed.** The changes are
+  wording (R1-1, R1-2, R8-3) and a recomputation of the validation-selection study (R1-3).
+- **A11 [R3]** is re-run at the adapter rank of the main table ($r{=}16$) for both methods on
+  Split CIFAR-100. The runs reported in the second revision had used the script's default
+  rank ($64$); they are superseded, retained unchanged under `reports/superseded/`, and
+  shipped in `reports.zip`. Source: `val_selection.json` (FOLoRA),
+  `val_selection_ewc_cifar100.json` (EWC-LoRA), `superseded/val_selection_r64_2026-11-25.json`.
+- The procedure was not repeated on ImageNet-R; the response letter gives the scope and the
+  reason.
 
 ## What changed in the second revision
 
@@ -47,7 +61,7 @@ Not all of the second round is new computation; the list below says which items 
 | A5 | Size of the terms the derivation drops | `folora_v2/bound_l3_k64` (CIFAR-100 seeds 0--2, ImageNet-R seed 0); the earlier $\lambda{=}10$, $k{=}16$ probe of Appendix~B (i)--(iii) is `folora_v2/probe_l10_k16` | 3 + 1 | `bound_terms.jsonl` in each run directory (packed under `bound_terms/`) |
 | A10 | Measured peak device memory | one process per method, 20 tasks, 1 epoch per task | 1 | `peak_memory.json` |
 | T=50 | Sequence-length generality check | `folora_v2/t50_l{3,10,30}_k64`, `ewc/t50_ewc_l{100,300,1000}`, `seq/t50_seq` | 5 | `ncm/` |
-| A11 **[R2]** | Validation-split re-selection of $\lambda$ (R8-6a) | `folora_v2/valsel_l{1,3,10}_k64` (CIFAR-100) | 3 | `val_selection.json`; holdout per (seed, task, class) |
+| A11 **[R3]** | Validation-split re-selection of $\lambda$ for both methods (R1-3), at the main adapter rank $r{=}16$ | `folora_v2/valsel_r16_l{1,3,10}_k64`, `ewc/valsel_ewc_r16_l{100,300,1000,3000}` (Split CIFAR-100) | 3 | `val_selection.json`, `val_selection_ewc_cifar100.json`; holdout per (seed, task, class); superseded $r{=}64$ record under `superseded/` |
 | A12 **[R2]** | Learned-head recency tiers (R8-4): accuracy of the jointly trained head on the last task, the second-last, and the mean over the first eighteen | Table 2 rows (all methods), both benchmarks | as Table 2 (3--10 per row) | `head_recency_tiers.json`, recomputed by `scripts/head_recency_tiers.py` from each run's `results.json` (`acc_cil[-1]`, per-task head accuracy at the final boundary) |
 
 Every paired test quoted in the manuscript and in the response letter is produced by the
@@ -58,8 +72,9 @@ the means that Table 1 prints.
 
 ## Results that do not favour the method
 
-These four are reported in full in the manuscript and the response letter, and are listed
-here with their provenance so that a reader can check that nothing was dropped.
+These five are reported in full in the manuscript; the response letter summarises A4 and
+reports A11 with its scope. They are listed here with their provenance so that a reader can
+check that nothing was dropped.
 
 1. **A4 — an isotropic displacement penalty ties the method.** On CIFAR-100, 78.27 ± 0.38
    against 78.37 ± 0.84 at λ=3 (Δ = −0.10, p = 0.79) and 77.77 ± 0.56 against 77.88 ± 0.58 at
@@ -76,6 +91,14 @@ here with their provenance so that a reader can check that nothing was dropped.
 4. **T=50 — longer sequences do not separate FOLoRA from tuned EWC-LoRA.** 74.25 ± 1.46
    against 74.94 ± 0.69 (−0.69, p = 0.26, n = 5, uncorrected). Source: `t50_l3_k64`,
    `t50_ewc_l1000`.
+5. **A11 — the held-out protocol does not select the main configuration for either method.**
+   On Split CIFAR-100 at r=16 it selects λ=10 for FOLoRA (held-out 77.07 ± 1.46, test 77.54)
+   rather than the reported λ=3 (75.63 ± 2.43, 75.52), and λ=3000 for EWC-LoRA
+   (77.63 ± 0.37, 77.90) rather than the reported λ=300 (77.15 ± 0.31, 77.11); the per-seed
+   picks are 10/1/1 and 3000/1000/3000. The gaps (1.44 and 0.48 held-out points) are at the
+   scale of the seed-to-seed spread, so the data support a plateau that three seeds cannot
+   resolve, not a preference among its points. Source: `val_selection.json`,
+   `val_selection_ewc_cifar100.json`.
 
 Two further comparisons are adverse in one direction only and are reported at both ends:
 against EWC-LoRA at λ=1000 the method forgets significantly more (BWT −2.65, p = 0.013,
