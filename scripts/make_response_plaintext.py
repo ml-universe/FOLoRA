@@ -42,6 +42,15 @@ LETTER_FILES_R2 = [
     "05_files.tex",
 ]
 
+# 第三轮（R3）文件号与 R2 相同，但正文内容不同；单独列出，避免误用旧目录。
+LETTER_FILES_R3 = [
+    "01_summary.tex",
+    "02_reviewer1.tex",
+    "03_reviewer7.tex",
+    "04_reviewer8.tex",
+    "05_files.tex",
+]
+
 WIDTH = 88
 # Keep words like "Seq-LoRA" and "R7-W3" in one piece when wrapping.
 WRAP_KW = {"break_on_hyphens": False}
@@ -208,6 +217,10 @@ def parse(s: str, math: bool = False) -> str:
                 _, i = take_arg(s, i)
                 continue
             if name in DROP:
+                # TeX swallows the spaces after a control word; "response-to-\allowbreak
+                # reviewers" must not become "response-to- reviewers".
+                while i < n and s[i] == " ":
+                    i += 1
                 continue
             if name in ("label", "index"):
                 _, i = take_arg(s, i)
@@ -254,6 +267,7 @@ def clean(text: str) -> str:
     text = re.sub(r"[ \t]+", " ", text)
     text = text.replace("``", '"').replace("''", '"')
     text = text.replace("---", " - ").replace("--", "-")
+    text = re.sub(r"\.{4,}", "...", text)
     text = re.sub(r"(?<=[A-Za-z]) =(?=[\d-])", "=", text)
     text = re.sub(r"\s+([,.;:])", r"\1", text)
     text = re.sub(r"\(\s+", "(", text)
@@ -425,6 +439,20 @@ def render_list(content: str, ordered: bool, style: str) -> str:
 
 
 def render_quote(content: str, prefix: str = "> ") -> str:
+    # A reviewer's quoted comment may contain an enumerate/itemize block. Flatten
+    # it to "(1) ... (2) ..." before the quote is inlined, otherwise the literal
+    # word "enumerate" and the item numbering are lost.
+    def flatten(m: re.Match) -> str:
+        ordered = m.group(1) == "enumerate"
+        items = inline_items(m.group(2))
+        parts = []
+        for i, item in enumerate(items, 1):
+            txt = inline(item.replace("\\item", ""))
+            parts.append((f"({i}) " if ordered else "- ") + txt)
+        return " " + " ".join(parts) + " "
+
+    content = re.sub(r"\\begin\{(enumerate|itemize)\}(.*?)\\end\{\1\}",
+                     flatten, content, flags=re.S)
     text = inline(content)
     return "\n".join(textwrap.wrap(text, width=WIDTH - len(prefix),
                                    initial_indent=prefix,
@@ -487,7 +515,12 @@ def build(src_root: Path, files: list[str] | None = None,
           numbered: bool = True) -> str:
     main = (src_root / "main.tex").read_text(encoding="utf-8")
     assert "NEUCOM-D-26-24287" in main, "manuscript id drifted from main.tex"
-    default_files = LETTER_FILES_R2 if src_root.name.endswith("-r2") else LETTER_FILES
+    if src_root.name.endswith("-r3"):
+        default_files = LETTER_FILES_R3
+    elif src_root.name.endswith("-r2"):
+        default_files = LETTER_FILES_R2
+    else:
+        default_files = LETTER_FILES
     body = "\n".join(
         (src_root / name).read_text(encoding="utf-8")
         for name in (files or default_files))
@@ -550,7 +583,11 @@ def build(src_root: Path, files: list[str] | None = None,
     for idx, text in enumerate(doc.store):
         paras = [p.replace(f"@@B{idx}@@", text) for p in paras]
 
-    if src_root.name.endswith("-r2"):
+    if src_root.name.endswith("-r3"):
+        title = "FOLoRA: Fisher-Orthogonalized Low-Rank Adaptation of One Shared Adapter for Continual Learning"
+        _today = dt.date.today()          # %-d 在 Windows 上不可用，手工去掉前导零
+        msid, date = "NEUCOM-D-26-24287R2", f"{_today.day} {_today.strftime('%B %Y')}"
+    elif src_root.name.endswith("-r2"):
         title = "FOLoRA: Fisher-Orthogonalized Low-Rank Adaptation of One Shared Adapter for Continual Learning"
         _today = dt.date.today()          # %-d 在 Windows 上不可用，手工去掉前导零
         msid, date = "NEUCOM-D-26-24287R1", f"{_today.day} {_today.strftime('%B %Y')}"
@@ -592,6 +629,14 @@ SPLIT_R2 = [
     ("response-reviewer-8.txt", ["04_reviewer8.tex"]),
 ]
 
+# R3 的文本框顺序按 EM 页面上的 R7 -> R8 -> R1；文件名保留审稿人编号，粘贴顺序不影响。
+SPLIT_R3 = [
+    ("response-editor-and-summary.txt", ["01_summary.tex", "05_files.tex"]),
+    ("response-reviewer-7.txt", ["03_reviewer7.tex"]),
+    ("response-reviewer-8.txt", ["04_reviewer8.tex"]),
+    ("response-reviewer-1.txt", ["02_reviewer1.tex"]),
+]
+
 
 def write(path: Path, text: str) -> None:
     path.write_text(text, encoding="utf-8", newline="\n")
@@ -607,11 +652,12 @@ def main() -> None:
     ap.add_argument("--name", default="response-to-reviewers-paste-full.txt")
     ap.add_argument("--split", action="store_true",
                     help="write one file per reviewer instead of one combined file")
-    ap.add_argument("--round", type=int, choices=(1, 2), default=2,
-                    help="which revision round's letter to render (default 2)")
+    ap.add_argument("--round", type=int, choices=(1, 2, 3), default=3,
+                    help="which revision round's letter to render (default 3)")
     args = ap.parse_args()
 
-    letter_dir = "response-letter" if args.round == 1 else "response-letter-r2"
+    letter_dir = {1: "response-letter", 2: "response-letter-r2",
+                  3: "response-letter-r3"}[args.round]
     src_root = Path(args.repo).resolve() / "paper" / letter_dir
     main_tex = (src_root / "main.tex").read_text(encoding="utf-8")
     assert "NEUCOM-D-26-24287" in main_tex, "manuscript id drifted from main.tex"
@@ -620,7 +666,8 @@ def main() -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
 
     if args.split:
-        for name, files in (SPLIT if args.round == 1 else SPLIT_R2):
+        split = {1: SPLIT, 2: SPLIT_R2, 3: SPLIT_R3}[args.round]
+        for name, files in split:
             write(out_dir / name,
                   build(src_root, files, numbered=False))
     else:
