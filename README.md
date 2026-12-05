@@ -5,13 +5,13 @@ Low-Rank Adaptation of One Shared Adapter for Continual Learning* (submitted to 
 
 > **Status.** The first version was submitted on 23 October 2026 and revised twice, on
 > 8 November 2026 (NEUCOM-D-26-24287) and on 25 November 2026 (NEUCOM-D-26-24287R2). The
-> third revision (NEUCOM-D-26-24287R3) was submitted on 3 December 2026 and is with the
-> editor. `paper/main.pdf` is the **current** manuscript, 102 pages. The code, the paper
-> source and the evaluation outputs in this repository are the state the third revision was
-> built from. The first-submission version is preserved in the git history: commit `1df2bd3`
-> is the 23 October tree, and the diff `1df2bd3..HEAD` covers all three revisions. See
-> [What the revision changed](#what-the-revision-changed) and
-> `paper/revision-evidence-log.md`.
+> third revision (NEUCOM-D-26-24287R3) was submitted on 3 December 2026 and **accepted for
+> publication in Neurocomputing on 5 December 2026**. `paper/main.pdf` is the accepted
+> manuscript, 102 pages. The code, the paper source and the evaluation outputs in this
+> repository are the state it was built from. The first-submission version is preserved in
+> the git history: commit `1df2bd3` is the 23 October tree, and the diff `1df2bd3..HEAD`
+> covers all three revisions. See [What the revision changed](#what-the-revision-changed)
+> and `paper/revision-evidence-log.md`.
 
 FOLoRA adapts a **shared** LoRA adapter across a task sequence while limiting catastrophic
 forgetting. After each task it estimates a second-order Fisher kernel of the adapter
@@ -193,8 +193,8 @@ included under `experiments/`.
 
 Jiang Tao. *FOLoRA: Fisher-Orthogonalized Low-Rank Adaptation of One Shared Adapter for
 Continual Learning.*
-Manuscript NEUCOM-D-26-24287R3, under review at Neurocomputing, 2026. The LaTeX source and
-the compiled manuscript are in `paper/`.
+Manuscript NEUCOM-D-26-24287R3, accepted for publication in Neurocomputing, 2026. The LaTeX
+source and the compiled manuscript are in `paper/`.
 
 ## License
 
