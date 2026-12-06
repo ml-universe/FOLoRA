@@ -1,7 +1,8 @@
 # FOLoRA: Fisher-Orthogonalized Low-Rank Adaptation of One Shared Adapter for Continual Learning
 
 Code, run configurations, and evaluation outputs for the paper *FOLoRA: Fisher-Orthogonalized
-Low-Rank Adaptation of One Shared Adapter for Continual Learning* (submitted to Neurocomputing).
+Low-Rank Adaptation of One Shared Adapter for Continual Learning* (accepted for publication in
+Neurocomputing, 2026).
 
 > **Status.** The first version was submitted on 23 October 2026 and revised twice, on
 > 8 November 2026 (NEUCOM-D-26-24287) and on 25 November 2026 (NEUCOM-D-26-24287R2). The
